@@ -157,12 +157,7 @@ The complete list is in [Limits](manual/limits.md).
 
 [CITATION.cff](CITATION.cff) has the same for reference managers. On GitHub, use *Cite this repository* on the right.
 
-## People
-
-| | Role |
-|---|---|
-| Ismail Hakki Celik | developer and copyright holder of OceanTwin, author of the book |
-| Jeffrey M. Falzarano, Department of Ocean Engineering, Texas A&M University | academic advisor |
+**Ismail Hakki Celik** is the developer of OceanTwin and the author of the accompanying book.
 
 ## License and help
 
@@ -174,6 +169,16 @@ The complete list is in [Limits](manual/limits.md).
 
 Something is wrong, or a vehicle is missing? Open an [issue](https://github.com/ishakkicelik/oceantwin/issues). [CONTRIBUTING.md](CONTRIBUTING.md) says how to add something of your own.
 
-## Sources and thanks
+## Acknowledgments
 
-The equations of motion follow the handbook of T. I. Fossen, and several vehicles have the numbers of the [Marine Systems Simulator (MSS)](https://github.com/cybergalactic/MSS). Fossen has no part in this project. RexROV 2 comes from the [UUV Simulator](https://github.com/uuvsimulator/rexrov2). The hulls of NIVALIS and ARTEMIS 56 are designs of Ismail Hakki Celik. The planner that finds its own way uses the published MPPI method of G. Williams and others ([arXiv 1707.02342](https://arxiv.org/abs/1707.02342)). The idea to add it, and to draw the ways it tries, came from pictures of the work of E. M. Coates, whose group uses the same method to search for drifting objects ([arXiv 2606.12019](https://arxiv.org/abs/2606.12019)). The code here is our own. See [THIRD_PARTY.md](THIRD_PARTY.md) for all sources and licenses.
+I began developing OceanTwin while studying the motion and control of the BlueROV2. I thank my advisor, Dr. Jeffrey M. Falzarano of the Department of Ocean Engineering at Texas A&M University, for his guidance on that work.
+
+I also thank the Ministry of National Education of the Republic of Türkiye (MEB) for supporting my graduate studies through the 1416 Scholarship Program.
+
+## Models and sources
+
+The equations of motion follow Thor I. Fossen’s *Handbook of Marine Craft Hydrodynamics and Motion Control*. Several vehicle models use parameters from the [Marine Systems Simulator (MSS)](https://github.com/cybergalactic/MSS). The RexROV 2 model comes from the [UUV Simulator](https://github.com/uuvsimulator/rexrov2). I designed the hulls of NIVALIS and ARTEMIS 56 for OceanTwin.
+
+The path planner implements model predictive path integral control (MPPI) as described by [Williams et al.](https://arxiv.org/abs/1707.02342). The work of [Coates et al. on searching for drifting objects](https://arxiv.org/abs/2606.12019) inspired the way OceanTwin displays the candidate trajectories.
+
+[THIRD_PARTY.md](THIRD_PARTY.md) lists the sources and their licenses.
