@@ -7,6 +7,7 @@
 name: survey_usv
 type: ship
 size: [9.0, 2.6, 2.0]
+lights: {masthead: [[-1.02, 0, -3.88]], side: [-0.94, 0.44, -2.62]}  # places in the picture
 entrance_length: 3.4                 # m from the stem to the full width of the waterline, from our 3-D model
 draft: 0.491
 depth: 1.35                          # design, keel to deck, for the stability at large angles

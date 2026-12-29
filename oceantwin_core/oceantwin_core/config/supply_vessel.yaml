@@ -3,6 +3,7 @@
 name: supply_vessel
 type: ship
 size: [83.0, 18.0, 9.0]
+lights: {masthead: [[25.5, 0, -22.2], [13.5, 0, -30.5]], side: [24.0, 7.35, -17.0], stern: [-41.6, 0, -4.2]}  # places in the picture
 entrance_length: 28.6                # m from the stem to the full width of the waterline, from our 3-D model
 draft: 5.0
 depth: 8.0                           # keel to the work deck of our 3-D model, for the stability at large angles

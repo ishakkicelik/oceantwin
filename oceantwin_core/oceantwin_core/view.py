@@ -6,10 +6,11 @@ from pathlib import Path
 import numpy as np
 
 from .icing import SPRAY
+from .lights import structure_lights
 
 FOLDER = Path(__file__).parent / 'viewer'
 KEEP = {'lidar': 45.0, 'sonar': 20.0}  # s, how long the points of an inspection stay in the picture
-SCRIPTS = ('gl.js', 'sky.js', 'sea.js', 'land.js', 'models.js', 'ice.js', 'offshore.js', 'viewer.js', 'chart.js', 'instruments.js')
+SCRIPTS = ('gl.js', 'sky.js', 'lights.js', 'sea.js', 'land.js', 'models.js', 'ice.js', 'offshore.js', 'viewer.js', 'chart.js', 'instruments.js')
 EDITOR = (*SCRIPTS[:-1], 'edit.js')
 
 
@@ -57,6 +58,9 @@ def _vehicle(name, agent):
     entry = {'name': name, 'kind': agent.kind, 'type': v.name, 'model': v.cfg.get('model', v.name), 'size': v.size.tolist(),
              'commands': list(v.command_names), 'start': _round(agent.sim.initial[0], 3), 'surface': bool(v.on_surface),
              'swarm': getattr(agent, 'swarm', None)}
+    shine = agent.lights + [{'at': q['position'], 'color': 'white', 'candela': q['candela'], 'dir': q['direction'], 'width': q['width'], 'name': 'lamp'} for q in agent.lamps]
+    if shine:
+        entry['lights'] = _short(shine)
     if agent.kind == 'platform':
         entry['frame'] = _frame(v)
     elif v.on_surface:
@@ -155,7 +159,7 @@ def scene_of(agents, cfg, ocean=None):
         if ocean.waves is not None:
             scene['calm'] = _calm_in_ice(ocean.waves, ocean.ice)
     if world is not None and world.structures:
-        scene['structures'] = _short(world.structures)
+        scene['structures'] = _short([{**s, 'lights': structure_lights(s['type'], s['parts'])} for s in world.structures])
     return scene
 
 

@@ -8,6 +8,7 @@
 name: lauv_marie
 type: auv
 size: [2.15, 0.15, 0.15]
+lights: {all_round: [[-0.26, 0, -0.27]]}   # flash light at the surface
 mass: 34.0
 gyration_radii: [0.053, 0.6218, 0.6218]
 gravity: 9.81

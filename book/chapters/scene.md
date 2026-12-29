@@ -182,11 +182,14 @@ Entries of `view`.
 | Entry | Meaning |
 |:--|:--|
 | `focus` | name of the vehicle that the camera follows |
-| `sun` | height of the sun above the horizon in degrees |
+| `sun` | height of the sun above the horizon in degrees, below 0 it is night |
+| `moon` | light of the moon at night: 1 for a full moon, 0 for none |
 | `sun_from` | direction of the sun in degrees |
 | `clouds` | share of the sky with clouds, 0 to 1 |
 | `white_balance` | below the water: 0 leaves the colours, 1 makes a white plate at 2 m grey |
 | `camera` | first place of the camera: `distance` and `height` in m, `angle` in degrees, where 0 is behind the vehicle and 90 on its port side, and `fov`, the height of the picture in degrees |
 @@
 
-In the viewer the same things can be changed while the replay runs. The space bar starts and stops the time. The keys 1, 2 and 3 choose the view: beside the vehicle, on board, or the whole area. The key n goes to the next vehicle, and h hides the instruments.
+In the viewer the same things can be changed while the replay runs. The space bar starts and stops the time. The keys 1, 2 and 3 choose the view: beside the vehicle, on board, or the whole area. The key n goes to the next vehicle, and h hides the instruments. The buttons Day and Night change the light, and the slider below them sets the height of the sun.
+
+\index{night}\index{lights}At night the moon stands opposite to the sun, and the vehicles carry the lights of the rules of the road: masthead lights, sidelights and a sternlight, each with its own sector. The entry `lights` of a vehicle says what they tell the others: `underway`, which is the default, `restricted` for a vessel that cannot give way, `anchored`, or `false` for none. The places of the lamps are in the file of the vehicle. Buoys, lighthouses, bridges, ports and platforms have lights of their own. All this changes only the picture: no sensor sees the lights, and Gazebo has no night.

@@ -5,6 +5,7 @@
 name: container_ship
 type: container_ship
 size: [175.0, 25.4, 24.0]
+lights: {masthead: [[81.4, 0, -22.2], [-56.2, 0, -39.5]], side: [-54.0, 10.0, -18.2], stern: [-91.1, 0, -8.0]}  # places in the picture
 draft: 8.5
 depth: 15.4                          # m, S175 in the literature, for the stability at large angles
 midship_coefficient: 0.97            # assumed, usual for such a hull

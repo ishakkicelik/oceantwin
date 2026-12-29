@@ -5,6 +5,7 @@
 name: micro_auv
 type: auv
 size: [0.9, 0.1, 0.1]
+lights: {all_round: [[-0.065, 0, -0.115]]}  # flash light at the surface
 rho: 1025.0
 center_of_gravity: [0.0, 0.0, 0.012]   # design
 center_of_buoyancy: [0.0, 0.0, 0.0]

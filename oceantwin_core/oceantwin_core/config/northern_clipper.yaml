@@ -8,6 +8,7 @@ name: northern_clipper
 type: ship
 model: supply_vessel                 # shape for the display, another ship
 size: [76.2, 18.0, 9.0]              # beam and height assumed
+lights: {masthead: [[25.5, 0, -22.2], [13.5, 0, -30.5]], side: [24.0, 7.35, -17.0], stern: [-41.6, 0, -4.2]}  # places in the picture
 entrance_length: 26.3                # assumed, as on the supply vessel of 83 m
 draft: 6.276117                       # assumed, with the block coefficient it gives the 6000 t of the MATLAB file
 gravity: 9.81

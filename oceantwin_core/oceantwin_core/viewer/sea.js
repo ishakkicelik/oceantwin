@@ -35,7 +35,7 @@ vec3 throughAir(vec3 color, vec3 p) { // sea haze
 float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
 float noise(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + 1.), f.x), f.y); }
 float fbm(vec2 p) { float s = 0., a = .5; for (int i = 0; i < 5; i++) { s += a * noise(p); p = mat2(1.6, 1.2, -1.2, 1.6) * p + 3.7; a *= .5; } return s; }
-`;
+${LAMPS}`;
 
 // ---------------------------------------------------------------- waves of the simulation on squares around the camera
 // Local wave height near the coast: the map of the simulation, see coastal.py
@@ -119,15 +119,15 @@ float inside(vec2 p, vec4 c) { vec2 d = abs(p - c.xy) / c.z; return 1. - smooths
 vec4 layered(sampler2D a, sampler2D b, sampler2D c, vec2 p, vec4 rest) {
   vec4 v = mix(rest, texture(c, (p - uC2.xy) / uC2.z + .5), inside(p, uC2)); v = mix(v, texture(b, (p - uC1.xy) / uC1.z + .5), inside(p, uC1)); return mix(v, texture(a, (p - uC0.xy) / uC0.z + .5), inside(p, uC0)); }
 `;
-const WATER_VS = HEAD + SURFACE + CALM + `out float quiet; layout(location = 0) in vec2 a; uniform mat4 uVP; uniform vec2 uGridCenter; uniform sampler2D uTerrain; uniform vec4 uTerrainAt; uniform float uBed; out vec2 at; out vec3 world; out float height, bedHeight;
+const WATER_VS = HEAD + OPTICS + SURFACE + CALM + `out float quiet; out vec3 floods; layout(location = 0) in vec2 a; uniform mat4 uVP; uniform vec2 uGridCenter; uniform sampler2D uTerrain; uniform vec4 uTerrainAt; uniform float uBed; out vec2 at; out vec3 world; out float height, bedHeight;
 float ground(vec2 q) { if (uTerrainAt.w < .5) return -uBed; vec2 n = vec2(textureSize(uTerrain, 0)), g = vec2(q.x - uTerrainAt.y, -q.y - uTerrainAt.x) / uTerrainAt.z; return texture(uTerrain, (clamp(g, vec2(0.), n - 1.) + .5) / n).r; }
 void main() { vec2 p = uGridCenter + a; float s = length(a), spacing = s * .028; vec4 w = layered(uS0, uS1, uS2, p, vec4(0.)); float calm = layered(uG0, uG1, uG2, p, vec4(0., 0., 1., 0.)).z; vec3 D = w.xyz;
   D += (textureLod(uT0, p / uTiles.x, log2(max(spacing * 256. / uTiles.x, 1.))).xyz + textureLod(uT1, p / uTiles.y, log2(max(spacing * 256. / uTiles.y, 1.))).xyz * smoothstep(9., 4., s)) * calm;
-  quiet = sheltered(p); at = p; world = vec3(p.x + D.x, D.y, p.y + D.z); height = w.y; bedHeight = ground(world.xz); gl_Position = uVP * vec4(world, 1.); }`;
+  quiet = sheltered(p); at = p; world = vec3(p.x + D.x, D.y, p.y + D.z); height = w.y; bedHeight = ground(world.xz); floods = uNight > .5 ? flooded(world) : vec3(0.); gl_Position = uVP * vec4(world, 1.); }`;
 
 const LIT = `float lit(vec3 p) { vec4 a = uSun0 * vec4(p, 1.), b = uSun1 * vec4(p, 1.); vec3 q = a.xyz * .5 + .5, r = b.xyz * .5 + .5; if (all(lessThan(abs(a.xy), vec2(.97))) && q.z < 1.) return texture(uShadow0, vec3(q.xy, q.z - .0006)); if (all(lessThan(abs(b.xy), vec2(.97))) && r.z < 1.) return texture(uShadow1, vec3(r.xy, r.z - .0008)); return 1.; }`;
 const CELLS = `float cells(vec2 p) { vec2 i = floor(p), f = fract(p); float a = 9., b = 9.; for (int x = -1; x < 2; x++) for (int y = -1; y < 2; y++) { vec2 c = vec2(x, y), r = c + vec2(hash(i + c), hash(i + c + 37.7)) - f; float d = dot(r, r); if (d < a) { b = a; a = d; } else b = min(b, d); } return sqrt(b) - sqrt(a); }`;
-const WATER_FS = HEAD + OPTICS + SURFACE + `in vec2 at; in vec3 world; in float height, quiet; out vec4 o;
+const WATER_FS = HEAD + OPTICS + SURFACE + `in vec2 at; in vec3 world, floods; in float height, quiet; out vec4 o;
 uniform sampler2D uScene, uDepth, uMirror; uniform float uHs; uniform vec2 uView; in float bedHeight; uniform mat4 uInv; uniform float uMss; uniform sampler2DShadow uShadow0, uShadow1; uniform mat4 uSun0, uSun1;
 vec3 soft(vec3 d, float lod) { // the small images of the cube have few points, so take the mean of five directions
   float s = exp2(lod) * .0045; vec3 a = normalize(cross(d, vec3(.31, .2, .93))), b = cross(d, a); lod = max(lod - 1.3, 0.); return .28 * env(d, lod) + .18 * (env(d + a * s, lod) + env(d - a * s, lod) + env(d + b * s, lod) + env(d - b * s, lod)); }
@@ -155,13 +155,15 @@ void main() {
   // Mean Fresnel reflection of a rough sea, after Bruneton, Neyret and Holzschuch (2010).
   float R = .02 + .98 * pow(1. - nv, 5. * exp(-2.69 * sigma)) / (1. + 22.7 * pow(sigma, 1.5));
   vec3 r = reflect(-V, n); r.y = abs(r.y) + .6 * sigma * (1. - abs(r.y)) + .004; r = normalize(r); float lod = log2(1. + sigma * 330.); vec3 mirrored = lod < 2.2 ? mix(skyAt(r), soft(r, lod), smoothstep(.2, 2.2, lod)) : soft(r, lod);
-  vec2 off = vec2(dot(n, normalize(cross(V, vec3(0., 1., 0.)))), n.y - 1.); vec4 mir = vec4(0.); vec2 mq = q + vec2(-off.x * .22, -abs(off.x) * .05) * clamp(60. / dist, .12, 1.); float spread = .004 + .10 * sigma; for (int k = -2; k <= 2; k++) mir += texture(uMirror, clamp(mq + vec2(0., float(k) * spread), .001, .999)) * .2; mirrored = mix(mirrored, mir.rgb / max(mir.a, .01), mir.a);
+  vec2 off = vec2(dot(n, normalize(cross(V, vec3(0., 1., 0.)))), n.y - 1.); vec4 mir = vec4(0.); vec2 mq = q + vec2(-off.x * .22, -abs(off.x) * .05) * clamp(60. / dist, .12, 1.); float spread = .004 + .10 * sigma; for (int k = -2; k <= 2; k++) mir += texture(uMirror, clamp(mq + vec2(0., float(k) * spread), .001, .999)) * .2; mir.rgb /= max(mir.a, .01); if (uNight > .5) mir.rgb = min(mir.rgb, vec3(5. / uLux)); mirrored = mix(mirrored, mir.rgb, mir.a); // the lamps themselves come with the glitter
   float shade = lit(world), nl = max(dot(n, uSun), 0.); vec3 h = normalize(V + uSun); // sun glitter
   vec2 z = vec2(h.x, h.z) / max(h.y, .02) + g; float P = exp(-.5 * dot(z * z, 1. / (vec2(var) + 2e-5))) / (2. * PI * (var + 2e-5)), Fh = .02 + .98 * pow(1. - max(dot(V, h), 0.), 5.); float mask = 1. / (1. + .5 * sigma / max(uSun.y, .02) + .5 * sigma / max(V.y, .02));
   vec3 glitter = uSunLight * shade * min(P * Fh * mask / (4. * max(nv, .08) * pow(max(h.y, .05), 4.)), 900.);
+  vec3 lamps = floods; if (uNight > .5) for (int i = 0; i < uGlints; i++) { vec3 l, e = lampAt(i, world, l); if (l.y <= 0.) continue; h = normalize(V + l); z = vec2(h.x, h.z) / max(h.y, .02) + g; // the same for every lamp
+    P = exp(-.5 * dot(z, z) / (var + 3e-4)) / (2. * PI * (var + 3e-4)); Fh = .02 + .98 * pow(1. - max(dot(V, h), 0.), 5.); mask = 1. / (1. + .5 * sigma / max(l.y, .02) + .5 * sigma / max(V.y, .02)); glitter += e * min(P * Fh * mask / (4. * max(nv, .08) * pow(max(h.y, .05), 4.)), 900.); if (i < uLights) lamps += e * l.y; }
   // Refraction: what lies below, dimmed by the water in between.
   vec2 bend = vec2(off.x, n.y - 1.) * .10 * clamp(9. / dist, .06, 1.), use = clamp(q + bend, .001, .999); vec3 p = behind(use); if (p.y > world.y + .02) { use = q; p = behind(q); }
-  float len = p.y > world.y ? 0. : distance(p, world), deep = max(world.y - p.y, 0.); vec3 K = attenuation(), T = exp(-(uAbsorb + .35 * uScatter) * len), day = daylight(); vec3 Rw = reflectance();
+  float len = p.y > world.y ? 0. : distance(p, world), deep = max(world.y - p.y, 0.); vec3 K = attenuation(), T = exp(-(uAbsorb + .35 * uScatter) * len), day = daylight() + lamps; vec3 Rw = reflectance();
   vec3 body = Rw * day * (.35 + .65 * shade) * .148 * (1. - exp(-2. * K * deep)); // water leaving radiance
   float thin = clamp(.5 + height * .6, 0., 1.6) * pow(max(dot(-V, uSun) * .5 + .5, 0.), 2.) * clamp(length(g) * 2.4, 0., 1.); body += Rw * uSunLight * thin * .55 * shade; // light through the crests
   vec3 water = texture(uScene, use).rgb * T + body;
@@ -169,7 +171,7 @@ void main() {
   float bed = world.y - bedHeight, shore = smoothstep(.6, .0, bed) * (.35 + .65 * smoothstep(-.12, .2, height + .1 * sin(uTime * .8 + fbm(at * .15) * 9.))) * step(.0, bed), touch = smoothstep(.10, .0, deep) * step(.001, deep) * .30 * smoothstep(.02, .5, uHs); shore = max(shore, touch);
   float amount = max(max(foamIn.x, foamIn.y), shore * .8); vec2 drift = at + vec2(sin(uTime * .3 + at.y * .4), cos(uTime * .27 + at.x * .4)) * .05; float pattern = lace(drift, px), level = 1. - .94 * pow(amount, .75), foam = amount < .01 ? 0. : smoothstep(level - .10, level + .20, pattern + .10) * smoothstep(.0, .15, amount);
   foam = mix(foam, amount * .8, smoothstep(.25, 1.2, px)); float bubbles = clamp(max(foamIn.x, foamIn.y) * 1.2, 0., 1.) * (1. - foam) * .5; water += bubbles * day * vec3(.045, .085, .085) * .8; // air below the surface
-  vec3 fn = normalize(n + vec3(pattern - .5, 0., .5 - pattern) * .5), white = (uSunLight * shade * (.35 * max(uSun.y, .12) + .65 * max(dot(fn, uSun), 0.)) + env(vec3(0., 1., 0.), 8.) * PI) / PI * (.45 + .45 * pattern);
+  vec3 fn = normalize(n + vec3(pattern - .5, 0., .5 - pattern) * .5), white = (uSunLight * shade * (.35 * max(uSun.y, .12) + .65 * max(dot(fn, uSun), 0.)) + env(vec3(0., 1., 0.), 8.) * PI + lamps) / PI * (.45 + .45 * pattern);
   vec3 col = mix(water, mirrored, R) + glitter; col = mix(col, white, foam * .94); o = vec4(throughAir(col, world), 1.);
 }`;
 
@@ -195,7 +197,7 @@ void main() {
     albedo *= mix(vec3(.62, .74, .80), vec3(.92), .35 + .65 * hash(floor(q * .55)) * (1. - far) + .3 * far); albedo = mix(albedo, vec3(.05, .09, .12) + .30 * albedo * noise(at * .06), .9 * far); wet = 1.; }
   if (s > 1.5) { float c = cracked(at); if (c > .01) { float line = 1. - smoothstep(.012, .05 + .5 * px / uFloe, cells(torn / uFloe * 1.05)); albedo = mix(albedo, vec3(.10, .24, .32), line * c * .85); } }
   if (uUnder > .5) { float through = exp(-1.5 * uIceThick - 10. * uSnow) * (s < 1.5 ? 1.6 : 1.); vec3 below = daylight() * .95 / PI * through * vec3(.72, .92, 1.) * (.7 + .5 * grain) + waterGlow(vec3(0., -1., 0.), 1.) * .5; o = vec4(throughWater(below, world), 1.); return; }
-  float shade = lit(world); vec3 light = (uSunLight * shade * max(dot(n, uSun), 0.) + env(vec3(0., 1., 0.), 8.) * PI) / PI; light = mix(light, vec3(dot(light, vec3(.21, .72, .07))) * vec3(.97, 1., 1.05), .7); vec3 col = albedo * light; // the eye takes the snow as white
+  float shade = lit(world); vec3 light = (uSunLight * shade * max(dot(n, uSun), 0.) + env(vec3(0., 1., 0.), 8.) * PI) / PI; if (uNight > .5) { for (int i = 0; i < uLights; i++) { vec3 q, e = lampAt(i, world, q); light += e * max(dot(n, q), 0.) / PI; } light += flooded(world) / PI; } light = mix(light, vec3(dot(light, vec3(.21, .72, .07))) * vec3(.97, 1., 1.05), .7); vec3 col = albedo * light; // the eye takes the snow as white
   if (wet > .5) { float f = .02 + .98 * pow(1. - max(V.y, 0.), 5.); col = mix(col, env(reflect(-V, n), 3.), .5 * f); }
   o = vec4(throughAir(col, world), 1.);
 }`;

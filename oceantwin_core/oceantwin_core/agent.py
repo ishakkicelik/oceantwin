@@ -9,6 +9,7 @@ from .entries import arguments, check, number
 from .frames import euler_from_rotation, quaternion_from_euler, rotation_from_euler, rotation_from_quaternion
 from .gripper import Carry, Gripper
 from .inspection import inspection
+from .lights import lights
 from .colregs import Avoidance
 from .mooring import Mooring
 from .mppi import Mppi
@@ -61,7 +62,7 @@ class Agent:
     """Built from one entry of the vehicles list of a scenario file. Angles are in degrees."""
 
     keys = ('name', 'model', 'start', 'heading', 'mission', 'controller', 'navigation', 'sensors', 'sensor_faults',
-            'actuator_faults', 'twin', 'reconfigure', 'autopilot', 'initial_speed', 'lamps', 'track', 'avoid', 'planner',
+            'actuator_faults', 'twin', 'reconfigure', 'autopilot', 'initial_speed', 'lamps', 'lights', 'track', 'avoid', 'planner',
             'tether', 'gripper', 'gyro', 'pad', 'deck', 'icing', 'mooring', 'turbine', 'offset')
 
     def __init__(self, cfg, ocean=None, seed=0, dt=0.01, world=None, sea_seed=None, objects=None, carrier=None):
@@ -149,6 +150,7 @@ class Agent:
             settings['battery'] = {**(vehicle.cfg.get('battery') or {}), **(settings['battery'] if isinstance(settings['battery'], dict) else {})}
         self.cameras = cameras(settings, vehicle)  # Gazebo makes their pictures
         self.lamps = lamps(cfg.get('lamps'), vehicle)
+        self.lights = lights(cfg.get('lights'), vehicle, sea.ice is not None)
         # The USBL reference can be the name of another vehicle.
         self.usbl_vehicle = None
         if isinstance(settings.get('usbl'), dict) and isinstance(settings['usbl'].get('reference'), str):

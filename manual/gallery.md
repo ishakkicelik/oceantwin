@@ -61,6 +61,18 @@ More videos: [survey boat in front of the port](../media/harbor_boat.mp4), [37 v
 </tr>
 </table>
 
+## Night
+
+<table>
+<tr>
+<td colspan="2"><img src="../media/night_harbor.jpg" alt="A container ship in front of the port at night" width="100%"><br>The harbor at night. The ship shows her port side: two white masthead lights and the red sidelight. <code>harbor_passage</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../media/night_icebreaker.jpg" alt="NIVALIS lights the ice ahead" width="100%"><br>NIVALIS lights the ice ahead with her search lights. <code>icebreaker</code></td>
+<td width="50%" valign="top"><img src="../media/night_chain.jpg" alt="A robot lights an anchor chain" width="100%"><br>Below the water only the lamps of the robot are left. <code>mooring_inspection</code></td>
+</tr>
+</table>
+
 ## Places
 
 ![The bay and its harbor in Gazebo](../media/gazebo_bay_harbor.jpg)

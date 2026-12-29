@@ -4,6 +4,7 @@
 name: firefly
 type: drone
 size: [0.60, 0.66, 0.15]             # with the rotors
+lights: {side: [0.195, 0.12, 0]}   # lamps on the arms
 mass: 1.53
 inertia: [0.03550, 0.04664, 0.09911]
 gravity: 9.81

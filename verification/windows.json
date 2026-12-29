@@ -1,7 +1,7 @@
 {
  "system": "Windows 11",
- "date": "2026-12-28",
- "code": "7ec23da2608686a6",
+ "date": "2026-12-29",
+ "code": "050cf0496769a1bd",
  "packages": {
   "Python": "3.12.10",
   "numpy": "2.4.1",
@@ -13,7 +13,7 @@
  "tests": [
   {
    "test": "test_colregs::test_who_gives_way[place0-180-1.0-head_on-head_on]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -21,7 +21,7 @@
   },
   {
    "test": "test_colregs::test_who_gives_way[place1-184-1.0-head_on-head_on]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -61,7 +61,7 @@
   },
   {
    "test": "test_colregs::test_who_gives_way[place6--45-1.6-overtaken-overtaking]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -69,7 +69,7 @@
   },
   {
    "test": "test_colregs::test_who_gives_way[place7--60-1.6-give_way-stand_on]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -85,7 +85,7 @@
   },
   {
    "test": "test_colregs::test_all_ships_of_the_table_meet",
-   "seconds": 0.152,
+   "seconds": 0.307,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -93,7 +93,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[1]",
-   "seconds": 1.161,
+   "seconds": 2.395,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -101,7 +101,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[2]",
-   "seconds": 1.137,
+   "seconds": 2.106,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -109,7 +109,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[3]",
-   "seconds": 1.586,
+   "seconds": 3.29,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -117,7 +117,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[4]",
-   "seconds": 1.545,
+   "seconds": 3.131,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -125,7 +125,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[5]",
-   "seconds": 1.503,
+   "seconds": 2.365,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -133,7 +133,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[6]",
-   "seconds": 1.779,
+   "seconds": 2.508,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -141,7 +141,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[7]",
-   "seconds": 2.424,
+   "seconds": 3.16,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -149,7 +149,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[8]",
-   "seconds": 1.764,
+   "seconds": 2.771,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -157,7 +157,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[9]",
-   "seconds": 1.221,
+   "seconds": 2.569,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -165,7 +165,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[10]",
-   "seconds": 1.977,
+   "seconds": 3.904,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -173,7 +173,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[11]",
-   "seconds": 1.893,
+   "seconds": 2.703,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -181,7 +181,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[12]",
-   "seconds": 2.003,
+   "seconds": 2.556,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -189,7 +189,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[13]",
-   "seconds": 2.225,
+   "seconds": 3.132,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -197,7 +197,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[14]",
-   "seconds": 1.883,
+   "seconds": 2.85,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -205,7 +205,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[15]",
-   "seconds": 1.718,
+   "seconds": 3.615,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -213,7 +213,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[16]",
-   "seconds": 1.282,
+   "seconds": 2.57,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -221,7 +221,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[17]",
-   "seconds": 2.388,
+   "seconds": 3.506,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -229,7 +229,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[18]",
-   "seconds": 1.965,
+   "seconds": 2.557,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -237,7 +237,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[19]",
-   "seconds": 2.01,
+   "seconds": 2.805,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -245,7 +245,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[20]",
-   "seconds": 2.677,
+   "seconds": 3.845,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -253,7 +253,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[21]",
-   "seconds": 1.308,
+   "seconds": 2.881,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -261,7 +261,7 @@
   },
   {
    "test": "test_colregs::test_encounters_of_imazu[22]",
-   "seconds": 1.707,
+   "seconds": 3.354,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -269,7 +269,7 @@
   },
   {
    "test": "test_colregs::test_two_pilots_pass_port_to_port",
-   "seconds": 2.661,
+   "seconds": 4.164,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -277,7 +277,7 @@
   },
   {
    "test": "test_colregs::test_judge_finds_broken_rules",
-   "seconds": 0.321,
+   "seconds": 0.469,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -285,7 +285,7 @@
   },
   {
    "test": "test_colregs::test_track",
-   "seconds": 0.002,
+   "seconds": 0.005,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -293,7 +293,7 @@
   },
   {
    "test": "test_colregs::test_vehicle_on_a_track_is_seen_and_makes_waves",
-   "seconds": 0.911,
+   "seconds": 1.15,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -301,7 +301,7 @@
   },
   {
    "test": "test_colregs::test_wrong_entries",
-   "seconds": 0.085,
+   "seconds": 0.175,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -309,7 +309,7 @@
   },
   {
    "test": "test_colregs::test_avoidance_in_the_full_simulation",
-   "seconds": 11.738,
+   "seconds": 18.762,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -317,7 +317,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[1-1-bluerov2_heavy]",
-   "seconds": 14.153,
+   "seconds": 21.017,
    "result": "passed",
    "text": "",
    "compare": [
@@ -333,7 +333,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[1-1-bluerov2_heavy_benzon]",
-   "seconds": 15.365,
+   "seconds": 20.349,
    "result": "passed",
    "text": "",
    "compare": [
@@ -349,7 +349,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[1-2-bluerov2_heavy]",
-   "seconds": 16.412,
+   "seconds": 19.332,
    "result": "passed",
    "text": "",
    "compare": [
@@ -365,7 +365,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[1-2-bluerov2_heavy_benzon]",
-   "seconds": 17.379,
+   "seconds": 16.783,
    "result": "passed",
    "text": "",
    "compare": [
@@ -381,7 +381,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[1-3-bluerov2_heavy]",
-   "seconds": 18.72,
+   "seconds": 15.766,
    "result": "passed",
    "text": "",
    "compare": [
@@ -397,7 +397,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[1-3-bluerov2_heavy_benzon]",
-   "seconds": 18.922,
+   "seconds": 15.466,
    "result": "passed",
    "text": "",
    "compare": [
@@ -413,7 +413,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[4-1-bluerov2_heavy]",
-   "seconds": 21.283,
+   "seconds": 19.04,
    "result": "passed",
    "text": "",
    "compare": [
@@ -429,7 +429,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[4-1-bluerov2_heavy_benzon]",
-   "seconds": 21.411,
+   "seconds": 18.466,
    "result": "passed",
    "text": "",
    "compare": [
@@ -445,7 +445,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[4-2-bluerov2_heavy]",
-   "seconds": 20.604,
+   "seconds": 19.517,
    "result": "passed",
    "text": "",
    "compare": [
@@ -461,7 +461,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[4-2-bluerov2_heavy_benzon]",
-   "seconds": 22.104,
+   "seconds": 20.405,
    "result": "passed",
    "text": "",
    "compare": [
@@ -477,7 +477,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[4-3-bluerov2_heavy]",
-   "seconds": 20.826,
+   "seconds": 22.017,
    "result": "passed",
    "text": "",
    "compare": [
@@ -493,7 +493,7 @@
   },
   {
    "test": "test_control_against_matlab::test_closed_loop[4-3-bluerov2_heavy_benzon]",
-   "seconds": 21.669,
+   "seconds": 24.143,
    "result": "passed",
    "text": "",
    "compare": [
@@ -509,7 +509,7 @@
   },
   {
    "test": "test_control_against_matlab::test_open_loop_turn[otter-ott-start0]",
-   "seconds": 4.516,
+   "seconds": 4.955,
    "result": "passed",
    "text": "",
    "compare": [
@@ -525,7 +525,7 @@
   },
   {
    "test": "test_control_against_matlab::test_open_loop_turn[remus100-rem-start1]",
-   "seconds": 3.932,
+   "seconds": 5.023,
    "result": "passed",
    "text": "",
    "compare": [
@@ -541,7 +541,7 @@
   },
   {
    "test": "test_inspection::test_rov_finds_the_chain_with_the_slipped_anchor",
-   "seconds": 102.184,
+   "seconds": 163.493,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -549,7 +549,7 @@
   },
   {
    "test": "test_inspection::test_boat_scans_the_turbine_and_keeps_clear",
-   "seconds": 37.269,
+   "seconds": 55.124,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -557,7 +557,7 @@
   },
   {
    "test": "test_inspection::test_mistakes_in_the_mission[change0-nobody]",
-   "seconds": 0.228,
+   "seconds": 0.349,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -565,7 +565,7 @@
   },
   {
    "test": "test_inspection::test_mistakes_in_the_mission[change1-line]",
-   "seconds": 0.22,
+   "seconds": 0.348,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -573,7 +573,7 @@
   },
   {
    "test": "test_inspection::test_only_boats_and_rovs_inspect",
-   "seconds": 0.515,
+   "seconds": 0.997,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -581,7 +581,7 @@
   },
   {
    "test": "test_mooring::test_slipped_anchor_takes_tension_away",
-   "seconds": 0.469,
+   "seconds": 0.52,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -589,7 +589,7 @@
   },
   {
    "test": "test_mooring::test_file_of_moordyn_gives_the_same_lines",
-   "seconds": 0.582,
+   "seconds": 0.692,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -597,7 +597,7 @@
   },
   {
    "test": "test_mooring::test_materials_grow_with_the_square_of_the_diameter",
-   "seconds": 0.0,
+   "seconds": 0.001,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -605,7 +605,7 @@
   },
   {
    "test": "test_mooring::test_mistakes_get_a_clear_answer[change0-unknown entries]",
-   "seconds": 0.313,
+   "seconds": 0.307,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -613,7 +613,7 @@
   },
   {
    "test": "test_mooring::test_mistakes_get_a_clear_answer[change1-line]",
-   "seconds": 0.359,
+   "seconds": 0.407,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -621,7 +621,7 @@
   },
   {
    "test": "test_mooring::test_mistakes_get_a_clear_answer[change2-by]",
-   "seconds": 0.357,
+   "seconds": 0.425,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -629,7 +629,7 @@
   },
   {
    "test": "test_air::test_a_tumbling_drone_moves_as_in_gazebo",
-   "seconds": 0.133,
+   "seconds": 0.241,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -637,7 +637,7 @@
   },
   {
    "test": "test_air::test_hover_needs_the_power_that_the_maker_measured",
-   "seconds": 0.005,
+   "seconds": 0.009,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -645,7 +645,7 @@
   },
   {
    "test": "test_air::test_ground_effect",
-   "seconds": 0.01,
+   "seconds": 0.017,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -653,7 +653,7 @@
   },
   {
    "test": "test_air::test_allocation_gives_the_wanted_thrust_and_moments",
-   "seconds": 0.015,
+   "seconds": 0.022,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -661,7 +661,7 @@
   },
   {
    "test": "test_air::test_flight_path_is_smooth_and_keeps_its_limits",
-   "seconds": 0.056,
+   "seconds": 0.093,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -669,7 +669,7 @@
   },
   {
    "test": "test_air::test_drone_in_gusty_wind[x500]",
-   "seconds": 7.326,
+   "seconds": 7.845,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -677,7 +677,7 @@
   },
   {
    "test": "test_air::test_drone_in_gusty_wind[firefly]",
-   "seconds": 6.421,
+   "seconds": 7.742,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -685,7 +685,7 @@
   },
   {
    "test": "test_air::test_drone_with_a_dead_rotor_falls_into_the_water",
-   "seconds": 0.587,
+   "seconds": 0.715,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -693,7 +693,7 @@
   },
   {
    "test": "test_air::test_landing_on_a_boat_in_waves",
-   "seconds": 19.373,
+   "seconds": 22.01,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -701,7 +701,7 @@
   },
   {
    "test": "test_air::test_a_drone_slides_from_a_steep_deck",
-   "seconds": 0.541,
+   "seconds": 0.815,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -709,7 +709,7 @@
   },
   {
    "test": "test_air::test_drone_finds_a_person_and_the_boat_comes",
-   "seconds": 22.814,
+   "seconds": 34.834,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -717,7 +717,7 @@
   },
   {
    "test": "test_air::test_drone_without_a_find_comes_back",
-   "seconds": 13.272,
+   "seconds": 24.03,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -725,7 +725,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-whale]",
-   "seconds": 0.224,
+   "seconds": 0.2,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -733,7 +733,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-nobody]",
-   "seconds": 0.079,
+   "seconds": 0.089,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -741,7 +741,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-pad]",
-   "seconds": 0.05,
+   "seconds": 0.058,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -749,7 +749,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-team]",
-   "seconds": 0.06,
+   "seconds": 0.059,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -757,7 +757,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-ghost]",
-   "seconds": 0.069,
+   "seconds": 0.083,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -765,7 +765,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-start]",
-   "seconds": 0.087,
+   "seconds": 0.062,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -773,7 +773,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-land]",
-   "seconds": 0.225,
+   "seconds": 0.153,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -781,7 +781,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-size]",
-   "seconds": 0.023,
+   "seconds": 0.028,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -789,7 +789,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-before]",
-   "seconds": 0.013,
+   "seconds": 0.012,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -797,7 +797,7 @@
   },
   {
    "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-probability]",
-   "seconds": 0.069,
+   "seconds": 0.064,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -805,7 +805,7 @@
   },
   {
    "test": "test_air::test_radio_does_not_reach_a_vehicle_under_water",
-   "seconds": 1.751,
+   "seconds": 2.079,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -813,7 +813,7 @@
   },
   {
    "test": "test_air::test_link_gives_every_member_its_turn",
-   "seconds": 0.018,
+   "seconds": 0.019,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -821,7 +821,7 @@
   },
   {
    "test": "test_air::test_floating_person_drifts_with_current_and_wind",
-   "seconds": 2.266,
+   "seconds": 2.612,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -829,7 +829,7 @@
   },
   {
    "test": "test_air::test_person_in_the_picture_of_the_drone",
-   "seconds": 0.041,
+   "seconds": 0.046,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -837,7 +837,7 @@
   },
   {
    "test": "test_air::test_two_swarms_in_the_air",
-   "seconds": 11.34,
+   "seconds": 12.215,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -845,7 +845,7 @@
   },
   {
    "test": "test_air::test_aircraft_flies_its_route_in_the_wind",
-   "seconds": 4.232,
+   "seconds": 4.929,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -853,7 +853,7 @@
   },
   {
    "test": "test_air::test_aircraft_without_motor_glides_into_the_sea",
-   "seconds": 1.354,
+   "seconds": 1.906,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -861,7 +861,7 @@
   },
   {
    "test": "test_air::test_aircraft_leaves_out_lanes_that_are_too_close",
-   "seconds": 0.014,
+   "seconds": 0.022,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -869,7 +869,7 @@
   },
   {
    "test": "test_air::test_gyro_makes_the_boat_calmer",
-   "seconds": 17.01,
+   "seconds": 18.582,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -877,7 +877,7 @@
   },
   {
    "test": "test_air::test_snake_robot_bends_on_its_way",
-   "seconds": 7.433,
+   "seconds": 10.478,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -885,7 +885,7 @@
   },
   {
    "test": "test_air::test_drone_swings_around_its_heading",
-   "seconds": 0.43,
+   "seconds": 0.687,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -901,7 +901,7 @@
   },
   {
    "test": "test_ardupilot::test_boat_keeps_a_heading_with_pulses",
-   "seconds": 8.665,
+   "seconds": 10.435,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -909,7 +909,7 @@
   },
   {
    "test": "test_ardupilot::test_pulse_above_the_middle_turns_to_starboard[survey_boat]",
-   "seconds": 2.985,
+   "seconds": 3.892,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -917,7 +917,7 @@
   },
   {
    "test": "test_ardupilot::test_pulse_above_the_middle_turns_to_starboard[container_ship]",
-   "seconds": 2.135,
+   "seconds": 2.852,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -925,7 +925,7 @@
   },
   {
    "test": "test_ardupilot::test_pulse_above_the_middle_turns_to_starboard[artemis]",
-   "seconds": 2.127,
+   "seconds": 3.264,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -933,7 +933,7 @@
   },
   {
    "test": "test_ardupilot::test_thrusters_of_the_rov_push_like_the_frame_of_ardusub[bluerov2_heavy]",
-   "seconds": 0.012,
+   "seconds": 0.015,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -941,7 +941,7 @@
   },
   {
    "test": "test_ardupilot::test_thrusters_of_the_rov_push_like_the_frame_of_ardusub[bluerov2_heavy_benzon]",
-   "seconds": 0.022,
+   "seconds": 0.02,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -949,7 +949,7 @@
   },
   {
    "test": "test_ardupilot::test_rov_dives",
-   "seconds": 1.843,
+   "seconds": 2.398,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -957,7 +957,7 @@
   },
   {
    "test": "test_ardupilot::test_clear_errors",
-   "seconds": 0.535,
+   "seconds": 0.603,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -965,7 +965,7 @@
   },
   {
    "test": "test_artemis::test_weight_and_stability_of_the_design",
-   "seconds": 0.032,
+   "seconds": 0.024,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -973,7 +973,7 @@
   },
   {
    "test": "test_artemis::test_top_speed",
-   "seconds": 7.582,
+   "seconds": 6.978,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -981,7 +981,7 @@
   },
   {
    "test": "test_artemis::test_turning_circle_is_inside_the_limits_of_the_imo[20]",
-   "seconds": 3.577,
+   "seconds": 4.156,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -989,7 +989,7 @@
   },
   {
    "test": "test_artemis::test_turning_circle_is_inside_the_limits_of_the_imo[35]",
-   "seconds": 3.19,
+   "seconds": 3.948,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1013,7 +1013,7 @@
   },
   {
    "test": "test_breaking::test_one_wave_has_the_exact_crest_speed_and_height",
-   "seconds": 0.05,
+   "seconds": 0.082,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1021,7 +1021,7 @@
   },
   {
    "test": "test_breaking::test_foam_covers_the_measured_area[8.0]",
-   "seconds": 2.181,
+   "seconds": 2.142,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1029,7 +1029,7 @@
   },
   {
    "test": "test_breaking::test_foam_covers_the_measured_area[12.0]",
-   "seconds": 1.839,
+   "seconds": 2.0,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1037,7 +1037,7 @@
   },
   {
    "test": "test_breaking::test_breaker_pushes_a_boat_along_with_the_waves",
-   "seconds": 48.439,
+   "seconds": 74.733,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1045,7 +1045,7 @@
   },
   {
    "test": "test_breaking::test_no_effect_in_a_gentle_sea",
-   "seconds": 4.079,
+   "seconds": 5.713,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1053,7 +1053,7 @@
   },
   {
    "test": "test_breaking::test_propeller_loses_thrust_near_the_surface_only",
-   "seconds": 14.457,
+   "seconds": 20.026,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1061,7 +1061,7 @@
   },
   {
    "test": "test_cache::test_results_are_made_once_for_the_same_input",
-   "seconds": 0.101,
+   "seconds": 0.098,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1069,7 +1069,7 @@
   },
   {
    "test": "test_cache::test_waves_near_the_coast_are_the_same_with_and_without_cache",
-   "seconds": 2.703,
+   "seconds": 4.031,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1085,7 +1085,7 @@
   },
   {
    "test": "test_camera::test_projection",
-   "seconds": 0.201,
+   "seconds": 0.209,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1093,7 +1093,7 @@
   },
   {
    "test": "test_camera::test_pan_and_tilt",
-   "seconds": 0.013,
+   "seconds": 0.01,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1101,7 +1101,7 @@
   },
   {
    "test": "test_camera::test_scenario_entries",
-   "seconds": 0.175,
+   "seconds": 0.213,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1109,7 +1109,7 @@
   },
   {
    "test": "test_camera::test_boxes",
-   "seconds": 0.11,
+   "seconds": 0.148,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1117,7 +1117,7 @@
   },
   {
    "test": "test_camera::test_other_vehicles",
-   "seconds": 0.091,
+   "seconds": 0.148,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1125,7 +1125,7 @@
   },
   {
    "test": "test_camera::test_floating_wind_turbine",
-   "seconds": 0.37,
+   "seconds": 0.472,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1133,7 +1133,7 @@
   },
   {
    "test": "test_climate::test_tide_is_that_of_noaa[golden_gate]",
-   "seconds": 0.038,
+   "seconds": 0.042,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1149,7 +1149,7 @@
   },
   {
    "test": "test_climate::test_tide_is_that_of_noaa[monterey_canyon]",
-   "seconds": 0.001,
+   "seconds": 0.003,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1165,7 +1165,7 @@
   },
   {
    "test": "test_climate::test_tide_is_that_of_noaa[maui]",
-   "seconds": 0.001,
+   "seconds": 0.003,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1181,7 +1181,7 @@
   },
   {
    "test": "test_climate::test_tidal_current_is_that_of_noaa[golden_gate]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1197,7 +1197,7 @@
   },
   {
    "test": "test_climate::test_tidal_current_is_that_of_noaa[maui]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1213,7 +1213,7 @@
   },
   {
    "test": "test_climate::test_speeds_and_factors",
-   "seconds": 0.008,
+   "seconds": 0.016,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1221,7 +1221,7 @@
   },
   {
    "test": "test_climate::test_season",
-   "seconds": 0.034,
+   "seconds": 0.041,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1229,7 +1229,7 @@
   },
   {
    "test": "test_climate::test_entries_of_the_user_go_first",
-   "seconds": 0.004,
+   "seconds": 0.005,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1269,7 +1269,7 @@
   },
   {
    "test": "test_climate::test_tidal_current_turns_in_a_run",
-   "seconds": 0.266,
+   "seconds": 0.329,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1277,7 +1277,7 @@
   },
   {
    "test": "test_climate::test_distances_are_exact",
-   "seconds": 0.022,
+   "seconds": 0.04,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1285,7 +1285,7 @@
   },
   {
    "test": "test_coastal::test_edge_function",
-   "seconds": 0.007,
+   "seconds": 0.02,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1293,7 +1293,7 @@
   },
   {
    "test": "test_coastal::test_shelter_behind_a_breakwater",
-   "seconds": 0.141,
+   "seconds": 0.288,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1309,7 +1309,7 @@
   },
   {
    "test": "test_coastal::test_height_follows_the_depth",
-   "seconds": 0.748,
+   "seconds": 1.277,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1317,7 +1317,7 @@
   },
   {
    "test": "test_coastal::test_harbor_is_calm_for_the_boats",
-   "seconds": 19.793,
+   "seconds": 27.502,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1325,7 +1325,7 @@
   },
   {
    "test": "test_contact::test_energy_of_a_right_angle_collision_after_minorsky",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1341,7 +1341,7 @@
   },
   {
    "test": "test_contact::test_energy_of_a_collision_away_from_the_middle[0.0]",
-   "seconds": 0.008,
+   "seconds": 0.018,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1357,7 +1357,7 @@
   },
   {
    "test": "test_contact::test_energy_of_a_collision_away_from_the_middle[30.0]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1373,7 +1373,7 @@
   },
   {
    "test": "test_contact::test_energy_of_a_collision_away_from_the_middle[-70.0]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1397,14 +1397,6 @@
   },
   {
    "test": "test_contact::test_friction_slides_or_sticks[0.1-True]",
-   "seconds": 0.001,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_contact::test_friction_slides_or_sticks[0.6-False]",
    "seconds": 0.002,
    "result": "passed",
    "text": "",
@@ -1412,8 +1404,16 @@
    "part": "core"
   },
   {
+   "test": "test_contact::test_friction_slides_or_sticks[0.6-False]",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
    "test": "test_contact::test_two_vehicles_keep_their_momentum",
-   "seconds": 0.052,
+   "seconds": 0.103,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1421,7 +1421,7 @@
   },
   {
    "test": "test_contact::test_nearest_points_of_a_hull_and_a_solid",
-   "seconds": 1.147,
+   "seconds": 2.109,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1429,7 +1429,7 @@
   },
   {
    "test": "test_contact::test_an_rov_stops_at_a_wall_and_a_boat_at_a_quay",
-   "seconds": 18.674,
+   "seconds": 27.655,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1452,7 +1452,7 @@
   },
   {
    "test": "test_contact::test_a_boat_does_not_pass_a_thin_pile",
-   "seconds": 2.475,
+   "seconds": 5.899,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1460,7 +1460,7 @@
   },
   {
    "test": "test_contact::test_an_rov_lies_still_on_the_ground",
-   "seconds": 2.345,
+   "seconds": 5.445,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1468,7 +1468,7 @@
   },
   {
    "test": "test_contact::test_ship_runs_aground_and_buoys_give_way",
-   "seconds": 7.352,
+   "seconds": 10.122,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1476,7 +1476,7 @@
   },
   {
    "test": "test_contact::test_nothing_changes_for_vehicles_that_touch_nothing",
-   "seconds": 8.929,
+   "seconds": 11.63,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1484,7 +1484,7 @@
   },
   {
    "test": "test_contact::test_the_command_line_tells_about_a_hit",
-   "seconds": 1.058,
+   "seconds": 1.967,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1492,7 +1492,7 @@
   },
   {
    "test": "test_contact::test_contact_can_be_switched_off_and_checks_its_entries",
-   "seconds": 0.203,
+   "seconds": 0.38,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1500,7 +1500,7 @@
   },
   {
    "test": "test_control_against_matlab::test_control_law[bluerov2_heavy]",
-   "seconds": 0.223,
+   "seconds": 0.246,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1508,7 +1508,7 @@
   },
   {
    "test": "test_control_against_matlab::test_control_law[bluerov2_heavy_benzon]",
-   "seconds": 0.213,
+   "seconds": 0.228,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1516,7 +1516,7 @@
   },
   {
    "test": "test_control_against_matlab::test_estimator[bluerov2_heavy]",
-   "seconds": 0.22,
+   "seconds": 0.281,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1532,7 +1532,7 @@
   },
   {
    "test": "test_control_against_matlab::test_estimator[bluerov2_heavy_benzon]",
-   "seconds": 0.188,
+   "seconds": 0.278,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1548,7 +1548,7 @@
   },
   {
    "test": "test_control_against_matlab::test_references[0-path0]",
-   "seconds": 0.15,
+   "seconds": 0.222,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1556,7 +1556,7 @@
   },
   {
    "test": "test_control_against_matlab::test_references[1-path1]",
-   "seconds": 0.116,
+   "seconds": 0.207,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1564,7 +1564,7 @@
   },
   {
    "test": "test_control_against_matlab::test_references[2-path2]",
-   "seconds": 0.142,
+   "seconds": 0.208,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1572,7 +1572,7 @@
   },
   {
    "test": "test_control_against_matlab::test_references[3-path3]",
-   "seconds": 0.136,
+   "seconds": 0.151,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1580,7 +1580,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_under_water[rov]",
-   "seconds": 1.692,
+   "seconds": 2.01,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1596,7 +1596,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_under_water[heavy]",
-   "seconds": 1.789,
+   "seconds": 1.938,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1612,7 +1612,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_under_water[lauv]",
-   "seconds": 1.212,
+   "seconds": 1.334,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1628,7 +1628,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_run_under_water[rov]",
-   "seconds": 2.714,
+   "seconds": 3.81,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1644,7 +1644,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_run_under_water[heavy]",
-   "seconds": 2.464,
+   "seconds": 4.79,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1660,7 +1660,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_run_under_water[lauv]",
-   "seconds": 3.704,
+   "seconds": 7.951,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1676,7 +1676,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_files_under_water[rov]",
-   "seconds": 0.054,
+   "seconds": 0.102,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1684,7 +1684,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_files_under_water[heavy]",
-   "seconds": 0.019,
+   "seconds": 0.039,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1692,7 +1692,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_files_under_water[lauv]",
-   "seconds": 0.014,
+   "seconds": 0.022,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1700,7 +1700,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_thrusters_of_the_bluerov2",
-   "seconds": 0.018,
+   "seconds": 0.029,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1708,7 +1708,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_assumed_drag_of_the_bluerov2",
-   "seconds": 0.032,
+   "seconds": 0.049,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1716,7 +1716,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_speed_of_lauv_marie",
-   "seconds": 2.025,
+   "seconds": 3.457,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1724,7 +1724,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_survey_usv",
-   "seconds": 0.308,
+   "seconds": 0.463,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1747,7 +1747,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_roll_of_the_survey_usv[False]",
-   "seconds": 4.142,
+   "seconds": 9.383,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1763,7 +1763,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_roll_of_the_survey_usv[True]",
-   "seconds": 4.568,
+   "seconds": 9.045,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1779,7 +1779,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_northern_clipper",
-   "seconds": 0.037,
+   "seconds": 0.067,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1795,7 +1795,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_thrusters_of_the_northern_clipper",
-   "seconds": 0.007,
+   "seconds": 0.015,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1803,7 +1803,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_skywalker_x8",
-   "seconds": 0.036,
+   "seconds": 0.067,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1826,7 +1826,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_level_flight_of_the_skywalker_x8",
-   "seconds": 0.029,
+   "seconds": 0.076,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1834,7 +1834,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_flight_of_the_skywalker_x8",
-   "seconds": 4.466,
+   "seconds": 10.196,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1850,7 +1850,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_eelume",
-   "seconds": 0.148,
+   "seconds": 0.327,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1866,7 +1866,7 @@
   },
   {
    "test": "test_craft_against_matlab::test_run_of_the_eelume",
-   "seconds": 33.639,
+   "seconds": 61.768,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1889,7 +1889,7 @@
   },
   {
    "test": "test_deck::test_flow_through_an_opening",
-   "seconds": 0.01,
+   "seconds": 0.027,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1897,7 +1897,7 @@
   },
   {
    "test": "test_deck::test_dam_break",
-   "seconds": 0.24,
+   "seconds": 0.627,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1913,7 +1913,7 @@
   },
   {
    "test": "test_deck::test_water_at_rest",
-   "seconds": 0.041,
+   "seconds": 0.088,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1921,7 +1921,7 @@
   },
   {
    "test": "test_deck::test_period_of_the_sloshing",
-   "seconds": 0.93,
+   "seconds": 2.171,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1929,7 +1929,7 @@
   },
   {
    "test": "test_deck::test_filling_and_emptying",
-   "seconds": 2.161,
+   "seconds": 4.993,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1937,7 +1937,7 @@
   },
   {
    "test": "test_deck::test_weight_and_free_surface",
-   "seconds": 7.063,
+   "seconds": 12.039,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1945,7 +1945,7 @@
   },
   {
    "test": "test_deck::test_ships_in_high_waves",
-   "seconds": 3.202,
+   "seconds": 6.707,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1953,7 +1953,7 @@
   },
   {
    "test": "test_deck::test_water_on_deck_is_in_the_records",
-   "seconds": 19.227,
+   "seconds": 37.079,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1961,7 +1961,7 @@
   },
   {
    "test": "test_deck::test_boat_that_capsizes_is_reported",
-   "seconds": 3.565,
+   "seconds": 5.446,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -1969,7 +1969,7 @@
   },
   {
    "test": "test_deck::test_boat_that_carries_more_water_than_it_weighs",
-   "seconds": 5.388,
+   "seconds": 9.607,
    "result": "passed",
    "text": "",
    "compare": [
@@ -1985,7 +1985,7 @@
   },
   {
    "test": "test_echo_mirrors::test_a_plate_gives_the_echo_of_an_image_source[2.0]",
-   "seconds": 0.051,
+   "seconds": 0.09,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2001,7 +2001,7 @@
   },
   {
    "test": "test_echo_mirrors::test_a_plate_gives_the_echo_of_an_image_source[5.0]",
-   "seconds": 0.053,
+   "seconds": 0.094,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2017,7 +2017,7 @@
   },
   {
    "test": "test_echo_mirrors::test_a_cylinder_gives_the_echo_of_curved_mirrors",
-   "seconds": 0.353,
+   "seconds": 0.655,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2033,7 +2033,7 @@
   },
   {
    "test": "test_echo_mirrors::test_ghosts_of_a_target_below_calm_water_have_the_range_of_image_sources",
-   "seconds": 0.066,
+   "seconds": 0.144,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2049,7 +2049,7 @@
   },
   {
    "test": "test_echo_mirrors::test_strength_of_the_ghosts_of_a_rough_ball_below_calm_water",
-   "seconds": 0.032,
+   "seconds": 0.061,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2065,7 +2065,7 @@
   },
   {
    "test": "test_echo_mirrors::test_strength_of_the_way_that_goes_over_calm_water_once",
-   "seconds": 0.149,
+   "seconds": 0.295,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2081,7 +2081,7 @@
   },
   {
    "test": "test_echo_mirrors::test_a_bundle_behind_a_bent_mirror_has_the_width_of_three_real_rays",
-   "seconds": 0.025,
+   "seconds": 0.046,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2097,7 +2097,7 @@
   },
   {
    "test": "test_echo_mirrors::test_a_corner_flashes_from_everywhere",
-   "seconds": 0.228,
+   "seconds": 0.36,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2105,7 +2105,7 @@
   },
   {
    "test": "test_echo_mirrors::test_wind_spreads_the_ghost_and_keeps_its_energy",
-   "seconds": 2.073,
+   "seconds": 3.098,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2121,7 +2121,7 @@
   },
   {
    "test": "test_echo_mirrors::test_a_flash_shows_side_lobes_and_a_rough_wall_does_not",
-   "seconds": 0.045,
+   "seconds": 0.066,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2129,7 +2129,7 @@
   },
   {
    "test": "test_echo_mirrors::test_without_mirrors_nothing_has_changed",
-   "seconds": 0.04,
+   "seconds": 0.047,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2137,7 +2137,7 @@
   },
   {
    "test": "test_echo_mirrors::test_entries_of_the_mirror",
-   "seconds": 0.0,
+   "seconds": 0.001,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2145,7 +2145,7 @@
   },
   {
    "test": "test_edit::test_everything_on_the_list_can_be_placed",
-   "seconds": 2.101,
+   "seconds": 3.632,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2153,7 +2153,7 @@
   },
   {
    "test": "test_edit::test_wrong_routes_are_found",
-   "seconds": 4.309,
+   "seconds": 7.541,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2161,7 +2161,7 @@
   },
   {
    "test": "test_edit::test_no_built_in_scenario_has_a_wrong_route",
-   "seconds": 26.96,
+   "seconds": 50.402,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2169,7 +2169,7 @@
   },
   {
    "test": "test_edit::test_save_run_and_errors",
-   "seconds": 1.12,
+   "seconds": 1.746,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2177,7 +2177,7 @@
   },
   {
    "test": "test_edit::test_other_pages_cannot_use_the_server",
-   "seconds": 0.511,
+   "seconds": 0.606,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2185,7 +2185,7 @@
   },
   {
    "test": "test_edit::test_comments_of_an_old_file_are_kept",
-   "seconds": 0.009,
+   "seconds": 0.012,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2193,7 +2193,7 @@
   },
   {
    "test": "test_edit::test_a_page_needs_no_other_file[page.html-scripts0]",
-   "seconds": 0.024,
+   "seconds": 0.02,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2201,7 +2201,7 @@
   },
   {
    "test": "test_edit::test_a_page_needs_no_other_file[edit.html-scripts1]",
-   "seconds": 0.009,
+   "seconds": 0.011,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2209,7 +2209,7 @@
   },
   {
    "test": "test_edit::test_every_platform_can_be_placed_and_its_lines_changed",
-   "seconds": 3.943,
+   "seconds": 6.062,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2217,7 +2217,7 @@
   },
   {
    "test": "test_floating::test_displaced_water_and_heave_stiffness_as_printed",
-   "seconds": 0.676,
+   "seconds": 0.922,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2254,7 +2254,7 @@
   },
   {
    "test": "test_floating::test_righting_moment",
-   "seconds": 1.794,
+   "seconds": 2.574,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2284,7 +2284,7 @@
   },
   {
    "test": "test_floating::test_free_motion_has_the_natural_period[oc3_hywind-0.02]",
-   "seconds": 7.12,
+   "seconds": 16.547,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2292,7 +2292,7 @@
   },
   {
    "test": "test_floating::test_free_motion_has_the_natural_period[oc4_semi-0.02]",
-   "seconds": 6.491,
+   "seconds": 12.392,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2300,7 +2300,7 @@
   },
   {
    "test": "test_floating::test_free_motion_has_the_natural_period[drilling_semi-0.02]",
-   "seconds": 8.138,
+   "seconds": 14.356,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2308,7 +2308,7 @@
   },
   {
    "test": "test_floating::test_free_motion_has_the_natural_period[columns-0.005]",
-   "seconds": 3.816,
+   "seconds": 6.959,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2316,7 +2316,7 @@
   },
   {
    "test": "test_floating::test_free_motion_has_the_natural_period[columns-0.06]",
-   "seconds": 3.407,
+   "seconds": 11.047,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2324,7 +2324,7 @@
   },
   {
    "test": "test_floating::test_added_mass_of_known_sections",
-   "seconds": 0.012,
+   "seconds": 0.027,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2332,7 +2332,7 @@
   },
   {
    "test": "test_floating::test_short_waves_push_a_column_as_maccamy_and_fuchs_found",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2340,7 +2340,7 @@
   },
   {
    "test": "test_floating::test_natural_periods[oc3_hywind-printed0]",
-   "seconds": 0.449,
+   "seconds": 0.662,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2370,7 +2370,7 @@
   },
   {
    "test": "test_floating::test_natural_periods[oc4_semi-printed1]",
-   "seconds": 0.578,
+   "seconds": 0.676,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2393,7 +2393,7 @@
   },
   {
    "test": "test_floating::test_natural_periods[issc_tlp-printed2]",
-   "seconds": 0.158,
+   "seconds": 0.278,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2430,7 +2430,7 @@
   },
   {
    "test": "test_floating::test_natural_periods[drilling_semi-printed3]",
-   "seconds": 0.169,
+   "seconds": 0.446,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2453,7 +2453,7 @@
   },
   {
    "test": "test_floating::test_free_heave_of_the_drilling_platform_dies_out_as_in_the_tank",
-   "seconds": 3.466,
+   "seconds": 10.099,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2476,7 +2476,7 @@
   },
   {
    "test": "test_floating::test_platform_stays_where_it_is_at_rest[oc3_hywind]",
-   "seconds": 2.317,
+   "seconds": 5.233,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2484,7 +2484,7 @@
   },
   {
    "test": "test_floating::test_platform_stays_where_it_is_at_rest[oc4_semi]",
-   "seconds": 2.62,
+   "seconds": 5.098,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2492,7 +2492,7 @@
   },
   {
    "test": "test_floating::test_platform_stays_where_it_is_at_rest[issc_tlp]",
-   "seconds": 2.165,
+   "seconds": 3.392,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2500,7 +2500,7 @@
   },
   {
    "test": "test_floating::test_platform_stays_where_it_is_at_rest[drilling_semi]",
-   "seconds": 2.521,
+   "seconds": 4.382,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2508,7 +2508,7 @@
   },
   {
    "test": "test_floating::test_tension_leg_platform_swings_up_and_down_with_its_stiff_tendons",
-   "seconds": 4.633,
+   "seconds": 12.428,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2516,7 +2516,7 @@
   },
   {
    "test": "test_floating::test_long_waves_lift_the_platform_and_short_waves_do_not",
-   "seconds": 21.042,
+   "seconds": 37.74,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2524,7 +2524,7 @@
   },
   {
    "test": "test_floating::test_command_line_for_the_designer",
-   "seconds": 0.886,
+   "seconds": 1.781,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2532,7 +2532,7 @@
   },
   {
    "test": "test_floating::test_own_platform_next_to_a_scenario",
-   "seconds": 1.586,
+   "seconds": 4.406,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2540,7 +2540,7 @@
   },
   {
    "test": "test_floating::test_vehicle_cannot_go_through_a_column[bluerov2_heavy-start0-0-course0-0.02]",
-   "seconds": 17.274,
+   "seconds": 29.325,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2548,7 +2548,7 @@
   },
   {
    "test": "test_floating::test_vehicle_cannot_go_through_a_column[survey_usv-start1-0-course1-0.02]",
-   "seconds": 20.815,
+   "seconds": 30.606,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2556,7 +2556,7 @@
   },
   {
    "test": "test_floating::test_rov_stops_at_a_chain",
-   "seconds": 12.882,
+   "seconds": 21.498,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2564,7 +2564,7 @@
   },
   {
    "test": "test_floating::test_warning_when_the_platform_would_turn_over",
-   "seconds": 0.474,
+   "seconds": 0.845,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2572,7 +2572,7 @@
   },
   {
    "test": "test_floating::test_all_platforms_are_offered",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2580,7 +2580,7 @@
   },
   {
    "test": "test_floating::test_turned_platform_comes_back",
-   "seconds": 2.08,
+   "seconds": 3.82,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2588,7 +2588,7 @@
   },
   {
    "test": "test_floating::test_draft_is_the_lowest_edge",
-   "seconds": 0.996,
+   "seconds": 1.824,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2596,7 +2596,7 @@
   },
   {
    "test": "test_floes::test_equation_4_gives_its_own_table[KCS-230.0-32.2-58.0-18.0-7.64]",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2612,7 +2612,7 @@
   },
   {
    "test": "test_floes::test_equation_4_gives_its_own_table[JBC-280.0-45.0-61.0-50.0-5.5]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2652,7 +2652,7 @@
   },
   {
    "test": "test_floes::test_tile_has_the_size_and_the_cover[3.0-0.6]",
-   "seconds": 0.516,
+   "seconds": 0.819,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2660,7 +2660,7 @@
   },
   {
    "test": "test_floes::test_tile_has_the_size_and_the_cover[0.2-0.7]",
-   "seconds": 0.524,
+   "seconds": 0.871,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2668,7 +2668,7 @@
   },
   {
    "test": "test_floes::test_tile_has_the_size_and_the_cover[1.5-0.4]",
-   "seconds": 0.45,
+   "seconds": 0.734,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2676,7 +2676,7 @@
   },
   {
    "test": "test_floes::test_tile_has_the_size_and_the_cover[3.0-0.8]",
-   "seconds": 0.542,
+   "seconds": 0.859,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2684,7 +2684,7 @@
   },
   {
    "test": "test_floes::test_size_of_the_pieces_follows_the_thickness",
-   "seconds": 0.842,
+   "seconds": 1.294,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2692,7 +2692,7 @@
   },
   {
    "test": "test_floes::test_a_single_hit_keeps_the_momentum[0.2]",
-   "seconds": 0.659,
+   "seconds": 1.067,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2700,7 +2700,7 @@
   },
   {
    "test": "test_floes::test_a_single_hit_keeps_the_momentum[0.5]",
-   "seconds": 0.623,
+   "seconds": 1.048,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2708,7 +2708,7 @@
   },
   {
    "test": "test_floes::test_a_single_hit_keeps_the_momentum[0.9]",
-   "seconds": 0.61,
+   "seconds": 0.998,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2716,7 +2716,7 @@
   },
   {
    "test": "test_floes::test_water_stops_a_piece",
-   "seconds": 0.656,
+   "seconds": 1.014,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2724,7 +2724,7 @@
   },
   {
    "test": "test_floes::test_no_piece_gets_faster_than_the_boat",
-   "seconds": 4.558,
+   "seconds": 8.552,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2732,7 +2732,7 @@
   },
   {
    "test": "test_floes::test_whole_ice_stops_the_pieces",
-   "seconds": 0.659,
+   "seconds": 1.327,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2740,7 +2740,7 @@
   },
   {
    "test": "test_floes::test_single_pieces_against_tank_tests[0.6-0.12-4.2]",
-   "seconds": 21.444,
+   "seconds": 38.301,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2756,7 +2756,7 @@
   },
   {
    "test": "test_floes::test_single_pieces_against_tank_tests[0.6-0.18-10.3]",
-   "seconds": 14.793,
+   "seconds": 20.882,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2772,7 +2772,7 @@
   },
   {
    "test": "test_floes::test_single_pieces_against_tank_tests[0.7-0.12-6.8]",
-   "seconds": 19.848,
+   "seconds": 32.076,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2788,7 +2788,7 @@
   },
   {
    "test": "test_floes::test_single_pieces_against_tank_tests[0.7-0.18-14.4]",
-   "seconds": 18.294,
+   "seconds": 33.412,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2804,7 +2804,7 @@
   },
   {
    "test": "test_floes::test_boats_in_a_field_of_pieces",
-   "seconds": 11.858,
+   "seconds": 18.923,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2812,7 +2812,7 @@
   },
   {
    "test": "test_floes::test_entries_of_the_floes",
-   "seconds": 0.534,
+   "seconds": 0.601,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2820,7 +2820,7 @@
   },
   {
    "test": "test_floes::test_freezing_point_and_viscosity",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2843,7 +2843,7 @@
   },
   {
    "test": "test_floes::test_water_under_ice_is_at_its_freezing_point",
-   "seconds": 0.962,
+   "seconds": 1.138,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2851,7 +2851,7 @@
   },
   {
    "test": "test_floes::test_cold_water_slows_a_ship",
-   "seconds": 0.033,
+   "seconds": 0.059,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2859,7 +2859,7 @@
   },
   {
    "test": "test_floes::test_a_vehicle_gets_heavier_in_lighter_water",
-   "seconds": 0.389,
+   "seconds": 0.716,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2867,7 +2867,7 @@
   },
   {
    "test": "test_gazebo::test_world_has_all_vehicles",
-   "seconds": 13.811,
+   "seconds": 24.067,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2875,7 +2875,7 @@
   },
   {
    "test": "test_gazebo::test_array_sizes_in_the_shaders_are_plain_numbers",
-   "seconds": 0.005,
+   "seconds": 0.008,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2883,7 +2883,7 @@
   },
   {
    "test": "test_gazebo::test_names_that_are_already_in_use",
-   "seconds": 0.044,
+   "seconds": 0.062,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2891,7 +2891,7 @@
   },
   {
    "test": "test_gazebo::test_loose_objects_and_the_gripper_are_in_the_world",
-   "seconds": 8.815,
+   "seconds": 12.907,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2899,7 +2899,7 @@
   },
   {
    "test": "test_gazebo::test_every_link_of_a_snake_robot_has_its_own_shape",
-   "seconds": 11.595,
+   "seconds": 16.248,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2907,7 +2907,7 @@
   },
   {
    "test": "test_gazebo::test_a_floating_wind_turbine_has_its_blades_and_lines",
-   "seconds": 10.256,
+   "seconds": 15.48,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2915,7 +2915,7 @@
   },
   {
    "test": "test_gazebo::test_first_place_of_the_camera",
-   "seconds": 11.614,
+   "seconds": 18.528,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2923,7 +2923,7 @@
   },
   {
    "test": "test_gripper::test_a_sphere_sinks_as_the_formula_says",
-   "seconds": 0.055,
+   "seconds": 0.089,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2939,7 +2939,7 @@
   },
   {
    "test": "test_gripper::test_a_light_box_floats_with_the_right_draft",
-   "seconds": 0.214,
+   "seconds": 0.418,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2947,7 +2947,7 @@
   },
   {
    "test": "test_gripper::test_friction_on_the_seabed",
-   "seconds": 0.124,
+   "seconds": 0.208,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2963,7 +2963,7 @@
   },
   {
    "test": "test_gripper::test_an_object_as_heavy_as_water_follows_the_waves",
-   "seconds": 0.213,
+   "seconds": 0.269,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2971,7 +2971,7 @@
   },
   {
    "test": "test_gripper::test_taking_an_object_keeps_the_momentum_and_loses_energy",
-   "seconds": 0.016,
+   "seconds": 0.021,
    "result": "passed",
    "text": "",
    "compare": [
@@ -2987,7 +2987,7 @@
   },
   {
    "test": "test_gripper::test_weight_of_the_object_pulls_the_bow_down_and_goes_with_it",
-   "seconds": 0.012,
+   "seconds": 0.018,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -2995,7 +2995,7 @@
   },
   {
    "test": "test_gripper::test_jaws_need_the_right_width_and_place",
-   "seconds": 0.096,
+   "seconds": 0.184,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3003,7 +3003,7 @@
   },
   {
    "test": "test_gripper::test_carry_an_object_to_its_place",
-   "seconds": 11.087,
+   "seconds": 20.312,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3019,7 +3019,7 @@
   },
   {
    "test": "test_gripper::test_load_of_the_jaws_and_the_loss_of_a_heavy_object",
-   "seconds": 6.898,
+   "seconds": 11.333,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3035,7 +3035,7 @@
   },
   {
    "test": "test_gripper::test_wrong_objects_get_a_clear_message[change0-type must be one of]",
-   "seconds": 0.002,
+   "seconds": 0.004,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3043,7 +3043,7 @@
   },
   {
    "test": "test_gripper::test_wrong_objects_get_a_clear_message[change1-needs 2 sizes]",
-   "seconds": 0.002,
+   "seconds": 0.004,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3051,7 +3051,7 @@
   },
   {
    "test": "test_gripper::test_wrong_objects_get_a_clear_message[change2-mass must be above zero]",
-   "seconds": 0.002,
+   "seconds": 0.004,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3059,7 +3059,7 @@
   },
   {
    "test": "test_gripper::test_wrong_objects_get_a_clear_message[change3-unknown entries]",
-   "seconds": 0.027,
+   "seconds": 0.14,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3067,7 +3067,7 @@
   },
   {
    "test": "test_gripper::test_wrong_objects_get_a_clear_message[change4-at needs north and east]",
-   "seconds": 0.003,
+   "seconds": 0.009,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3075,7 +3075,7 @@
   },
   {
    "test": "test_gripper::test_wrong_missions_get_a_clear_message",
-   "seconds": 0.056,
+   "seconds": 0.176,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3099,7 +3099,7 @@
   },
   {
    "test": "test_ice::test_level_ice_against_the_towing_tank",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3123,78 +3123,6 @@
   },
   {
    "test": "test_ice::test_channel_of_the_ice_class_rules",
-   "seconds": 0.001,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_ship_keeps_the_speed_of_the_balance",
-   "seconds": 29.567,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_thick_ice_stops_the_ship",
-   "seconds": 9.511,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_turning_circle_in_ice",
-   "seconds": 38.26,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_a_channel_is_shared_and_boats_cannot_break_ice",
-   "seconds": 17.357,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_underwater_vehicle_stays_below_the_ice",
-   "seconds": 3.007,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_waves_lose_height_in_the_ice",
-   "seconds": 0.307,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_whole_ice_stops_short_waves_and_long_waves_break_it",
-   "seconds": 1.315,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_way_through_two_pieces_of_ice",
-   "seconds": 0.261,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_ice::test_wrong_entries_are_refused",
    "seconds": 0.002,
    "result": "passed",
    "text": "",
@@ -3202,8 +3130,80 @@
    "part": "core"
   },
   {
+   "test": "test_ice::test_ship_keeps_the_speed_of_the_balance",
+   "seconds": 47.472,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_thick_ice_stops_the_ship",
+   "seconds": 13.939,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_turning_circle_in_ice",
+   "seconds": 61.538,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_a_channel_is_shared_and_boats_cannot_break_ice",
+   "seconds": 39.683,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_underwater_vehicle_stays_below_the_ice",
+   "seconds": 8.231,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_waves_lose_height_in_the_ice",
+   "seconds": 0.907,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_whole_ice_stops_short_waves_and_long_waves_break_it",
+   "seconds": 2.731,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_way_through_two_pieces_of_ice",
+   "seconds": 0.569,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_wrong_entries_are_refused",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
    "test": "test_ice::test_old_channel_costs_less_than_level_ice",
-   "seconds": 13.536,
+   "seconds": 19.985,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3211,7 +3211,7 @@
   },
   {
    "test": "test_ice::test_resistance_of_the_example_of_holtrop",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3227,7 +3227,7 @@
   },
   {
    "test": "test_ice::test_turning_circle_meets_the_standard_of_the_imo",
-   "seconds": 1.138,
+   "seconds": 1.604,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3250,7 +3250,7 @@
   },
   {
    "test": "test_ice::test_thrust_falls_with_the_speed",
-   "seconds": 0.02,
+   "seconds": 0.039,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3258,7 +3258,7 @@
   },
   {
    "test": "test_ice::test_ship_follows_a_path_and_stays",
-   "seconds": 15.109,
+   "seconds": 25.51,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3266,7 +3266,7 @@
   },
   {
    "test": "test_ice::test_drawing_of_a_known_hull",
-   "seconds": 0.276,
+   "seconds": 0.299,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3310,7 +3310,7 @@
   },
   {
    "test": "test_ice::test_righting_arm_from_a_drawing",
-   "seconds": 0.044,
+   "seconds": 0.06,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3318,7 +3318,7 @@
   },
   {
    "test": "test_ice::test_righting_arm_of_nivalis",
-   "seconds": 0.041,
+   "seconds": 0.037,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3326,7 +3326,7 @@
   },
   {
    "test": "test_ice::test_forces_of_the_ice_never_drive_a_ship",
-   "seconds": 0.802,
+   "seconds": 0.918,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3342,7 +3342,7 @@
   },
   {
    "test": "test_icing::test_measured_cases",
-   "seconds": 0.008,
+   "seconds": 0.024,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3365,7 +3365,7 @@
   },
   {
    "test": "test_icing::test_wind_from_behind",
-   "seconds": 0.047,
+   "seconds": 0.076,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3381,7 +3381,7 @@
   },
   {
    "test": "test_icing::test_allowance_by_hand",
-   "seconds": 0.061,
+   "seconds": 0.118,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3389,7 +3389,7 @@
   },
   {
    "test": "test_icing::test_ship_with_ice_floats_at_rest[artemis]",
-   "seconds": 0.987,
+   "seconds": 2.075,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3397,7 +3397,7 @@
   },
   {
    "test": "test_icing::test_ship_with_ice_floats_at_rest[supply_vessel]",
-   "seconds": 1.095,
+   "seconds": 1.755,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3405,7 +3405,7 @@
   },
   {
    "test": "test_icing::test_ship_with_ice_floats_at_rest[northern_clipper]",
-   "seconds": 1.017,
+   "seconds": 1.537,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3413,7 +3413,7 @@
   },
   {
    "test": "test_icing::test_ship_with_ice_floats_at_rest[container_ship]",
-   "seconds": 0.823,
+   "seconds": 1.393,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3421,7 +3421,7 @@
   },
   {
    "test": "test_icing::test_ship_with_ice_floats_at_rest[otter]",
-   "seconds": 1.413,
+   "seconds": 1.707,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3429,7 +3429,7 @@
   },
   {
    "test": "test_icing::test_roll_gets_slower",
-   "seconds": 3.104,
+   "seconds": 4.615,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3445,7 +3445,7 @@
   },
   {
    "test": "test_icing::test_ice_grows_in_the_storm",
-   "seconds": 0.773,
+   "seconds": 1.226,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3453,7 +3453,7 @@
   },
   {
    "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change0]",
-   "seconds": 0.053,
+   "seconds": 0.105,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3461,7 +3461,7 @@
   },
   {
    "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change1]",
-   "seconds": 0.023,
+   "seconds": 0.049,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3469,7 +3469,7 @@
   },
   {
    "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change2]",
-   "seconds": 0.021,
+   "seconds": 0.046,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3477,7 +3477,7 @@
   },
   {
    "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change3]",
-   "seconds": 0.033,
+   "seconds": 0.038,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3485,7 +3485,7 @@
   },
   {
    "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change4]",
-   "seconds": 0.04,
+   "seconds": 0.047,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3493,7 +3493,7 @@
   },
   {
    "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change5]",
-   "seconds": 0.809,
+   "seconds": 1.137,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3501,7 +3501,7 @@
   },
   {
    "test": "test_icing::test_ships_outside_the_measurements",
-   "seconds": 0.219,
+   "seconds": 0.394,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3509,7 +3509,7 @@
   },
   {
    "test": "test_icing::test_wrong_entries[entry0-hours]",
-   "seconds": 0.027,
+   "seconds": 0.029,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3517,7 +3517,7 @@
   },
   {
    "test": "test_icing::test_wrong_entries[entry1-only one]",
-   "seconds": 0.025,
+   "seconds": 0.031,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3525,7 +3525,7 @@
   },
   {
    "test": "test_icing::test_wrong_entries[entry2-negative]",
-   "seconds": 0.021,
+   "seconds": 0.032,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3533,7 +3533,7 @@
   },
   {
    "test": "test_icing::test_wrong_entries[entry3-number]",
-   "seconds": 0.017,
+   "seconds": 0.031,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3541,7 +3541,7 @@
   },
   {
    "test": "test_icing::test_wrong_entries[6-hours: 6]",
-   "seconds": 0.022,
+   "seconds": 0.029,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3549,7 +3549,7 @@
   },
   {
    "test": "test_icing::test_only_ships",
-   "seconds": 0.039,
+   "seconds": 0.07,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3557,7 +3557,7 @@
   },
   {
    "test": "test_icing::test_only_in_cold_air[sea0]",
-   "seconds": 0.147,
+   "seconds": 0.247,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3565,7 +3565,7 @@
   },
   {
    "test": "test_icing::test_only_in_cold_air[sea1]",
-   "seconds": 0.115,
+   "seconds": 0.264,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3573,7 +3573,7 @@
   },
   {
    "test": "test_icing::test_only_in_cold_air[sea2]",
-   "seconds": 0.166,
+   "seconds": 0.293,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3581,7 +3581,7 @@
   },
   {
    "test": "test_icing::test_only_in_cold_air[sea3]",
-   "seconds": 0.156,
+   "seconds": 0.302,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3589,7 +3589,7 @@
   },
   {
    "test": "test_icing::test_cold_air_is_heavier",
-   "seconds": 0.011,
+   "seconds": 0.024,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3597,7 +3597,7 @@
   },
   {
    "test": "test_icing::test_barometer_and_drone_in_cold_air",
-   "seconds": 0.042,
+   "seconds": 0.08,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3605,7 +3605,7 @@
   },
   {
    "test": "test_icing::test_ice_in_the_records",
-   "seconds": 0.139,
+   "seconds": 0.256,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3613,7 +3613,7 @@
   },
   {
    "test": "test_icing::test_ice_in_the_viewer",
-   "seconds": 11.402,
+   "seconds": 22.061,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3621,7 +3621,7 @@
   },
   {
    "test": "test_identify::test_the_true_model_predicts_its_own_recording",
-   "seconds": 2.003,
+   "seconds": 3.763,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3629,7 +3629,7 @@
   },
   {
    "test": "test_identify::test_finds_the_coefficients_of_another_vehicle",
-   "seconds": 4.546,
+   "seconds": 8.175,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3637,7 +3637,7 @@
   },
   {
    "test": "test_identify::test_axes_of_ros_and_shares_of_the_pulse",
-   "seconds": 0.748,
+   "seconds": 1.384,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3645,7 +3645,7 @@
   },
   {
    "test": "test_identify::test_coriolis_of_many_velocities",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3653,7 +3653,7 @@
   },
   {
    "test": "test_identify::test_a_gap_is_left_out_and_wrong_names_are_reported",
-   "seconds": 0.283,
+   "seconds": 0.618,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3661,7 +3661,7 @@
   },
   {
    "test": "test_identify::test_command_writes_a_vehicle_that_runs",
-   "seconds": 3.464,
+   "seconds": 7.06,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3669,7 +3669,7 @@
   },
   {
    "test": "test_instruments::test_hit_is_the_same_as_cast_and_the_normals_belong_to_the_surface",
-   "seconds": 0.114,
+   "seconds": 0.18,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3677,7 +3677,7 @@
   },
   {
    "test": "test_instruments::test_flat_seabed_shows_the_law_of_lambert[6.0]",
-   "seconds": 0.021,
+   "seconds": 0.049,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3693,7 +3693,7 @@
   },
   {
    "test": "test_instruments::test_flat_seabed_shows_the_law_of_lambert[12.0]",
-   "seconds": 0.019,
+   "seconds": 0.026,
    "result": "passed",
    "text": "",
    "compare": [
@@ -3709,7 +3709,7 @@
   },
   {
    "test": "test_instruments::test_length_of_a_shadow",
-   "seconds": 0.007,
+   "seconds": 0.012,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3717,7 +3717,7 @@
   },
   {
    "test": "test_instruments::test_grain_has_the_statistics_of_many_scatterers",
-   "seconds": 0.717,
+   "seconds": 1.4,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3725,7 +3725,7 @@
   },
   {
    "test": "test_instruments::test_ctd_reads_the_layers",
-   "seconds": 0.024,
+   "seconds": 0.056,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3733,7 +3733,7 @@
   },
   {
    "test": "test_instruments::test_adcp_against_the_formulas_of_the_maker",
-   "seconds": 0.039,
+   "seconds": 0.063,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3741,7 +3741,7 @@
   },
   {
    "test": "test_instruments::test_adcp_loses_the_last_part_above_the_seabed",
-   "seconds": 0.032,
+   "seconds": 0.048,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3749,7 +3749,7 @@
   },
   {
    "test": "test_instruments::test_anemometer_gives_the_apparent_wind",
-   "seconds": 0.195,
+   "seconds": 0.265,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3757,7 +3757,7 @@
   },
   {
    "test": "test_instruments::test_magnetometer_shows_the_earth_and_a_steel_body",
-   "seconds": 0.032,
+   "seconds": 0.04,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3765,7 +3765,7 @@
   },
   {
    "test": "test_instruments::test_transmissometer_and_visibility",
-   "seconds": 0.01,
+   "seconds": 0.015,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3773,7 +3773,7 @@
   },
   {
    "test": "test_instruments::test_hydrophone_hears_a_near_ship_louder",
-   "seconds": 0.186,
+   "seconds": 0.229,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3781,7 +3781,7 @@
   },
   {
    "test": "test_instruments::test_lbl_error_comes_from_the_assumed_sound_speed",
-   "seconds": 0.055,
+   "seconds": 0.069,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3789,7 +3789,7 @@
   },
   {
    "test": "test_instruments::test_lbl_does_not_go_through_structures",
-   "seconds": 0.014,
+   "seconds": 0.015,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3797,7 +3797,7 @@
   },
   {
    "test": "test_instruments::test_navigation_with_lbl_stays_near_the_truth",
-   "seconds": 8.876,
+   "seconds": 17.946,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3805,7 +3805,7 @@
   },
   {
    "test": "test_instruments::test_battery_gives_its_energy_and_then_the_vehicle_stops",
-   "seconds": 0.563,
+   "seconds": 1.249,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3813,7 +3813,7 @@
   },
   {
    "test": "test_instruments::test_battery_switches_off_when_the_load_is_too_large",
-   "seconds": 0.127,
+   "seconds": 0.27,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3821,7 +3821,7 @@
   },
   {
    "test": "test_instruments::test_battery_of_the_bluerov",
-   "seconds": 0.014,
+   "seconds": 0.029,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3829,7 +3829,7 @@
   },
   {
    "test": "test_instruments::test_wrong_settings_are_reported",
-   "seconds": 0.086,
+   "seconds": 0.197,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3837,7 +3837,7 @@
   },
   {
    "test": "test_instruments::test_new_sensors_do_not_change_the_noise_of_the_old_ones",
-   "seconds": 0.051,
+   "seconds": 0.096,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3845,7 +3845,7 @@
   },
   {
    "test": "test_instruments::test_files_of_a_run",
-   "seconds": 0.72,
+   "seconds": 1.358,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3853,7 +3853,7 @@
   },
   {
    "test": "test_lamps::test_light_of_a_lamp_in_all_directions",
-   "seconds": 0.01,
+   "seconds": 0.022,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3861,7 +3861,7 @@
   },
   {
    "test": "test_lamps::test_entries_of_the_lamps",
-   "seconds": 0.169,
+   "seconds": 0.351,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3885,7 +3885,7 @@
   },
   {
    "test": "test_lamps::test_one_wave_focuses_the_light",
-   "seconds": 0.099,
+   "seconds": 0.159,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3893,7 +3893,7 @@
   },
   {
    "test": "test_lamps::test_light_maps_lose_no_light_and_become_soft",
-   "seconds": 0.076,
+   "seconds": 0.13,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3901,7 +3901,7 @@
   },
   {
    "test": "test_lamps::test_red_light_is_lost_first",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3909,7 +3909,7 @@
   },
   {
    "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-otter]",
-   "seconds": 0.573,
+   "seconds": 0.93,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3917,7 +3917,7 @@
   },
   {
    "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-bluerov2_heavy]",
-   "seconds": 0.192,
+   "seconds": 0.364,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3925,7 +3925,7 @@
   },
   {
    "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-remus100]",
-   "seconds": 0.111,
+   "seconds": 0.258,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3933,7 +3933,7 @@
   },
   {
    "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-survey_boat]",
-   "seconds": 0.291,
+   "seconds": 0.461,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -3941,278 +3941,6 @@
   },
   {
    "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-supply_vessel]",
-   "seconds": 0.337,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-container_ship]",
-   "seconds": 0.255,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-artemis]",
-   "seconds": 0.338,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-rexrov2]",
-   "seconds": 0.211,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-x500]",
-   "seconds": 0.135,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-skywalker_x8]",
-   "seconds": 0.221,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-eelume]",
-   "seconds": 0.397,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-otter]",
-   "seconds": 0.522,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-bluerov2_heavy]",
-   "seconds": 0.211,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-remus100]",
-   "seconds": 0.134,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-survey_boat]",
-   "seconds": 0.27,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-supply_vessel]",
-   "seconds": 0.286,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-container_ship]",
-   "seconds": 0.198,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-artemis]",
-   "seconds": 0.264,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-rexrov2]",
-   "seconds": 0.2,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-x500]",
-   "seconds": 0.131,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-skywalker_x8]",
-   "seconds": 0.227,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-eelume]",
-   "seconds": 0.335,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_names",
-   "seconds": 0.386,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_the_same_seed_gives_the_same_episode",
-   "seconds": 0.898,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_an_episode_is_the_run_of_the_scenario",
-   "seconds": 2.5,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[otter]",
-   "seconds": 0.183,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[bluerov2_heavy]",
-   "seconds": 0.343,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[remus100]",
-   "seconds": 0.05,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[survey_boat]",
-   "seconds": 0.332,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[supply_vessel]",
-   "seconds": 0.304,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[container_ship]",
-   "seconds": 0.074,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[artemis]",
-   "seconds": 0.12,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[rexrov2]",
-   "seconds": 0.416,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[x500]",
-   "seconds": 0.215,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[skywalker_x8]",
-   "seconds": 0.081,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_commands[eelume]",
-   "seconds": 0.112,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_reward_of_the_way_to_the_goal",
-   "seconds": 0.864,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_goal_in_body_axes",
-   "seconds": 0.034,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_learning::test_a_wall_is_seen_and_ends_the_episode",
    "seconds": 0.546,
    "result": "passed",
    "text": "",
@@ -4220,8 +3948,280 @@
    "part": "core"
   },
   {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-container_ship]",
+   "seconds": 0.478,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-artemis]",
+   "seconds": 0.556,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-rexrov2]",
+   "seconds": 0.384,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-x500]",
+   "seconds": 0.259,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-skywalker_x8]",
+   "seconds": 0.356,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-eelume]",
+   "seconds": 0.612,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-otter]",
+   "seconds": 1.071,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-bluerov2_heavy]",
+   "seconds": 0.429,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-remus100]",
+   "seconds": 0.269,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-survey_boat]",
+   "seconds": 0.598,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-supply_vessel]",
+   "seconds": 0.789,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-container_ship]",
+   "seconds": 0.741,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-artemis]",
+   "seconds": 0.622,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-rexrov2]",
+   "seconds": 0.449,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-x500]",
+   "seconds": 0.297,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-skywalker_x8]",
+   "seconds": 0.447,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-eelume]",
+   "seconds": 0.979,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_names",
+   "seconds": 1.205,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_same_seed_gives_the_same_episode",
+   "seconds": 2.75,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_an_episode_is_the_run_of_the_scenario",
+   "seconds": 6.35,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[otter]",
+   "seconds": 0.393,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[bluerov2_heavy]",
+   "seconds": 0.852,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[remus100]",
+   "seconds": 0.126,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[survey_boat]",
+   "seconds": 0.945,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[supply_vessel]",
+   "seconds": 0.827,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[container_ship]",
+   "seconds": 0.181,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[artemis]",
+   "seconds": 0.248,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[rexrov2]",
+   "seconds": 0.911,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[x500]",
+   "seconds": 0.289,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[skywalker_x8]",
+   "seconds": 0.129,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[eelume]",
+   "seconds": 0.211,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_reward_of_the_way_to_the_goal",
+   "seconds": 1.543,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_goal_in_body_axes",
+   "seconds": 0.055,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_a_wall_is_seen_and_ends_the_episode",
+   "seconds": 0.936,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
    "test": "test_learning::test_hold_and_own_task",
-   "seconds": 0.094,
+   "seconds": 0.178,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4229,7 +4229,7 @@
   },
   {
    "test": "test_learning::test_film_of_an_episode",
-   "seconds": 0.427,
+   "seconds": 0.681,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4245,7 +4245,7 @@
   },
   {
    "test": "test_learning::test_wrong_settings[wrong1]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4253,7 +4253,167 @@
   },
   {
    "test": "test_learning::test_distance_and_time_fit_the_turning_circle",
-   "seconds": 0.255,
+   "seconds": 0.398,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_strength_follows_annex_1",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_what_others_see[container_ship]",
+   "seconds": 0.075,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_what_others_see[nivalis]",
+   "seconds": 0.02,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_what_others_see[artemis]",
+   "seconds": 0.015,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_what_others_see[supply_vessel]",
+   "seconds": 0.078,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_what_others_see[northern_clipper]",
+   "seconds": 0.014,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_what_others_see[survey_boat]",
+   "seconds": 0.084,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_what_others_see[survey_usv]",
+   "seconds": 0.09,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_what_others_see[otter]",
+   "seconds": 0.318,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_places_on_ships[container_ship]",
+   "seconds": 0.072,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_places_on_ships[nivalis]",
+   "seconds": 0.019,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_places_on_ships[artemis]",
+   "seconds": 0.017,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_places_on_ships[supply_vessel]",
+   "seconds": 0.082,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_places_on_ships[northern_clipper]",
+   "seconds": 0.014,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_other_states",
+   "seconds": 0.085,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_search_lights_only_in_ice",
+   "seconds": 0.022,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_other_vehicles",
+   "seconds": 0.682,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_harbor_at_night",
+   "seconds": 4.715,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_page_has_the_lights",
+   "seconds": 0.007,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lights::test_gazebo_says_that_it_has_no_night",
+   "seconds": 4.887,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4261,7 +4421,7 @@
   },
   {
    "test": "test_maneuvers::test_turning_circle_of_mss",
-   "seconds": 13.393,
+   "seconds": 31.535,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4284,7 +4444,7 @@
   },
   {
    "test": "test_maneuvers::test_zigzag_of_mss",
-   "seconds": 15.151,
+   "seconds": 25.573,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4307,7 +4467,7 @@
   },
   {
    "test": "test_maneuvers::test_pull_out_of_mss[1]",
-   "seconds": 30.064,
+   "seconds": 55.195,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4323,7 +4483,7 @@
   },
   {
    "test": "test_maneuvers::test_pull_out_of_mss[-1]",
-   "seconds": 40.91,
+   "seconds": 43.257,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4339,7 +4499,7 @@
   },
   {
    "test": "test_maneuvers::test_rudder_step_and_simulator_of_mss",
-   "seconds": 19.007,
+   "seconds": 22.889,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4362,7 +4522,7 @@
   },
   {
    "test": "test_maneuvers::test_simulators_of_mss[sim_otter_1-Otter: heading steps, 1000 s-SIMotter.m of MSS-1e-05]",
-   "seconds": 12.501,
+   "seconds": 17.851,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4378,7 +4538,7 @@
   },
   {
    "test": "test_maneuvers::test_simulators_of_mss[sim_otter_2-Otter: waypoints, 1000 s-SIMotter.m of MSS-1e-05]",
-   "seconds": 10.527,
+   "seconds": 25.955,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4394,7 +4554,7 @@
   },
   {
    "test": "test_maneuvers::test_simulators_of_mss[sim_osv-Supply vessel: dynamic positioning, 250 s-SIMosv.m of MSS, November 2025-1e-06]",
-   "seconds": 8.059,
+   "seconds": 14.556,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4410,7 +4570,7 @@
   },
   {
    "test": "test_maneuvers::test_simulators_of_mss[sim_remus_1-REMUS 100: steps of heading and depth, 1400 s-SIMremus100.m of MSS-0.0001]",
-   "seconds": 18.679,
+   "seconds": 36.706,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4426,7 +4586,7 @@
   },
   {
    "test": "test_maneuvers::test_simulators_of_mss[sim_remus_3-REMUS 100: waypoints, 1400 s-SIMremus100.m of MSS-0.001]",
-   "seconds": 18.757,
+   "seconds": 34.072,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4442,7 +4602,7 @@
   },
   {
    "test": "test_maneuvers::test_simulators_of_mss[zigzag_remus-REMUS 100: zigzag 20-20, 100 s-zigzag6dof.m of MSS-1e-06]",
-   "seconds": 3.529,
+   "seconds": 5.29,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4458,7 +4618,7 @@
   },
   {
    "test": "test_maneuvers::test_turning_circle_of_the_paper[3.0-1248-873-None]",
-   "seconds": 10.559,
+   "seconds": 10.756,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4474,7 +4634,7 @@
   },
   {
    "test": "test_maneuvers::test_turning_circle_of_the_paper[0.5-1110-808--263]",
-   "seconds": 5.985,
+   "seconds": 12.142,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4490,7 +4650,7 @@
   },
   {
    "test": "test_maneuvers::test_turning_circle_of_the_paper[0.3-957-731--236]",
-   "seconds": 5.017,
+   "seconds": 14.08,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4513,7 +4673,7 @@
   },
   {
    "test": "test_maneuvers::test_zigzag_of_the_paper[3.0-peaks0]",
-   "seconds": 7.665,
+   "seconds": 12.66,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4529,7 +4689,7 @@
   },
   {
    "test": "test_maneuvers::test_zigzag_of_the_paper[0.3-peaks1]",
-   "seconds": 7.978,
+   "seconds": 13.392,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4552,7 +4712,7 @@
   },
   {
    "test": "test_maneuvers::test_measured_turns",
-   "seconds": 4.326,
+   "seconds": 8.969,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4575,7 +4735,7 @@
   },
   {
    "test": "test_models_against_matlab::test_rov_plant[bluerov2_heavy]",
-   "seconds": 1.17,
+   "seconds": 2.28,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4591,7 +4751,7 @@
   },
   {
    "test": "test_models_against_matlab::test_rov_plant[bluerov2_heavy_benzon]",
-   "seconds": 1.065,
+   "seconds": 2.117,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4607,7 +4767,7 @@
   },
   {
    "test": "test_models_against_matlab::test_thruster_map",
-   "seconds": 0.027,
+   "seconds": 0.036,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4615,7 +4775,7 @@
   },
   {
    "test": "test_models_against_matlab::test_remus100",
-   "seconds": 0.042,
+   "seconds": 0.097,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4631,7 +4791,7 @@
   },
   {
    "test": "test_models_against_matlab::test_otter[Otter: acceleration at 200 random states-otter.m of MSS-ott-change0]",
-   "seconds": 1.978,
+   "seconds": 5.206,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4647,7 +4807,7 @@
   },
   {
    "test": "test_models_against_matlab::test_otter[Catamaran without tables: acceleration at 200 random states-otter_legacy.m of MSS-leg-change1]",
-   "seconds": 1.992,
+   "seconds": 5.827,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4663,7 +4823,7 @@
   },
   {
    "test": "test_models_against_matlab::test_catamaran_of_your_own",
-   "seconds": 1.375,
+   "seconds": 2.787,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4671,7 +4831,7 @@
   },
   {
    "test": "test_models_against_matlab::test_otter_file_and_payload",
-   "seconds": 0.039,
+   "seconds": 0.078,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4679,7 +4839,7 @@
   },
   {
    "test": "test_models_against_matlab::test_wind_load",
-   "seconds": 0.144,
+   "seconds": 0.203,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4687,7 +4847,7 @@
   },
   {
    "test": "test_models_against_matlab::test_wave_spectra",
-   "seconds": 0.003,
+   "seconds": 0.004,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4695,7 +4855,7 @@
   },
   {
    "test": "test_mooring::test_catenary_of_a_stiff_line_is_the_textbook_one",
-   "seconds": 0.001,
+   "seconds": 0.005,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4703,7 +4863,7 @@
   },
   {
    "test": "test_mooring::test_tension_from_the_place_is_the_inverse_of_the_place_from_the_tension",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4711,7 +4871,7 @@
   },
   {
    "test": "test_mooring::test_stiffness_of_the_lines_as_printed_by_nrel[oc3_hywind-1607000.0-41180.0-11940.0-311100000.0-11560000.0]",
-   "seconds": 0.272,
+   "seconds": 0.489,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4755,7 +4915,7 @@
   },
   {
    "test": "test_mooring::test_stiffness_of_the_lines_as_printed_by_nrel[oc4_semi-1839000.0-70800.0-19100.0-87300000.0-117000000.0]",
-   "seconds": 0.272,
+   "seconds": 0.448,
    "result": "passed",
    "text": "",
    "compare": [
@@ -4799,7 +4959,7 @@
   },
   {
    "test": "test_mooring::test_moving_line_comes_to_the_shape_at_rest",
-   "seconds": 0.913,
+   "seconds": 2.142,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4807,7 +4967,7 @@
   },
   {
    "test": "test_mooring::test_current_leans_the_lines",
-   "seconds": 0.894,
+   "seconds": 2.794,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4815,7 +4975,7 @@
   },
   {
    "test": "test_mooring::test_line_breaks_at_its_strength_and_at_a_chosen_time",
-   "seconds": 0.414,
+   "seconds": 0.512,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4823,7 +4983,7 @@
   },
   {
    "test": "test_mooring::test_mistakes_get_a_clear_answer[change3-rubber]",
-   "seconds": 0.398,
+   "seconds": 0.655,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4831,7 +4991,7 @@
   },
   {
    "test": "test_mooring::test_user_changes_the_lines_in_the_scenario",
-   "seconds": 1.358,
+   "seconds": 2.843,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4839,7 +4999,7 @@
   },
   {
    "test": "test_mooring::test_curve_for_sensors_is_the_catenary",
-   "seconds": 0.309,
+   "seconds": 0.676,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4847,7 +5007,7 @@
   },
   {
    "test": "test_mooring::test_a_shape_for_every_line",
-   "seconds": 0.584,
+   "seconds": 1.091,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4855,14 +5015,6 @@
   },
   {
    "test": "test_mooring::test_tendon_that_becomes_slack_for_a_moment",
-   "seconds": 0.001,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_mppi::test_filter_has_the_weights_of_savitzky_and_golay",
    "seconds": 0.002,
    "result": "passed",
    "text": "",
@@ -4870,8 +5022,16 @@
    "part": "core"
   },
   {
+   "test": "test_mppi::test_filter_has_the_weights_of_savitzky_and_golay",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
    "test": "test_mppi::test_distance_transform_against_all_pairs",
-   "seconds": 0.021,
+   "seconds": 0.042,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4879,7 +5039,7 @@
   },
   {
    "test": "test_mppi::test_chart_agrees_with_the_world",
-   "seconds": 0.025,
+   "seconds": 0.052,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4887,7 +5047,7 @@
   },
   {
    "test": "test_mppi::test_shallow_water_counts_as_an_obstacle",
-   "seconds": 0.011,
+   "seconds": 0.019,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4895,7 +5055,7 @@
   },
   {
    "test": "test_mppi::test_model_follows_the_first_order_delay",
-   "seconds": 0.053,
+   "seconds": 0.103,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4903,7 +5063,7 @@
   },
   {
    "test": "test_mppi::test_stays_on_a_free_route",
-   "seconds": 0.227,
+   "seconds": 0.331,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4911,7 +5071,7 @@
   },
   {
    "test": "test_mppi::test_goes_around_a_pier_that_the_boat_would_hit",
-   "seconds": 6.201,
+   "seconds": 11.563,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4919,7 +5079,7 @@
   },
   {
    "test": "test_mppi::test_keeps_clear_of_a_boat_that_comes_across",
-   "seconds": 13.075,
+   "seconds": 22.986,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4927,7 +5087,7 @@
   },
   {
    "test": "test_mppi::test_same_seed_same_way",
-   "seconds": 1.303,
+   "seconds": 2.449,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4935,7 +5095,7 @@
   },
   {
    "test": "test_mppi::test_a_planner_of_the_user",
-   "seconds": 2.676,
+   "seconds": 4.182,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4943,7 +5103,7 @@
   },
   {
    "test": "test_mppi::test_wrong_use_is_reported[more0]",
-   "seconds": 0.014,
+   "seconds": 0.027,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4951,7 +5111,7 @@
   },
   {
    "test": "test_mppi::test_wrong_use_is_reported[more1]",
-   "seconds": 0.012,
+   "seconds": 0.031,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4959,7 +5119,7 @@
   },
   {
    "test": "test_mppi::test_ready_scenario",
-   "seconds": 0.008,
+   "seconds": 0.016,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4967,7 +5127,7 @@
   },
   {
    "test": "test_mppi::test_random_field",
-   "seconds": 37.92,
+   "seconds": 71.769,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4983,7 +5143,7 @@
   },
   {
    "test": "test_noise::test_ship_levels",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4991,7 +5151,7 @@
   },
   {
    "test": "test_noise::test_ship_levels_are_continuous_at_the_limit_of_the_cargo_peak",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -4999,7 +5159,7 @@
   },
   {
    "test": "test_noise::test_noise_of_the_sea",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5007,7 +5167,7 @@
   },
   {
    "test": "test_noise::test_mirror_of_the_surface",
-   "seconds": 0.003,
+   "seconds": 0.005,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5015,7 +5175,7 @@
   },
   {
    "test": "test_noise::test_images_against_normal_modes",
-   "seconds": 0.044,
+   "seconds": 0.079,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5023,7 +5183,7 @@
   },
   {
    "test": "test_noise::test_bottom",
-   "seconds": 0.002,
+   "seconds": 0.004,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5031,7 +5191,7 @@
   },
   {
    "test": "test_own::test_example",
-   "seconds": 5.891,
+   "seconds": 11.352,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5039,7 +5199,7 @@
   },
   {
    "test": "test_own::test_same_seed_same_measurements",
-   "seconds": 1.466,
+   "seconds": 2.315,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5047,7 +5207,7 @@
   },
   {
    "test": "test_own::test_mistakes_are_explained",
-   "seconds": 0.255,
+   "seconds": 0.375,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5055,7 +5215,7 @@
   },
   {
    "test": "test_own::test_faults_of_an_own_sensor",
-   "seconds": 0.866,
+   "seconds": 1.509,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5063,7 +5223,7 @@
   },
   {
    "test": "test_reflection::test_opening_is_the_edge_of_the_breakwater",
-   "seconds": 0.002,
+   "seconds": 0.004,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5079,7 +5239,7 @@
   },
   {
    "test": "test_reflection::test_standing_wave_in_front_of_a_wall[1.0]",
-   "seconds": 0.154,
+   "seconds": 0.268,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5087,7 +5247,7 @@
   },
   {
    "test": "test_reflection::test_standing_wave_in_front_of_a_wall[0.9]",
-   "seconds": 0.118,
+   "seconds": 0.278,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5095,7 +5255,7 @@
   },
   {
    "test": "test_reflection::test_no_flow_through_a_perfect_wall",
-   "seconds": 0.118,
+   "seconds": 0.363,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5103,7 +5263,7 @@
   },
   {
    "test": "test_reflection::test_wall_of_finite_length",
-   "seconds": 0.109,
+   "seconds": 0.177,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5119,7 +5279,7 @@
   },
   {
    "test": "test_reflection::test_ship_waves_come_back_like_from_a_second_ship",
-   "seconds": 0.103,
+   "seconds": 0.211,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5127,7 +5287,7 @@
   },
   {
    "test": "test_reflection::test_walls_of_a_world",
-   "seconds": 1.148,
+   "seconds": 1.983,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5135,7 +5295,7 @@
   },
   {
    "test": "test_reflection::test_wave_in_a_corner",
-   "seconds": 0.166,
+   "seconds": 0.329,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5143,7 +5303,7 @@
   },
   {
    "test": "test_reflection::test_waves_in_a_channel",
-   "seconds": 0.14,
+   "seconds": 0.243,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5159,7 +5319,7 @@
   },
   {
    "test": "test_reflection::test_ship_between_two_walls",
-   "seconds": 0.248,
+   "seconds": 0.395,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5167,7 +5327,7 @@
   },
   {
    "test": "test_refraction::test_table_of_the_coastal_engineering_manual",
-   "seconds": 0.473,
+   "seconds": 0.781,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5190,7 +5350,7 @@
   },
   {
    "test": "test_refraction::test_law_of_snell_on_a_slanting_coast[0.0]",
-   "seconds": 0.742,
+   "seconds": 1.134,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5198,7 +5358,7 @@
   },
   {
    "test": "test_refraction::test_law_of_snell_on_a_slanting_coast[25.0]",
-   "seconds": 0.881,
+   "seconds": 1.532,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5206,7 +5366,7 @@
   },
   {
    "test": "test_refraction::test_law_of_snell_on_a_slanting_coast[60.0]",
-   "seconds": 0.942,
+   "seconds": 1.494,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5214,7 +5374,7 @@
   },
   {
    "test": "test_refraction::test_round_shoal_against_the_exact_rays",
-   "seconds": 0.699,
+   "seconds": 0.999,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5230,7 +5390,7 @@
   },
   {
    "test": "test_refraction::test_headland_gathers_the_waves_and_a_bay_spreads_them",
-   "seconds": 4.325,
+   "seconds": 6.596,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5238,7 +5398,7 @@
   },
   {
    "test": "test_refraction::test_flow_belongs_to_the_surface",
-   "seconds": 1.147,
+   "seconds": 1.717,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5246,7 +5406,7 @@
   },
   {
    "test": "test_refraction::test_deep_water_does_not_turn_the_waves",
-   "seconds": 0.004,
+   "seconds": 0.005,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5254,7 +5414,7 @@
   },
   {
    "test": "test_refraction::test_boat_feels_the_turned_waves",
-   "seconds": 20.286,
+   "seconds": 39.385,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5262,7 +5422,7 @@
   },
   {
    "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[0.0]",
-   "seconds": 0.003,
+   "seconds": 0.005,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5270,38 +5430,6 @@
   },
   {
    "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[30.0]",
-   "seconds": 0.003,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[90.0]",
-   "seconds": 0.003,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[200.0]",
-   "seconds": 0.003,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_rexrov2::test_thrusters_stand_as_in_the_package",
-   "seconds": 0.016,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_rexrov2::test_thrust_follows_the_square_of_the_speed",
    "seconds": 0.007,
    "result": "passed",
    "text": "",
@@ -5309,8 +5437,40 @@
    "part": "core"
   },
   {
+   "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[90.0]",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[200.0]",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rexrov2::test_thrusters_stand_as_in_the_package",
+   "seconds": 0.038,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rexrov2::test_thrust_follows_the_square_of_the_speed",
+   "seconds": 0.017,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
    "test": "test_rexrov2::test_speed_with_full_thrust_ahead",
-   "seconds": 0.008,
+   "seconds": 0.015,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5318,7 +5478,7 @@
   },
   {
    "test": "test_rexrov2::test_goes_to_a_point_in_a_current",
-   "seconds": 3.334,
+   "seconds": 6.088,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5326,7 +5486,7 @@
   },
   {
    "test": "test_roll::test_equivalent_damping_takes_the_same_energy",
-   "seconds": 0.005,
+   "seconds": 0.007,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5349,7 +5509,7 @@
   },
   {
    "test": "test_roll::test_edge_of_the_safe_region_is_the_exact_one",
-   "seconds": 0.078,
+   "seconds": 0.134,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5372,7 +5532,7 @@
   },
   {
    "test": "test_roll::test_melnikov_function",
-   "seconds": 0.03,
+   "seconds": 0.065,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5388,7 +5548,7 @@
   },
   {
    "test": "test_roll::test_area_of_the_safe_region_in_calm_water",
-   "seconds": 2.917,
+   "seconds": 4.788,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5404,7 +5564,7 @@
   },
   {
    "test": "test_roll::test_safe_region_breaks_up_beyond_the_critical_wave",
-   "seconds": 2.553,
+   "seconds": 4.128,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5412,7 +5572,7 @@
   },
   {
    "test": "test_roll::test_decay_test_gives_back_the_damping",
-   "seconds": 1.952,
+   "seconds": 4.085,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5420,7 +5580,7 @@
   },
   {
    "test": "test_roll::test_vehicle_file_and_decay_test_in_the_simulator_agree[survey_boat-damping0]",
-   "seconds": 1.028,
+   "seconds": 1.867,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5436,7 +5596,7 @@
   },
   {
    "test": "test_roll::test_vehicle_file_and_decay_test_in_the_simulator_agree[supply_vessel-damping1]",
-   "seconds": 2.096,
+   "seconds": 3.429,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5452,7 +5612,7 @@
   },
   {
    "test": "test_roll::test_vehicle_file_and_decay_test_in_the_simulator_agree[otter-damping2]",
-   "seconds": 0.853,
+   "seconds": 1.477,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5468,7 +5628,7 @@
   },
   {
    "test": "test_roll::test_vehicle_file_and_decay_test_in_the_simulator_agree[container_ship-damping3]",
-   "seconds": 3.594,
+   "seconds": 8.408,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5484,7 +5644,7 @@
   },
   {
    "test": "test_roll::test_roll_in_waves_is_the_same_in_the_simulator[survey_boat-1.0]",
-   "seconds": 2.719,
+   "seconds": 6.041,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5500,7 +5660,7 @@
   },
   {
    "test": "test_roll::test_roll_in_waves_is_the_same_in_the_simulator[supply_vessel-0.85]",
-   "seconds": 2.594,
+   "seconds": 5.441,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5516,7 +5676,7 @@
   },
   {
    "test": "test_roll::test_roll_in_waves_is_the_same_in_the_simulator[supply_vessel-1.3]",
-   "seconds": 2.992,
+   "seconds": 6.079,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5532,7 +5692,7 @@
   },
   {
    "test": "test_roll::test_roll_in_waves_is_the_same_in_the_simulator[otter-1.3]",
-   "seconds": 3.392,
+   "seconds": 7.454,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5548,7 +5708,7 @@
   },
   {
    "test": "test_roll::test_buoyancy_does_not_push_a_heeled_boat_sideways[survey_boat]",
-   "seconds": 0.059,
+   "seconds": 0.103,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5556,7 +5716,7 @@
   },
   {
    "test": "test_roll::test_buoyancy_does_not_push_a_heeled_boat_sideways[supply_vessel]",
-   "seconds": 0.015,
+   "seconds": 0.019,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5564,7 +5724,7 @@
   },
   {
    "test": "test_roll::test_buoyancy_does_not_push_a_heeled_boat_sideways[otter]",
-   "seconds": 0.021,
+   "seconds": 0.026,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5572,7 +5732,7 @@
   },
   {
    "test": "test_roll::test_boat_without_damping_keeps_its_energy[survey_boat-1.4]",
-   "seconds": 1.892,
+   "seconds": 3.875,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5588,7 +5748,7 @@
   },
   {
    "test": "test_roll::test_boat_without_damping_keeps_its_energy[supply_vessel-10.2]",
-   "seconds": 1.784,
+   "seconds": 4.499,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5604,7 +5764,7 @@
   },
   {
    "test": "test_roll::test_entries_and_messages",
-   "seconds": 1.63,
+   "seconds": 3.66,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5612,7 +5772,7 @@
   },
   {
    "test": "test_rovstudy::test_noise",
-   "seconds": 0.011,
+   "seconds": 0.021,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5620,7 +5780,7 @@
   },
   {
    "test": "test_rovstudy::test_one_run[0]",
-   "seconds": 16.687,
+   "seconds": 30.005,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5643,7 +5803,7 @@
   },
   {
    "test": "test_rovstudy::test_one_run[1]",
-   "seconds": 13.324,
+   "seconds": 19.242,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5666,7 +5826,7 @@
   },
   {
    "test": "test_rovstudy::test_one_run[2]",
-   "seconds": 22.851,
+   "seconds": 25.935,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5689,7 +5849,7 @@
   },
   {
    "test": "test_rovstudy::test_one_run[3]",
-   "seconds": 18.028,
+   "seconds": 19.585,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5712,7 +5872,7 @@
   },
   {
    "test": "test_rovstudy::test_with_own_sensors",
-   "seconds": 15.521,
+   "seconds": 20.69,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5720,7 +5880,7 @@
   },
   {
    "test": "test_rovstudy::test_paths_begin_at_the_vehicle[survey]",
-   "seconds": 0.781,
+   "seconds": 1.446,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5728,7 +5888,7 @@
   },
   {
    "test": "test_rovstudy::test_paths_begin_at_the_vehicle[figure_eight]",
-   "seconds": 0.125,
+   "seconds": 0.157,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5736,7 +5896,7 @@
   },
   {
    "test": "test_rovstudy::test_paths_begin_at_the_vehicle[inspection_loop]",
-   "seconds": 0.105,
+   "seconds": 0.195,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5752,7 +5912,7 @@
   },
   {
    "test": "test_ship_motions::test_heave_and_pitch_like_shipx[0-ship0-0.12-0.13]",
-   "seconds": 0.088,
+   "seconds": 0.23,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5775,7 +5935,7 @@
   },
   {
    "test": "test_ship_motions::test_heave_and_pitch_like_shipx[0-ship1-0.21-0.29]",
-   "seconds": 0.101,
+   "seconds": 0.161,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5798,7 +5958,7 @@
   },
   {
    "test": "test_ship_motions::test_heave_and_pitch_like_shipx[90-ship0-0.12-0.13]",
-   "seconds": 0.042,
+   "seconds": 0.076,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5814,7 +5974,7 @@
   },
   {
    "test": "test_ship_motions::test_heave_and_pitch_like_shipx[90-ship1-0.21-0.29]",
-   "seconds": 0.046,
+   "seconds": 0.099,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5830,7 +5990,7 @@
   },
   {
    "test": "test_ship_motions::test_heave_and_pitch_like_shipx[180-ship0-0.12-0.13]",
-   "seconds": 0.053,
+   "seconds": 0.076,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5853,7 +6013,7 @@
   },
   {
    "test": "test_ship_motions::test_heave_and_pitch_like_shipx[180-ship1-0.21-0.29]",
-   "seconds": 0.048,
+   "seconds": 0.087,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5876,7 +6036,7 @@
   },
   {
    "test": "test_ship_motions::test_a_hull_in_very_long_waves_moves_like_the_water[supply_vessel]",
-   "seconds": 0.086,
+   "seconds": 0.117,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5884,7 +6044,7 @@
   },
   {
    "test": "test_ship_motions::test_a_hull_in_very_long_waves_moves_like_the_water[survey_boat]",
-   "seconds": 0.07,
+   "seconds": 0.071,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5892,7 +6052,7 @@
   },
   {
    "test": "test_ship_motions::test_a_hull_in_very_long_waves_moves_like_the_water[otter]",
-   "seconds": 0.242,
+   "seconds": 0.308,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5900,7 +6060,7 @@
   },
   {
    "test": "test_ships_against_matlab::test_supply_vessel",
-   "seconds": 0.101,
+   "seconds": 0.189,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5916,7 +6076,7 @@
   },
   {
    "test": "test_ships_against_matlab::test_supply_vessel_turn",
-   "seconds": 15.953,
+   "seconds": 28.781,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5924,7 +6084,7 @@
   },
   {
    "test": "test_ships_against_matlab::test_container_ship",
-   "seconds": 0.047,
+   "seconds": 0.137,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5940,7 +6100,7 @@
   },
   {
    "test": "test_ships_against_matlab::test_added_mass_estimate",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5948,7 +6108,7 @@
   },
   {
    "test": "test_ships_against_matlab::test_long_waves_carry_the_hull_and_short_waves_cancel",
-   "seconds": 0.003,
+   "seconds": 0.006,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5956,7 +6116,7 @@
   },
   {
    "test": "test_stability::test_box_like_the_wall_sided_formula",
-   "seconds": 0.004,
+   "seconds": 0.01,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5972,7 +6132,7 @@
   },
   {
    "test": "test_stability::test_box_on_its_side_and_upside_down",
-   "seconds": 0.01,
+   "seconds": 0.023,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -5980,7 +6140,7 @@
   },
   {
    "test": "test_stability::test_two_boxes_like_the_wall_sided_formula",
-   "seconds": 0.004,
+   "seconds": 0.008,
    "result": "passed",
    "text": "",
    "compare": [
@@ -5996,7 +6156,7 @@
   },
   {
    "test": "test_stability::test_ship_hull_like_a_sum_over_small_cells",
-   "seconds": 0.679,
+   "seconds": 0.974,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6012,7 +6172,7 @@
   },
   {
    "test": "test_stability::test_hull_has_the_numbers_of_the_vehicle",
-   "seconds": 0.002,
+   "seconds": 0.004,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6020,7 +6180,7 @@
   },
   {
    "test": "test_stability::test_vehicles[otter-67.0]",
-   "seconds": 0.215,
+   "seconds": 0.344,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6028,7 +6188,7 @@
   },
   {
    "test": "test_stability::test_vehicles[survey_boat-99.8]",
-   "seconds": 0.052,
+   "seconds": 0.121,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6036,7 +6196,7 @@
   },
   {
    "test": "test_stability::test_vehicles[supply_vessel-54.2]",
-   "seconds": 0.068,
+   "seconds": 0.147,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6044,7 +6204,7 @@
   },
   {
    "test": "test_stability::test_vehicles[container_ship-56.7]",
-   "seconds": 0.06,
+   "seconds": 0.112,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6052,7 +6212,7 @@
   },
   {
    "test": "test_stability::test_boat_heels_until_the_arm_is_large_enough",
-   "seconds": 0.814,
+   "seconds": 1.501,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6060,7 +6220,7 @@
   },
   {
    "test": "test_stability::test_boat_capsizes_under_a_larger_moment_and_the_linear_model_does_not",
-   "seconds": 1.187,
+   "seconds": 2.179,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6068,7 +6228,7 @@
   },
   {
    "test": "test_swarmtest::test_gap_between_hulls",
-   "seconds": 0.007,
+   "seconds": 0.019,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6084,7 +6244,7 @@
   },
   {
    "test": "test_swarmtest::test_auvs_pass_a_failed_one_and_wait_at_the_end",
-   "seconds": 10.267,
+   "seconds": 17.993,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6092,7 +6252,7 @@
   },
   {
    "test": "test_swarmtest::test_free_boat_takes_a_lane_from_one_that_is_far_away",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6100,7 +6260,7 @@
   },
   {
    "test": "test_swarmtest::test_free_member_does_not_wait_at_the_end_of_a_lane",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6108,7 +6268,7 @@
   },
   {
    "test": "test_swarmtest::test_a_boat_that_gives_way_keeps_its_place",
-   "seconds": 9.012,
+   "seconds": 13.942,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6116,7 +6276,7 @@
   },
   {
    "test": "test_swarmtest::test_runs_differ_and_are_repeatable",
-   "seconds": 0.038,
+   "seconds": 0.049,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6124,7 +6284,7 @@
   },
   {
    "test": "test_swarmtest::test_small_swarm_does_its_work",
-   "seconds": 40.64,
+   "seconds": 55.301,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6140,7 +6300,7 @@
   },
   {
    "test": "test_system::test_thruster_failure_is_found_and_no_other",
-   "seconds": 8.868,
+   "seconds": 15.543,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6148,7 +6308,7 @@
   },
   {
    "test": "test_system::test_healthy_rov_gives_no_alarm_and_the_right_current",
-   "seconds": 12.42,
+   "seconds": 16.764,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6156,7 +6316,7 @@
   },
   {
    "test": "test_system::test_strong_current_is_not_a_fault[0.5-315-points0]",
-   "seconds": 4.441,
+   "seconds": 4.847,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6164,7 +6324,7 @@
   },
   {
    "test": "test_system::test_strong_current_is_not_a_fault[0.5-250-points1]",
-   "seconds": 4.11,
+   "seconds": 4.768,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6172,7 +6332,7 @@
   },
   {
    "test": "test_system::test_strong_current_is_not_a_fault[0.35-60-points2]",
-   "seconds": 4.166,
+   "seconds": 5.659,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6180,7 +6340,7 @@
   },
   {
    "test": "test_system::test_strong_current_is_not_a_fault[0.6-135-points3]",
-   "seconds": 4.203,
+   "seconds": 5.047,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6188,7 +6348,7 @@
   },
   {
    "test": "test_system::test_path_following[otter-start0-points0-4.0]",
-   "seconds": 34.665,
+   "seconds": 45.77,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6196,7 +6356,7 @@
   },
   {
    "test": "test_system::test_path_following[remus100-start1-points1-9.0]",
-   "seconds": 17.51,
+   "seconds": 19.087,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6204,7 +6364,7 @@
   },
   {
    "test": "test_system::test_same_seed_gives_the_same_run",
-   "seconds": 1.04,
+   "seconds": 1.3,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6212,7 +6372,7 @@
   },
   {
    "test": "test_system::test_lost_dvl_is_not_a_fault[1]",
-   "seconds": 12.536,
+   "seconds": 17.876,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6220,7 +6380,7 @@
   },
   {
    "test": "test_system::test_lost_dvl_is_not_a_fault[2]",
-   "seconds": 13.745,
+   "seconds": 14.884,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6228,7 +6388,7 @@
   },
   {
    "test": "test_system::test_dvl_dropout_increases_the_drift",
-   "seconds": 6.242,
+   "seconds": 12.088,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6236,7 +6396,7 @@
   },
   {
    "test": "test_system::test_mistakes_in_a_scenario_are_reported",
-   "seconds": 0.315,
+   "seconds": 0.565,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6244,7 +6404,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[0]",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6284,7 +6444,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[5]",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6292,7 +6452,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[6]",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6308,7 +6468,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[8]",
-   "seconds": 0.003,
+   "seconds": 0.001,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6316,7 +6476,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[9]",
-   "seconds": 0.256,
+   "seconds": 0.331,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6324,7 +6484,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[10]",
-   "seconds": 0.046,
+   "seconds": 0.06,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6332,7 +6492,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[11]",
-   "seconds": 0.249,
+   "seconds": 0.289,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6340,7 +6500,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[12]",
-   "seconds": 0.041,
+   "seconds": 0.036,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6348,7 +6508,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[13]",
-   "seconds": 0.043,
+   "seconds": 0.038,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6356,7 +6516,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[14]",
-   "seconds": 0.049,
+   "seconds": 0.047,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6364,7 +6524,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[15]",
-   "seconds": 0.023,
+   "seconds": 0.034,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6372,7 +6532,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[16]",
-   "seconds": 0.021,
+   "seconds": 0.02,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6380,7 +6540,7 @@
   },
   {
    "test": "test_system::test_typing_errors_give_a_clear_message[17]",
-   "seconds": 0.33,
+   "seconds": 0.36,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6388,7 +6548,7 @@
   },
   {
    "test": "test_system::test_viewer_file_is_complete",
-   "seconds": 1.558,
+   "seconds": 1.831,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6404,7 +6564,7 @@
   },
   {
    "test": "test_system::test_geometry",
-   "seconds": 0.011,
+   "seconds": 0.013,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6420,7 +6580,7 @@
   },
   {
    "test": "test_tether::test_heavy_cable_like_the_catenary",
-   "seconds": 1.392,
+   "seconds": 1.22,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6443,7 +6603,7 @@
   },
   {
    "test": "test_tether::test_towed_cable_like_the_critical_angle",
-   "seconds": 2.164,
+   "seconds": 2.069,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6459,7 +6619,7 @@
   },
   {
    "test": "test_tether::test_tight_cable_stops_the_rov_and_pulls_the_boat",
-   "seconds": 7.717,
+   "seconds": 9.51,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6467,7 +6627,7 @@
   },
   {
    "test": "test_tether::test_weak_cable_breaks_and_pulls_no_more",
-   "seconds": 7.439,
+   "seconds": 9.175,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6475,7 +6635,7 @@
   },
   {
    "test": "test_tether::test_cable_across_a_stream",
-   "seconds": 0.712,
+   "seconds": 0.701,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6491,7 +6651,7 @@
   },
   {
    "test": "test_tether::test_current_on_the_cable_pulls_the_rov",
-   "seconds": 8.567,
+   "seconds": 8.399,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6499,7 +6659,7 @@
   },
   {
    "test": "test_tether::test_cable_lies_on_the_seabed",
-   "seconds": 4.055,
+   "seconds": 4.665,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6507,7 +6667,7 @@
   },
   {
    "test": "test_tether::test_mistakes_are_reported",
-   "seconds": 0.193,
+   "seconds": 0.265,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6515,7 +6675,7 @@
   },
   {
    "test": "test_turbine::test_pitch_and_power_above_the_rated_wind",
-   "seconds": 3.709,
+   "seconds": 4.623,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6531,7 +6691,7 @@
   },
   {
    "test": "test_turbine::test_force_in_the_shaft",
-   "seconds": 2.515,
+   "seconds": 2.998,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6547,7 +6707,7 @@
   },
   {
    "test": "test_turbine::test_best_power_coefficient",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6563,7 +6723,7 @@
   },
   {
    "test": "test_turbine::test_below_the_rated_wind_the_rotor_keeps_its_best_speed_ratio",
-   "seconds": 0.252,
+   "seconds": 0.292,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6571,7 +6731,7 @@
   },
   {
    "test": "test_turbine::test_turbine_stops_when_the_scenario_says_so",
-   "seconds": 0.632,
+   "seconds": 0.734,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6579,7 +6739,7 @@
   },
   {
    "test": "test_turbine::test_thrust_leans_the_platform_away_from_the_wind",
-   "seconds": 0.76,
+   "seconds": 0.842,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6587,7 +6747,7 @@
   },
   {
    "test": "test_turbine::test_blades_turn_with_the_clock_for_someone_who_looks_along_the_wind",
-   "seconds": 0.339,
+   "seconds": 0.512,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6595,7 +6755,7 @@
   },
   {
    "test": "test_turbine::test_drawn_blades_are_where_the_sensors_find_them",
-   "seconds": 0.025,
+   "seconds": 0.032,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6603,7 +6763,7 @@
   },
   {
    "test": "test_wake::test_wake_angle",
-   "seconds": 0.016,
+   "seconds": 0.023,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6611,7 +6771,7 @@
   },
   {
    "test": "test_wake::test_wave_energy_equals_the_resistance_of_michell[0.25]",
-   "seconds": 0.035,
+   "seconds": 0.036,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6627,7 +6787,7 @@
   },
   {
    "test": "test_wake::test_wave_energy_equals_the_resistance_of_michell[0.32]",
-   "seconds": 0.031,
+   "seconds": 0.029,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6643,7 +6803,7 @@
   },
   {
    "test": "test_wake::test_wave_energy_equals_the_resistance_of_michell[0.45]",
-   "seconds": 0.03,
+   "seconds": 0.026,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6659,7 +6819,7 @@
   },
   {
    "test": "test_wake::test_waves_against_the_full_integral[9.0-60.0-83.0-88.0-5.0]",
-   "seconds": 0.215,
+   "seconds": 0.213,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6675,7 +6835,7 @@
   },
   {
    "test": "test_wake::test_waves_against_the_full_integral[6.0-inf-83.0-88.0-5.0]",
-   "seconds": 0.174,
+   "seconds": 0.223,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6691,7 +6851,7 @@
   },
   {
    "test": "test_wake::test_waves_against_the_full_integral[5.0-inf-12.0-1.2-0.8]",
-   "seconds": 0.193,
+   "seconds": 0.196,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6707,7 +6867,7 @@
   },
   {
    "test": "test_wake::test_waves_against_the_full_integral[5.0-4.0-12.0-1.2-0.8]",
-   "seconds": 0.208,
+   "seconds": 0.207,
    "result": "passed",
    "text": "",
    "compare": [
@@ -6739,7 +6899,7 @@
   },
   {
    "test": "test_wake::test_ship_waves_are_not_higher_than_measured[supply_vessel-3.0]",
-   "seconds": 0.14,
+   "seconds": 0.155,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6747,86 +6907,6 @@
   },
   {
    "test": "test_wake::test_ship_waves_are_not_higher_than_measured[supply_vessel-5.0]",
-   "seconds": 0.154,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-4.5]",
-   "seconds": 0.119,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-7.0]",
-   "seconds": 0.211,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-11.0]",
-   "seconds": 0.171,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[survey_boat-2.0]",
-   "seconds": 0.23,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[survey_boat-3.0]",
-   "seconds": 0.161,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[otter-2.0]",
-   "seconds": 0.378,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_every_vehicle_makes_waves[otter]",
-   "seconds": 0.09,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_every_vehicle_makes_waves[survey_boat]",
-   "seconds": 0.335,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_every_vehicle_makes_waves[supply_vessel]",
-   "seconds": 0.165,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_wake::test_every_vehicle_makes_waves[container_ship]",
    "seconds": 0.128,
    "result": "passed",
    "text": "",
@@ -6834,8 +6914,88 @@
    "part": "core"
   },
   {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-4.5]",
+   "seconds": 0.134,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-7.0]",
+   "seconds": 0.238,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-11.0]",
+   "seconds": 0.132,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[survey_boat-2.0]",
+   "seconds": 0.262,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[survey_boat-3.0]",
+   "seconds": 0.218,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[otter-2.0]",
+   "seconds": 0.427,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[otter]",
+   "seconds": 0.124,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[survey_boat]",
+   "seconds": 0.4,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[supply_vessel]",
+   "seconds": 0.137,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[container_ship]",
+   "seconds": 0.085,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
    "test": "test_wake::test_every_vehicle_makes_waves[remus100]",
-   "seconds": 0.031,
+   "seconds": 0.043,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6843,7 +7003,7 @@
   },
   {
    "test": "test_wake::test_every_vehicle_makes_waves[bluerov2_heavy]",
-   "seconds": 0.041,
+   "seconds": 0.039,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6851,7 +7011,7 @@
   },
   {
    "test": "test_wake::test_bow_wave_lifts_the_boat_beside_the_ship",
-   "seconds": 0.03,
+   "seconds": 0.034,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6859,7 +7019,7 @@
   },
   {
    "test": "test_wake::test_velocity_of_the_waves_belongs_to_their_surface",
-   "seconds": 0.355,
+   "seconds": 0.474,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6867,7 +7027,7 @@
   },
   {
    "test": "test_wake::test_flow_around_a_hull_conserves_water",
-   "seconds": 0.092,
+   "seconds": 0.15,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6875,7 +7035,7 @@
   },
   {
    "test": "test_wake::test_wall_pulls_a_moving_hull",
-   "seconds": 0.149,
+   "seconds": 0.196,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6899,7 +7059,7 @@
   },
   {
    "test": "test_wake::test_ship_waves_shake_other_vehicles[otter-at0]",
-   "seconds": 20.098,
+   "seconds": 19.741,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6907,7 +7067,7 @@
   },
   {
    "test": "test_wake::test_ship_waves_shake_other_vehicles[survey_boat-at1]",
-   "seconds": 18.63,
+   "seconds": 19.35,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6915,7 +7075,7 @@
   },
   {
    "test": "test_wake::test_ship_waves_shake_other_vehicles[bluerov2_heavy-at2]",
-   "seconds": 10.589,
+   "seconds": 15.668,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6923,7 +7083,7 @@
   },
   {
    "test": "test_wake::test_two_ships_attract_each_other",
-   "seconds": 0.721,
+   "seconds": 1.036,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6931,7 +7091,7 @@
   },
   {
    "test": "test_wake::test_slam_only_when_the_bow_falls_into_the_water",
-   "seconds": 0.495,
+   "seconds": 0.673,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6939,7 +7099,7 @@
   },
   {
    "test": "test_wake::test_pattern_does_not_jump_when_the_speed_changes[inf]",
-   "seconds": 0.064,
+   "seconds": 0.09,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6947,7 +7107,7 @@
   },
   {
    "test": "test_wake::test_pattern_does_not_jump_when_the_speed_changes[12.0]",
-   "seconds": 0.102,
+   "seconds": 0.114,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6955,7 +7115,7 @@
   },
   {
    "test": "test_wake::test_same_seed_same_result",
-   "seconds": 4.669,
+   "seconds": 4.564,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -6963,7 +7123,7 @@
   },
   {
    "test": "test_wake::test_narrow_channel_scenario",
-   "seconds": 9.584,
+   "seconds": 9.92,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7003,7 +7163,7 @@
   },
   {
    "test": "test_water::test_conductivity_of_unesco",
-   "seconds": 0.005,
+   "seconds": 0.004,
    "result": "passed",
    "text": "",
    "compare": [
@@ -7019,7 +7179,7 @@
   },
   {
    "test": "test_water::test_pressure_against_the_standard_ocean",
-   "seconds": 0.014,
+   "seconds": 0.018,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7043,7 +7203,7 @@
   },
   {
    "test": "test_water::test_absorption_against_the_full_formula[10-35-0-8.0]",
-   "seconds": 0.004,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -7059,7 +7219,7 @@
   },
   {
    "test": "test_water::test_absorption_against_the_full_formula[18-36-50-8.1]",
-   "seconds": 0.004,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -7075,7 +7235,7 @@
   },
   {
    "test": "test_water::test_absorption_against_the_full_formula[25-38-20-8.2]",
-   "seconds": 0.003,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [
@@ -7115,7 +7275,7 @@
   },
   {
    "test": "test_water::test_magnetic_model_with_official_values",
-   "seconds": 0.073,
+   "seconds": 0.056,
    "result": "passed",
    "text": "",
    "compare": [
@@ -7139,7 +7299,7 @@
   },
   {
    "test": "test_water::test_battery_against_its_own_paper",
-   "seconds": 0.102,
+   "seconds": 0.067,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7147,7 +7307,7 @@
   },
   {
    "test": "test_water::test_battery_energy_and_charging",
-   "seconds": 0.038,
+   "seconds": 0.031,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7163,7 +7323,7 @@
   },
   {
    "test": "test_weather::test_waves_grow_with_the_wind",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7171,7 +7331,7 @@
   },
   {
    "test": "test_weather::test_limits_of_the_growth",
-   "seconds": 0.013,
+   "seconds": 0.012,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7179,7 +7339,7 @@
   },
   {
    "test": "test_weather::test_scenario_entry_with_a_fetch",
-   "seconds": 0.114,
+   "seconds": 0.138,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7187,7 +7347,7 @@
   },
   {
    "test": "test_weather::test_statistics_of_the_sea",
-   "seconds": 0.342,
+   "seconds": 0.352,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7195,7 +7355,7 @@
   },
   {
    "test": "test_weather::test_wind_profile_and_gusts",
-   "seconds": 0.636,
+   "seconds": 0.623,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7203,7 +7363,7 @@
   },
   {
    "test": "test_weather::test_part_of_the_wave_that_is_thrown_back",
-   "seconds": 0.307,
+   "seconds": 0.384,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7211,7 +7371,7 @@
   },
   {
    "test": "test_weather::test_drift_formula_against_four_ships",
-   "seconds": 0.049,
+   "seconds": 0.073,
    "result": "passed",
    "text": "",
    "compare": [
@@ -7227,7 +7387,7 @@
   },
   {
    "test": "test_weather::test_drift_follows_the_wave_groups",
-   "seconds": 0.2,
+   "seconds": 0.256,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7235,7 +7395,7 @@
   },
   {
    "test": "test_weather::test_short_waves_push_small_boats",
-   "seconds": 0.414,
+   "seconds": 0.544,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7243,7 +7403,7 @@
   },
   {
    "test": "test_weather::test_every_hull_feels_wind_and_waves[otter]",
-   "seconds": 0.072,
+   "seconds": 0.106,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7251,7 +7411,7 @@
   },
   {
    "test": "test_weather::test_every_hull_feels_wind_and_waves[survey_boat]",
-   "seconds": 0.136,
+   "seconds": 0.119,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7259,14 +7419,6 @@
   },
   {
    "test": "test_weather::test_every_hull_feels_wind_and_waves[supply_vessel]",
-   "seconds": 0.092,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_weather::test_every_hull_feels_wind_and_waves[container_ship]",
    "seconds": 0.138,
    "result": "passed",
    "text": "",
@@ -7274,8 +7426,16 @@
    "part": "core"
   },
   {
+   "test": "test_weather::test_every_hull_feels_wind_and_waves[container_ship]",
+   "seconds": 0.182,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
    "test": "test_wind::test_current_of_the_wind_follows_dnv",
-   "seconds": 0.026,
+   "seconds": 0.023,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7299,7 +7459,7 @@
   },
   {
    "test": "test_wind::test_long_and_short_waves_feel_other_depths",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7307,7 +7467,7 @@
   },
   {
    "test": "test_wind::test_wind_behind_a_building_against_the_wind_tunnel",
-   "seconds": 0.003,
+   "seconds": 0.006,
    "result": "passed",
    "text": "",
    "compare": [
@@ -7323,7 +7483,7 @@
   },
   {
    "test": "test_wind::test_length_of_the_calm_zone",
-   "seconds": 0.003,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7331,7 +7491,7 @@
   },
   {
    "test": "test_wind::test_buildings_of_a_port",
-   "seconds": 0.125,
+   "seconds": 0.11,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7339,7 +7499,7 @@
   },
   {
    "test": "test_wind::test_a_boat_behind_a_hall_and_a_ship_beside_it",
-   "seconds": 0.392,
+   "seconds": 0.467,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7347,7 +7507,7 @@
   },
   {
    "test": "test_wind::test_a_boat_in_the_lee_of_a_ship",
-   "seconds": 0.132,
+   "seconds": 0.183,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7355,7 +7515,7 @@
   },
   {
    "test": "test_world::test_rays_against_exact_distances",
-   "seconds": 0.009,
+   "seconds": 0.013,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7363,7 +7523,7 @@
   },
   {
    "test": "test_world::test_rays_agree_with_the_distance_function",
-   "seconds": 0.689,
+   "seconds": 0.678,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7371,7 +7531,7 @@
   },
   {
    "test": "test_world::test_coast",
-   "seconds": 0.305,
+   "seconds": 0.252,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7379,30 +7539,6 @@
   },
   {
    "test": "test_world::test_all_structures_can_be_built",
-   "seconds": 0.039,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_world::test_bridge_keeps_its_clearance[girder]",
-   "seconds": 0.015,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_world::test_bridge_keeps_its_clearance[cable_stayed]",
-   "seconds": 0.012,
-   "result": "passed",
-   "text": "",
-   "compare": [],
-   "part": "core"
-  },
-  {
-   "test": "test_world::test_bridge_keeps_its_clearance[suspension]",
    "seconds": 0.033,
    "result": "passed",
    "text": "",
@@ -7410,8 +7546,32 @@
    "part": "core"
   },
   {
+   "test": "test_world::test_bridge_keeps_its_clearance[girder]",
+   "seconds": 0.012,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_bridge_keeps_its_clearance[cable_stayed]",
+   "seconds": 0.011,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_bridge_keeps_its_clearance[suspension]",
+   "seconds": 0.047,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
    "test": "test_world::test_port_is_flat_and_dry",
-   "seconds": 0.056,
+   "seconds": 0.065,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7419,7 +7579,7 @@
   },
   {
    "test": "test_world::test_bathymetry_file",
-   "seconds": 0.014,
+   "seconds": 0.016,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7427,7 +7587,7 @@
   },
   {
    "test": "test_world::test_map_in_degrees[asc]",
-   "seconds": 0.048,
+   "seconds": 0.057,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7435,7 +7595,7 @@
   },
   {
    "test": "test_world::test_map_in_degrees[tif]",
-   "seconds": 0.051,
+   "seconds": 0.072,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7443,7 +7603,7 @@
   },
   {
    "test": "test_world::test_scenario_on_a_measured_map",
-   "seconds": 0.322,
+   "seconds": 0.394,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7451,7 +7611,7 @@
   },
   {
    "test": "test_world::test_perception_sensors",
-   "seconds": 0.257,
+   "seconds": 0.438,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7459,7 +7619,7 @@
   },
   {
    "test": "test_world::test_formation_shapes",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7467,7 +7627,7 @@
   },
   {
    "test": "test_world::test_acoustic_link_is_slow_and_radio_is_fast",
-   "seconds": 0.037,
+   "seconds": 0.056,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7475,7 +7635,7 @@
   },
   {
    "test": "test_world::test_swarm_stays_together_after_a_failure[formation]",
-   "seconds": 8.645,
+   "seconds": 11.51,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7483,7 +7643,7 @@
   },
   {
    "test": "test_world::test_swarm_stays_together_after_a_failure[flock]",
-   "seconds": 10.126,
+   "seconds": 12.922,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7491,7 +7651,7 @@
   },
   {
    "test": "test_world::test_coverage_finishes_without_the_lost_member",
-   "seconds": 16.746,
+   "seconds": 26.733,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7499,7 +7659,7 @@
   },
   {
    "test": "test_world::test_two_boats_avoid_each_other[courses0]",
-   "seconds": 0.223,
+   "seconds": 0.225,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7507,7 +7667,7 @@
   },
   {
    "test": "test_world::test_two_boats_avoid_each_other[courses1]",
-   "seconds": 0.198,
+   "seconds": 0.191,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7515,7 +7675,7 @@
   },
   {
    "test": "test_world::test_two_boats_avoid_each_other[courses2]",
-   "seconds": 0.227,
+   "seconds": 0.225,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7523,7 +7683,7 @@
   },
   {
    "test": "test_world::test_two_boats_avoid_each_other[courses3]",
-   "seconds": 0.201,
+   "seconds": 0.228,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7547,7 +7707,7 @@
   },
   {
    "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[9.0-4.0]",
-   "seconds": 0.122,
+   "seconds": 0.161,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7555,7 +7715,7 @@
   },
   {
    "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[15.0-0.0]",
-   "seconds": 0.12,
+   "seconds": 0.159,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7563,7 +7723,7 @@
   },
   {
    "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[15.0-4.0]",
-   "seconds": 0.125,
+   "seconds": 0.15,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7571,7 +7731,7 @@
   },
   {
    "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[40.0-0.0]",
-   "seconds": 0.143,
+   "seconds": 0.177,
    "result": "passed",
    "text": "",
    "compare": [],
@@ -7579,7 +7739,7 @@
   },
   {
    "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[40.0-4.0]",
-   "seconds": 0.132,
+   "seconds": 0.136,
    "result": "passed",
    "text": "",
    "compare": [],

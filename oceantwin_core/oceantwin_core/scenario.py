@@ -55,7 +55,7 @@ def load_scenario(name):
         if cfg.get(name) is not None:
             check(cfg[name], cfg[name] if isinstance(cfg[name], dict) else ('name',), name)
     if cfg.get('view') is not None:
-        check(cfg['view'], ('focus', 'sun', 'sun_from', 'clouds', 'white_balance', 'camera'), 'view')
+        check(cfg['view'], ('focus', 'sun', 'sun_from', 'moon', 'clouds', 'white_balance', 'camera'), 'view')
         if cfg['view'].get('camera') is not None:
             check(cfg['view']['camera'], ('distance', 'height', 'angle', 'fov'), 'camera')
     ocean = cfg.get('ocean') or {}

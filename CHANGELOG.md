@@ -1,5 +1,11 @@
 # Changes
 
+## Not released yet
+
+- **Night** in the viewer: moon, stars and a button for day and night. In a scenario: `view: {sun: -30, moon: 1}`.
+- **Lights** after the COLREGs for boats and ships, with the states `underway`, `restricted` and `anchored`. Lights for buoys, lighthouses, bridges, ports, platforms, wind turbines, net pens, drones and aircraft. Search lights for an icebreaker in ice.
+- The scene editor can set the moon and the lights of a boat.
+
 ## 0.1.0, 28 December 2026
 
 The first public version.

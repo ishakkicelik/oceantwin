@@ -39,6 +39,9 @@ The files whose names begin with `gazebo_` are recordings of Gazebo with the ROS
 | `platforms.jpg` | `oc3_hywind`, `oc4_semi`, `issc_tlp`, `drilling_semi`, four pictures | | |
 | `turbine_inspection.jpg`, `turbine_inspection.mp4` | `turbine_inspection` | 150; 100 to 212 | 8x |
 | `mooring_inspection.jpg`, `mooring_inspection.mp4` | `mooring_inspection` | 215; 185 to 241 | 4x |
+| `night_harbor.jpg` | `harbor_passage` with the button Night, camera `{dist: 215, el: .09, az: -1.35}` | 0 | |
+| `night_icebreaker.jpg` | `icebreaker` with the button Night, camera `{dist: 120, el: .16, az: 2.7}` | 50 | |
+| `night_chain.jpg` | `mooring_inspection` with the button Night | 150 | |
 | `sidescan_wreck.png` | `oceantwin run wreck_search --duration 150 --save out`, part of `auv_sidescan.png` | | |
 | `gazebo_nivalis.jpg` | `same_sea`: NIVALIS, behind it the supply vessel | about 1 | |
 | `gazebo_drone_deck.jpg` | `drone_search`, the drone waits on its deck | about 1 | |

@@ -144,6 +144,34 @@ The sun reaches the ground through the waves, so in shallow water it makes the m
 
 ![The same ROV from 2.5 m to 150 m in Gazebo](../media/gazebo_depths.jpg)
 
+## Night and lights
+
+This is newer than release 0.1.0. To have it, download the repository and type `pip install -e oceantwin_core` in its main folder.
+
+Press **Night** in the viewer, or write the height of the sun below the horizon into the scenario. The moon stands opposite to the sun. `moon` goes from 1, a full moon, to 0, no moon.
+
+```yaml
+view: {sun: -30, moon: 1, clouds: 0.4}
+vehicles:
+  - {model: supply_vessel, lights: restricted}  # red, white, red: she cannot give way
+  - {model: artemis, lights: anchored}
+  - {model: otter, lights: false}               # dark
+```
+
+![A container ship in front of the port at night](../media/night_harbor.jpg)
+
+*The ship shows you her port side: two white masthead lights, the one aft is higher, and the red sidelight.*
+
+Boats and ships carry the lights of the COLREGs: masthead lights, a green light to starboard, a red one to port and a sternlight. You see each of them only from the sides that rule 21 gives, so you can tell from the lights which way a ship goes. Their strength in candela follows from the range in nautical miles with the formula of annex I. Without an entry `lights` a vehicle is under way.
+
+Buoys flash in their color, a lighthouse turns, and platforms, wind turbines, bridges and ports have their own lights. The lamps near the camera light the sea, the ice and the solids around them and leave their trails on the waves. In ice an icebreaker switches on its search lights. The lamps of an ROV are the same ones as by day.
+
+| | |
+|---|---|
+| ![The icebreaker NIVALIS lights the ice ahead](../media/night_icebreaker.jpg) | ![A robot lights an anchor chain](../media/night_chain.jpg) |
+
+What is assumed: the light of street lamps, port masts, deck lamps and search lights, the periods of the buoys, and which windows are lit. The night is only in the picture. It changes no motion and no sensor.
+
 ## Sensors
 
 Every sensor has noise, a rate, and if you want a bias, delay, gaps and faults. Each one is switched on by its name below `sensors:`.

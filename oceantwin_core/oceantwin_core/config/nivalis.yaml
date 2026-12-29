@@ -4,6 +4,7 @@
 name: nivalis
 type: rudder_ship
 size: [120.0, 23.8, 21.0]            # length and beam at the waterline
+lights: {masthead: [[30.5, 0, -18.4], [14.6, 0, -29.7]], side: [27.0, 9.2, -13.0], stern: [-60.2, 0, -5.0], search: [[31.5, 4.0, -18.4], [31.5, -4.0, -18.4]]}  # places in the picture
 entrance_length: 38.4                # m from the stem to the full width of the waterline, drawing
 draft: 8.5
 depth: 12.5                          # main deck

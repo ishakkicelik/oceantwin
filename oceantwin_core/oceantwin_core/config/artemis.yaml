@@ -4,6 +4,7 @@
 name: artemis
 type: rudder_ship
 size: [52.5, 10.08, 6.95]            # length and beam at the waterline, height of the hull
+lights: {masthead: [[-4.1, 0, -15.05]], side: [4.75, 3.7, -8.61], stern: [-26.4, 0, -7.1]}  # places in the picture. The design has only one mast
 entrance_length: 21.9                # m from the stem to the full width of the waterline, drawing
 draft: 2.95                          # the hull floats here with the weight at departure, 777 t
 depth: 5.7                           # main deck

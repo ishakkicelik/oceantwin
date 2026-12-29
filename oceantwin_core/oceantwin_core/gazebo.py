@@ -10,6 +10,7 @@ import io
 import json
 import re
 import struct
+import warnings
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -143,6 +144,8 @@ def _look_up(panorama, d, sun_from):
 def _sky(folder, view):
     from PIL import Image
     skies = json.loads((ASSETS / 'skies.json').read_text(encoding='utf-8'))
+    if view.get('sun', 34) < 0:
+        warnings.warn('Gazebo has no night yet: this world gets daylight with a low sun. The viewer shows the night.', stacklevel=2)
     name = min(skies, key=lambda k: abs(skies[k]['sun'] - view.get('sun', 34)))
     s = skies[name]
     sun_from = float(view.get('sun_from', 130))

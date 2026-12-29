@@ -32,6 +32,10 @@ The core needs only Python, NumPy, PyYAML and Pillow and runs on Windows and Lin
 | [![Six boats search an area](media/moving/swarm_search.webp)](manual/features.md#control-and-navigation) | [![Water runs over the deck of a supply vessel](media/moving/water_on_deck.webp)](manual/features.md#water-on-deck) |
 | **Six boats share a search area** by radio. When one fails, the others take its lane. [Swarms](manual/features.md#control-and-navigation) | **Water runs over the deck** of a supply vessel in high waves, in Gazebo. [Water on deck](manual/features.md#water-on-deck) |
 
+[![A container ship in front of the port at night](media/night_harbor.jpg)](manual/features.md#night-and-lights)
+
+**Night is new.** Ships carry the lights of the rules of the road, buoys flash, and the port is lit. Press Night in any run. It is newer than release 0.1.0, so install it from the repository. [Night and lights](manual/features.md#night-and-lights)
+
 Eight finished runs open in the browser without installing anything: [**demo**](https://ishakkicelik.github.io/oceantwin/). More is in the [gallery](manual/gallery.md).
 
 ## Start

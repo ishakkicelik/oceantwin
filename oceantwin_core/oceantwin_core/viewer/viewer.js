@@ -6,21 +6,24 @@ const css = c => `rgb(${c.map(x => Math.round(255 * Math.pow(x, 1 / 2.2))).join(
 
 // ---------------------------------------------------------------- shaders of this file
 const BACK_FS = HEAD + OPTICS + `in vec2 uv; out vec4 o; uniform mat4 uInv;
+// The moon: 0.52 degrees wide, with its dark plains. It is so much brighter than all the rest that its brightness follows the exposure
+vec3 moon(vec3 d) { vec3 x = normalize(cross(vec3(0., 1., 0.), uSun)), y = cross(uSun, x); vec2 q = vec2(dot(d, x), dot(d, y)) / .00454; float r = dot(q, q), dark = smoothstep(.42, .66, fbm(q * 1.25 + 4.2)), fine = fbm(q * 5. + 1.); return (1. - smoothstep(.93, 1.05, sqrt(r))) * vec3(1., .965, .90) * (1. - .42 * dark) * (.86 + .28 * fine) * 5. / gainNow(); }
 void main() { vec4 a = uInv * vec4(uv * 2. - 1., 1., 1.); vec3 d = normalize(a.xyz / a.w - uEye), c; if (uUnder > .5) c = waterGlow(d, -uEye.y);
-  else { c = skyAt(d); float s = dot(d, uSun); c += uSunLight * smoothstep(.99998, .999991, s) * 900. * step(0., d.y); } o = vec4(c, 1.); }`;
+  else { c = skyAt(d); float s = dot(d, uSun); if (uNight < .5) c += uSunLight * smoothstep(.99998, .999991, s) * 900. * step(0., d.y);
+    else if (s > .9999 && d.y > 0. && uSunLight.r > 0.) c += moon(d) * uSunLight / uSunLight.r * textureLod(uSkyMap, vec2(atan(d.x, -d.z) / (2. * PI) + .5, sqrt(asin(d.y) / (.5 * PI))), 0.).a; } o = vec4(c, 1.); }`;
 const LINE_VS = HEAD + `layout(location = 0) in vec4 a; layout(location = 1) in vec4 b; uniform mat4 uVP; uniform vec2 uView; uniform float uWidth, uNow; out float side, age, along; out vec3 p;
 void main() { vec4 A = uVP * vec4(a.xyz, 1.), B = uVP * vec4(b.xyz, 1.); vec2 d = (B.xy / max(B.w, .01) - A.xy / max(A.w, .01)) * uView; d = length(d) > 1e-4 ? normalize(d) : vec2(1., 0.);
   side = b.w; age = uNow - a.w; along = a.w; p = a.xyz; A.xy += vec2(-d.y, d.x) * b.w * uWidth / uView * A.w; gl_Position = A; }`;
 const LINE_FS = HEAD + OPTICS + `in float side, age, along; in vec3 p; out vec4 o; uniform vec3 uColor; uniform float uSpan, uPlan, uStrength;
 void main() { if (uPlan < .5 && (age < 0. || age > uSpan)) discard; if (uPlan > .5 && fract(along) > .55) discard;
   float a = smoothstep(1., .45, abs(side)) * uStrength * (uPlan > .5 ? .8 : mix(.95, .15, clamp(age / uSpan, 0., 1.))); if (uUnder > .5) a *= exp(-(uAbsorb.g + .75 * uScatter.g) * distance(p, uEye));
-  o = vec4(uColor * a * daylight().g * .30 * exp(-attenuation().g * max(-p.y, 0.) * .7), a); }`;
+  o = vec4(uColor * a * .30 * (uNight > .5 ? ink(0.) : daylight().g * exp(-attenuation().g * max(-p.y, 0.) * .7)), a); }`;
 const DOTS_VS = HEAD + `layout(location = 0) in vec4 a; uniform mat4 uVP; uniform vec2 uView; uniform float uNow, uSpan, uSmall; uniform vec2 uRange; uniform mat4 uModel; out float f, high; void main() { vec3 p = (uModel * vec4(a.xyz, 1.)).xyz; high = clamp((p.y - uRange.x) / (uRange.y - uRange.x), 0., 1.); float age = uNow - a.w; f = age < 0. || age > uSpan ? 0. : 1. - age / uSpan; gl_Position = uVP * vec4(p, 1.); gl_PointSize = f > 0. ? clamp(uView.y * .05 / gl_Position.w, uSmall, 7.) : 0.; if (f <= 0.) gl_Position = vec4(2., 2., 2., 1.); }`;
 const DOTS_FS = HEAD + OPTICS + `in float f, high; out vec4 o; uniform vec3 uColor; uniform float uRamp; void main() { float r = length(gl_PointCoord - .5) * 2.; float a = smoothstep(1., .6, r) * (uRamp > .5 ? smoothstep(0., .15, f) : f) * .9; vec3 c = uRamp < .5 ? uColor * .35 : .8 * (high < .5 ? mix(vec3(.02, .25, .9), vec3(.05, .85, .45), high * 2.) : mix(vec3(.05, .85, .45), vec3(1., .30, .02), high * 2. - 1.)); // from blue at the bottom to orange at the top
-  o = vec4(c * a * daylight().g * exp(-attenuation().g * max(-uEye.y, 0.)), a); }`;
+  o = vec4(c * a * (uNight > .5 ? ink(0.) : daylight().g * exp(-attenuation().g * max(-uEye.y, 0.))), a); }`;
 const SNOW_VS = HEAD + OPTICS + `layout(location = 0) in vec3 a; uniform mat4 uVP; uniform vec2 uView; uniform vec3 uDrift; out float f; out vec3 light;
 void main() { vec3 box = vec3(14., 9., 14.), p = mod(a * box + uDrift + vec3(sin(uTime * .3 + a.y * 40.), uTime * -.03, cos(uTime * .23 + a.x * 50.)) * .18 - uEye, box) - box * .5; float s = length(p); f = smoothstep(7., 2., s) * smoothstep(.25, .9, s) * step(p.y + uEye.y, -.1);
-  light = lightAt(-p.y - uEye.y) * exp(-(uAbsorb + .75 * uScatter) * s) * .10; gl_Position = uVP * vec4(p + uEye, 1.); gl_PointSize = clamp(uView.y * (.0014 + .0034 * a.x * a.x) / s, 1., 7.); }`;
+  light = lightAt(-p.y - uEye.y); if (uNight > .5) for (int i = 0; i < min(uLights, 6); i++) { vec3 q; light += lampAt(i, p + uEye, q); } light *= exp(-(uAbsorb + .75 * uScatter) * s) * .10; gl_Position = uVP * vec4(p + uEye, 1.); gl_PointSize = clamp(uView.y * (.0014 + .0034 * a.x * a.x) / s, 1., 7.); }`;
 const SNOW_FS = HEAD + `in float f; in vec3 light; out vec4 o; void main() { float r = length(gl_PointCoord - .5) * 2., a = f * smoothstep(1., .1, r); o = vec4(light * a, a * .1); }`;
 // Light that the water scatters towards the eye: rays of the sun behind the waves and the beams of the lamps.
 const VOLUME_FS = HEAD + LIGHT + `in vec2 uv; out vec4 o; uniform sampler2D uDepth; uniform mat4 uInv; float phase(float c) { return .02 + .30 * pow(max(c, 0.), 5.) + .05 * pow(max(c, 0.), 1.5); }
@@ -28,21 +31,26 @@ void main() { float z = texture(uDepth, uv).r; vec4 a = uInv * vec4(vec3(uv, z) 
   if (d.y > .01) far = min(far, max(-uEye.y, 0.) / d.y); const float N = 22.; float ps = phase(dot(d, l));
   for (float i = 0.; i < N; i++) { float x = (i + j) / N, t = far * x * x, dt = far * 2. * x / N; vec3 p = uEye + d * t, T = exp(-(uAbsorb + .75 * uScatter) * t) * uScatter * dt; if (p.y > -.05) continue;
     sum += T * uVeil * uSunLight * exp(K * p.y) * (caustic(p) - 1.) * ps * .8;
-    for (int k = 0; k < uLamps; k++) { vec3 q = uLamp[k] - p; float s = length(q); q /= s; sum += T * vec3(1., .95, .84) * uLampPower * smoothstep(.70, .94, dot(-q, uLampDir)) / (.12 + s * s) * exp(-(uAbsorb + .4 * uScatter) * s) * phase(dot(d, q)) * .45; } }
+    for (int k = 0; k < uLamps; k++) { vec3 q = uLamp[k] - p; float s = length(q); q /= s; sum += T * vec3(1., .95, .84) * uLampPower * smoothstep(.70, .94, dot(-q, uLampDir)) / (.12 + s * s) * exp(-(uAbsorb + .4 * uScatter) * s) * phase(dot(d, q)) * .45; }
+    if (uNight > .5) for (int k = 0; k < min(uLights, 6); k++) { vec3 q, e = lampAt(k, p, q); sum += T * e * phase(dot(d, q)) * .45; } }
   o = vec4(sum, 0.); }`;
 const SHRINK_FS = HEAD + `in vec2 uv; out vec4 o; uniform sampler2D uScene; uniform vec2 uStep; void main() { vec3 s = vec3(0.); for (int i = 0; i < 4; i++) for (int j = 0; j < 4; j++) s += min(texture(uScene, uv + (vec2(i, j) - 1.5) * uStep).rgb, vec3(60.)); o = vec4(s / 16., 1.); }`;
 const BLUR_FS = HEAD + `in vec2 uv; out vec4 o; uniform sampler2D uScene; uniform vec2 uStep; void main() { vec3 s = vec3(0.); float w = 0.; for (int i = -8; i <= 8; i++) { float g = exp(-float(i * i) / 22.); s += g * texture(uScene, uv + uStep * float(i)).rgb; w += g; } o = vec4(s / w, 1.); }`;
-const METER_FS = HEAD + `in vec2 uv; out vec4 o; uniform sampler2D uScene; void main() { vec3 c = texture(uScene, uv).rgb; float w = exp(-4. * dot(uv - .5, uv - .5)); o = vec4(log2(clamp(dot(c, vec3(.27, .67, .06)), 1e-5, 4.)) * w, w, 0., 1.); }`;
+const METER_FS = HEAD + `in vec2 uv; out vec4 o; uniform sampler2D uScene; uniform vec2 uRange; uniform float uNight, uLux; void main() { vec3 c = texture(uScene, uv).rgb; float w = exp(-4. * dot(uv - .5, uv - .5)), y = dot(c, vec3(.27, .67, .06)); if (uNight > .5) w *= 1. + 5. * smoothstep(-1., 3., log2(max(y * uLux, 1e-6))); // what lamps light counts more at night
+  o = vec4(log2(clamp(y, uRange.x, uRange.y)) * w, w, 0., 1.); }`;
 const ADAPT_FS = HEAD + `out vec4 o; uniform sampler2D uMeter, uOld; uniform float uMix; void main() { vec2 m = textureLod(uMeter, vec2(.5), 9.).rg; o = vec4(mix(texelFetch(uOld, ivec2(0), 0).r, m.r / m.g, uMix), 0., 0., 1.); }`;
-const POST_FS = HEAD + `in vec2 uv; out vec4 o; uniform sampler2D uScene, uBloom, uWide, uLevel; uniform vec2 uView, uOverlap; uniform vec3 uLens; uniform float uBias, uContrast; float gain;
+const POST_FS = HEAD + `in vec2 uv; out vec4 o; uniform sampler2D uScene, uBloom, uWide, uLevel; uniform vec2 uView, uOverlap; uniform vec3 uLens; uniform float uShow, uContrast, uNight, uLux; float gain;
+// In the dark the eye sees with its rods: no color, and blue looks brighter than red. Between 0.01 and 10 cd/m2 the colors come
+vec3 dark(vec3 c) { float y = dot(c, vec3(.2126, .7152, .0722)), k = .72 * (1. - smoothstep(-2., 1., log(max(y * uLux, 1e-7)) * .4343)); return mix(c, dot(c, vec3(.06, .60, .34)) * vec3(.80, .97, 1.28), k); }
 // AgX display transform (T. Sobotka), polynomial fit by B. Wrensch
 vec3 agx(vec3 c) { const mat3 A = mat3(.842479062253094, .0423282422610123, .0423756549057051, .0784335999999992, .878468636469772, .0784336, .0792237451477643, .0791661274605434, .879142973793104), B = mat3(1.19687900512017, -.0528968517574562, -.0529716355144438, -.0980208811401368, 1.15190312990417, -.0980434501171241, -.0990297440797205, -.0989611768448433, 1.15107367264116);
   c = clamp((log2(max(A * c, 1e-10)) + 12.47393) / 16.5, 0., 1.); vec3 d = c * c, e = d * d; c = 15.5 * e * d - 40.14 * e * c + 31.96 * e - 6.868 * d * c + .4298 * d + .1191 * c - .00232; float l = dot(c, vec3(.2126, .7152, .0722)); c = pow(max(c, 0.), vec3(1.22)); l = pow(l, 1.22); c = l + 1.28 * (c - l); return clamp(B * c, 0., 1.); }
-vec3 at(vec2 q) { vec3 c = max(texture(uScene, q).rgb * .955 + texture(uBloom, q).rgb * .03 + texture(uWide, q).rgb * .015, 0.); c = vec3(c.r, mix(c.gb, c.bg, uOverlap)) * uLens * gain; return agx(c * pow(clamp(dot(c, vec3(.21, .72, .07)) / .18, 1e-4, 1.6), uContrast)); } float luma(vec3 c) { return dot(c, vec3(.299, .587, .114)); }
-void main() { gain = .20 * exp2(uBias - texelFetch(uLevel, ivec2(0), 0).r); vec2 e = 1. / uView; vec3 c = at(uv), nw = at(uv - e), ne = at(uv + vec2(e.x, -e.y)), sw = at(uv + vec2(-e.x, e.y)), se = at(uv + e); // FXAA
+vec3 at(vec2 q) { vec3 c = max(texture(uScene, q).rgb * .955 + texture(uBloom, q).rgb * .03 + texture(uWide, q).rgb * .015, 0.); c = vec3(c.r, mix(c.gb, c.bg, uOverlap)) * uLens; if (uNight > .5) c = dark(c); c *= gain; return agx(c * pow(clamp(dot(c, vec3(.21, .72, .07)) / .18, 1e-4, 1.6), uContrast)); } float luma(vec3 c) { return dot(c, vec3(.299, .587, .114)); }
+void main() { gain = .20 * exp2(uShow - texelFetch(uLevel, ivec2(0), 0).r); vec2 e = 1. / uView; vec3 c = at(uv), nw = at(uv - e), ne = at(uv + vec2(e.x, -e.y)), sw = at(uv + vec2(-e.x, e.y)), se = at(uv + e); // FXAA
   float a = luma(nw), b = luma(ne), d = luma(sw), f = luma(se), m = luma(c), lo = min(m, min(min(a, b), min(d, f))), hi = max(m, max(max(a, b), max(d, f)));
-  if (hi - lo > max(.04, .12 * hi)) { vec2 dir = vec2(-((a + b) - (d + f)), (a + d) - (b + f)); float r = max((a + b + d + f) * .03, .0078); dir = clamp(dir / (min(abs(dir.x), abs(dir.y)) + r), -8., 8.) * e;
-    vec3 A = .5 * (at(uv + dir * (1. / 3. - .5)) + at(uv + dir * (2. / 3. - .5))), B = A * .5 + .25 * (at(uv - .5 * dir) + at(uv + .5 * dir)); float l = luma(B); c = l < lo || l > hi ? A : B; }
+  if (uNight > .5 && hi > .85 && hi - lo > .3) c = .4 * c + .15 * (at(uv + vec2(e.x, 0.)) + at(uv - vec2(e.x, 0.)) + at(uv + vec2(0., e.y)) + at(uv - vec2(0., e.y))); // around a bright lamp FXAA would draw a cross
+  else if (hi - lo > max(.04, .12 * hi)) { vec2 dir = vec2(-((a + b) - (d + f)), (a + d) - (b + f)); float r = max((a + b + d + f) * .03, .0078); dir = clamp(dir / (min(abs(dir.x), abs(dir.y)) + r), -8., 8.) * e;
+    vec3 A = .5 * (at(uv + dir * (1. / 3. - .5)) + at(uv + dir * (2. / 3. - .5))), B = A * .5 + .25 * (at(uv - .5 * dir) + at(uv + .5 * dir)); float l = luma(B); A = l < lo || l > hi ? A : B; c = A; }
   c += (fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715)))) - .5) / 255.; o = vec4(c, 1.); }`;
 
 const P = {back: program(QUAD_VS, BACK_FS), line: program(LINE_VS, LINE_FS), dots: program(DOTS_VS, DOTS_FS), snow: program(SNOW_VS, SNOW_FS), volume: program(QUAD_VS, VOLUME_FS), shrink: program(QUAD_VS, SHRINK_FS), blur: program(QUAD_VS, BLUR_FS), meter: program(QUAD_VS, METER_FS), adapt: program(QUAD_VS, ADAPT_FS), post: program(QUAD_VS, POST_FS)};
@@ -51,7 +59,7 @@ const meter = target(128, 64, [half(128, 64, {filter: 'mipmap'})]), levels = [0,
 
 // ---------------------------------------------------------------- state
 let D, V = [], now = 0, playing = true, rate = 1, selected = 0, view = 'follow', quality = 1, marks = true, live = false, jumped = true, bias = 0, area;
-const sunlight = {height: 34, from: 130, cover: .45, haze: 1.2, seed: 1}, camera = {az: 2.35, el: .3, dist: 2, at: [0, 0, 0]}, pointers = new Map();
+const sunlight = {height: 34, from: 130, cover: .45, haze: 1.2, seed: 1, moon: 1}, camera = {az: 2.35, el: .3, dist: 2, at: [0, 0, 0]}, pointers = new Map();
 let drawn = 0, visibility = 22, T = null, slow = 0, last = 0, shown = 0;
 
 const rotation = ([r, p, y]) => { const [cr, sr, cp, sp, cy, sy] = [Math.cos(r), Math.sin(r), Math.cos(p), Math.sin(p), Math.cos(y), Math.sin(y)]; return [[cy * cp, cy * sp * sr - sy * cr, cy * sp * cr + sy * sr], [sy * cp, sy * sp * sr + cy * cr, sy * sp * cr - cy * sr], [-sp, cp * sr, cp * cr]]; };
@@ -65,7 +73,9 @@ function opticsOf(V) { // water from the visibility in m: c = 4.8 / V (Zaneveld 
   const c = 4.8 / V, ag = .21 * Math.pow(c, 1.5), a = [.27, .048, .010].map((w, i) => w + ag * [.093, .247, .756][i] * 4.2 * .24), b0 = Math.max(c - a[1], .02), b = [.93, 1, 1.13].map(x => x * b0);
   Object.assign(shared, {uAbsorb: a, uScatter: b, uBack: b.map((x, i) => .015 * x + .5 * [.0008, .0019, .0036][i])});
 }
-const makeSky = () => { sky.start(sunlight.height * Math.PI / 180, sunlight.from * Math.PI / 180, sunlight.cover, sunlight.haze, sunlight.seed); jumped = true; };
+const makeSky = () => { sky.start(sunlight.height * Math.PI / 180, sunlight.from * Math.PI / 180, sunlight.cover, sunlight.haze, sunlight.seed, sunlight.moon); jumped = true; };
+let noon = 34; // height of the sun to which the button for the day comes back
+function setNight(on) { if (sunlight.height >= 0) noon = sunlight.height; sunlight.height = on ? -30 : noon; makeSky(); }
 
 // ---------------------------------------------------------------- vehicles and lines
 function trail(q) { const v = [], i = []; for (let k = 0; k + 1 < q.length; k++) { const a = q[k], b = q[k + 1], e = [2 * b[0] - a[0], 2 * b[1] - a[1], 2 * b[2] - a[2]], n = v.length / 8; for (const s of [-1, 1]) v.push(...a, b[0], b[1], b[2], s); for (const s of [-1, 1]) v.push(...b, ...e, s); i.push(n, n + 1, n + 2, n + 1, n + 3, n + 2); } return i.length ? geometry(v, i, [4, 4]) : null; }
@@ -96,8 +106,8 @@ function prepare(v, i) {
   return o;
 }
 function load(data, again = false) { // again: a new state of the same scene, the camera stays
-  D = data; live = !!D.live; visibility = D.visibility || 22; opticsOf(visibility); sea.load(D); ice.load(D); land.load(D); V.forEach(v => offshore.release(v)); V = D.vehicles.map(prepare); D.duration = D.duration || 0;
-  const w = D.view || {}; Object.assign(sunlight, w.sun ? {height: w.sun} : {}, w.sun_from !== undefined ? {from: w.sun_from} : {}, w.clouds !== undefined ? {cover: w.clouds} : {});
+  D = data; live = !!D.live; visibility = D.visibility || 22; opticsOf(visibility); sea.load(D); ice.load(D); land.load(D); lights.load(D); V.forEach(v => offshore.release(v)); V = D.vehicles.map(prepare); D.duration = D.duration || 0;
+  const w = D.view || {}; Object.assign(sunlight, Number.isFinite(w.sun) ? {height: w.sun} : {}, Number.isFinite(w.moon) ? {moon: w.moon} : {}, w.sun_from !== undefined ? {from: w.sun_from} : {}, w.clouds !== undefined ? {cover: w.clouds} : {});
   D.scans = (D.scans || []).map(s => { const p = unpack(s.points), v = V.find(q => q.name === s.vehicle), d = []; let k = 0; const on = s.on && V.find(q => q.name === s.on); s.count.forEach((n, i) => { const o = on && stateOf(on, s.time[i]), back = o && M4.inverse(poseOf(o.position, rotation(o.euler))); for (let j = 0; j < n; j++) { const q = inWorld(p[k++]); d.push(...(back ? M4.apply(back, q).slice(0, 3) : q), s.time[i]); } }); const h = p.map(q => -q[2]).sort((a, b) => a - b); return {...s, v, on, points: p, range: h.length ? [h[0] - .5, h[h.length - 1] + .5] : [0, 1], g: geometry(d, null, [4], gl.POINTS), span: s.keep || (s.sensor === 'multibeam' ? 1e9 : 1.6)}; });
   D.objects = (D.objects || []).map(o => ({...o, g: buildObject(o), way: o.way && unpack(o.way)}));
   D.tethers = (D.tethers || []).map(s => { const p = unpack(s.points), sets = []; for (let k = 0; k < p.length; k += s.parts) sets.push(p.slice(k, k + s.parts)); return {v: V.find(q => q.name === s.vehicle), sets}; });
@@ -131,11 +141,12 @@ function jaws(v, set) { const g = v.gripper, k = g.width ? clamp(now / v.step, 0
 function bodies(prog, VP, {clip = false, glass = false, hide = -1} = {}) {
   if (!glass) offshore.frames(prog === land.P.body ? land.P.solid : prog, VP, clip);
   use(prog, {uVP: VP, uClip: clip ? 1 : 0, uGlass: glass ? 1 : 0});
+  const lit = v => { set('uOn', v && (v.lights || []).length ? 1 : 0); set('uBridge', v && v.surface && v.eye ? [...v.eye, 1] : [0, 0, 0, 0]); };
   const iced = v => set('uIcing', v && v.icing ? [between(v.icing.cm), v.icing.top] : [0, 0]); if (prog === land.P.body) iced();
   if (!glass) for (const o of D.objects) if (!clip || o.pose && o.pose[13] > -1) { set('uModel', o.pose); draw(o.g); }
   if (!glass && !clip) for (const v of V) if (v.gripper) jaws(v, set);
   if (!glass) for (const v of V) if (v.deck) { set('uModel', v.pose); draw(v.deck); }
-  for (const v of V) { if (v.i === hide || clip && v.state.position[2] > 1.5 * v.size[2] + 1) continue; if (prog === land.P.body) iced(v); const g = glass ? v.glass : v.solid; if (g) { set('uModel', v.pose); draw(g); } if (!glass) for (const m of v.moving) { const at = m.link === undefined || !v.links ? v.pose : v.linked[m.link], c = v.state.command[m.command] || 0; const own = turned(m.o, m.axis, m.turn ? m.turn * c : m.angle); set('uModel', M4.mul(at, m.yaw === undefined ? own : M4.mul(turned(m.pivot, [0, 0, 1], v.state.command[m.yaw] || 0), own))); draw(m.g); } }
+  for (const v of V) { if (v.i === hide || clip && v.state.position[2] > 1.5 * v.size[2] + 1) continue; if (prog === land.P.body) { iced(v); lit(v); } const g = glass ? v.glass : v.solid; if (g) { set('uModel', v.pose); draw(g); } if (!glass) for (const m of v.moving) { const at = m.link === undefined || !v.links ? v.pose : v.linked[m.link], c = v.state.command[m.command] || 0; const own = turned(m.o, m.axis, m.turn ? m.turn * c : m.angle); set('uModel', M4.mul(at, m.yaw === undefined ? own : M4.mul(turned(m.pivot, [0, 0, 1], v.state.command[m.yaw] || 0), own))); draw(m.g); } }
 }
 function lines(VP, strength) {
   if (!marks) return; use(P.line, {uVP: VP, uNow: now, uStrength: strength});
@@ -158,8 +169,8 @@ function plans(VP, surface) {
   if (marks) for (const s of D.plans) { const sets = plansNow(s); if (!sets.length || !!s.v.surface !== surface) continue; const deep = -s.v.state.position[2], h = surface ? (x, z) => elevation(x, z) + .06 * s.v.size[0] : () => deep;
     use(P.line, {uVP: VP, uNow: 0, uPlan: 0, uSpan: 1.15}); for (const [q, color, width, strength] of [[sets.slice(1), [.95, .97, 1], 1.1, .5], [sets.slice(0, 1), [1, .42, .04], 2.6, 1]]) if (q.length) { const g = fan(q, h); set('uColor', color); set('uWidth', width); set('uStrength', strength); draw(g); discard(g); } }
 }
-function lampsOf() { // lights of the ROV that is nearest to the camera
-  let best = null; for (const v of V) if (v.lamps.length && v.state.position[2] > 1) { const d = Math.hypot(...sub(inWorld(v.state.position), shared.uEye)); if (!best || d < best.d) best = {d, v}; }
+function lampsOf() { // by day the lights of the ROV that is nearest to the camera. At night lights.js has all lamps
+  let best = null; if (sky.night) { Object.assign(shared, {uLamps: 0, uLampPower: 0, uLamp: new Float32Array(12), uLampDir: [1, 0, 0]}); return; } for (const v of V) if (v.lamps.length && v.state.position[2] > 1) { const d = Math.hypot(...sub(inWorld(v.state.position), shared.uEye)); if (!best || d < best.d) best = {d, v}; }
   if (!best) { shared.uLamps = 0; shared.uLampPower = 0; shared.uLamp = new Float32Array(12); shared.uLampDir = [1, 0, 0]; return; }
   const m = best.v.pose, at = new Float32Array(12); best.v.lamps.slice(0, 4).forEach((o, i) => at.set(M4.apply(m, add(o, [.03, 0, 0])).slice(0, 3), 3 * i)); const depth = best.v.state.position[2], day = shared.uSunLight[1] * shared.uSun[1] * Math.exp(-(shared.uAbsorb[1] + shared.uBack[1]) * 1.2 * depth);
   Object.assign(shared, {uLamp: at, uLamps: Math.min(4, best.v.lamps.length), uLampDir: unit([m[0] - .16 * m[8] * -1, m[1] - .16, m[2]]), uLampPower: .55 * clamp((.55 - day) / .45, .05, 1)});
@@ -172,7 +183,7 @@ function lens(depth) {
   const q = clamp((depth - 5) / 25, 0, 1), deep = q * q * (3 - 2 * q), OVERLAP = [.33 * deep, .05 * deep];
   const {uAbsorb: a, uScatter: b, uSun, uSunLight, uVeil} = shared, W = clamp((D.view || {}).white_balance ?? .2, 0, 1), mu = .4 * .856 + .6 * Math.sqrt(1 - (1 - uSun[1] ** 2) / 1.796), luma = c => .21 * c[0] + .72 * c[1] + .07 * c[2];
   const mixed = c => [c[0], c[1] + OVERLAP[0] * (c[2] - c[1]), c[2] + OVERLAP[1] * (c[1] - c[2])], day = uSunLight.map((x, i) => x * Math.max(uSun[1], .1) * uVeil[i] * Math.exp(-Math.sqrt(a[i] * a[i] + (.425 * mu - .190) * a[i] * b[i]) / mu * depth));
-  const path = a.map((x, i) => Math.exp(-2 * (x + .75 * b[i]))), lamps = shared.uLamps * shared.uLampPower / 4.1, C = mixed(day.map((x, i) => (x + lamps * [1, .95, .84][i]) * path[i])), most = Math.max(...C), g = C.map(x => Math.min(most / x, 6) ** W);
+  const path = a.map((x, i) => Math.exp(-2 * (x + .75 * b[i]))), lamps = sky.night ? +V.some(v => v.state.position[2] > .5 && (v.lights || []).some(q => q.dir)) : shared.uLamps * shared.uLampPower / 4.1, C = mixed(day.map((x, i) => (x + lamps * [1, .95, .84][i]) * path[i])), most = Math.max(...C), g = C.map(x => Math.min(most / x, 6) ** W);
   return {uOverlap: OVERLAP, uLens: g.map(x => x * luma(C) / luma(C.map((c, i) => c * g[i]))), uContrast: .28 * deep};
 }
 const FLIP = new Float32Array([1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
@@ -192,19 +203,22 @@ function render(dt) {
   let {eye, look, up, fov} = eyeOf(dt); eye = [...eye]; const floor = land.heightAt(eye[0], eye[2]) + (view === 'onboard' ? .1 : .7); if (eye[1] < floor) eye[1] = floor;
   const surface = elevation(eye[0], eye[2]), gap = .10; if (Math.abs(eye[1] - surface) < gap) eye[1] = surface + (eye[1] >= surface ? gap : -gap); const under = eye[1] < surface, dist = Math.hypot(...sub(look, eye)), near = view === 'onboard' ? .04 : clamp(.02 * dist, .03, 2);
   const VP = M4.mul(M4.perspective(fov * Math.PI / 180, canvas.width / canvas.height, near, 30000), M4.lookAt(eye, look, up)), Inv = M4.inverse(VP), hide = view === 'onboard' ? selected : -1, sel = V[selected];
+  const pixel = 2 * Math.tan(fov * Math.PI / 360) / canvas.height; // angle of one pixel in rad
   Object.assign(shared, {uEye: eye, uTime: now, uUnder: under ? 1 : 0, uWind: D.wind.speed, uView: [canvas.width, canvas.height]});
   if (view === 'area') opticsOf(Math.max(visibility, -3 * area.low)); else opticsOf(visibility);
   ice.light(eye, look, under);
+  const show = bias + (under ? -.35 - 1.2 * Math.min(1, sky.night ? 0 : -Math.log10(shared.uVeil[1]) / 2) : sea.ice ? 1.25 * ice.white : 0) - (sky.night ? under ? view === 'onboard' ? .5 : 1.3 : 2 : 0); // brightness of the picture in steps of 2
+  Object.assign(shared, {uShow: show, uLevel: levels[0].colors[0]});
   // The sea around the camera
   const afloat = V.filter(v => v.hull), forward = unit([look[0] - eye[0], 0, look[2] - eye[2]]);
   sea.update(now, eye, forward, afloat.map(v => { const p = inWorld(v.state.position); return [p[0], p[2], .6 * v.size[0], 0]; }), afloat.map(v => { const p = inWorld(v.state.position); return [p[0], p[2], v.state.euler[2], Math.max(0, v.state.nu[0]), ...v.hull]; }), V.map(v => v.wash).filter(Boolean));
   // Shadows
-  const at = sel ? inWorld(sel.state.position) : look, reach = sel ? .75 * Math.max(...sel.size) + .4 : 10; land.sunlight(at, reach, Math.min(area.r + 10, 400), shared.uSun, (prog, M) => bodies(prog, M), now, elevation); lampsOf();
+  const at = sel ? inWorld(sel.state.position) : look, reach = sel ? .75 * Math.max(...sel.size) + .4 : 10; land.sunlight(at, reach, Math.min(area.r + 10, 400), shared.uSun, (prog, M) => bodies(prog, M), now, elevation); lampsOf(); lights.gather(elevation); lights.choose(eye, look);
   // Mirror image for the water
   gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.depthMask(true); into(T.mirror); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
   if (!under) { const M = M4.mul(VP, FLIP); bodies(land.P.body, M, {clip: true, hide}); if (land.groups.length) land.structures(land.P.solid, M, now, elevation, true); if (land.grid) { land.ground(M, eye, true, .3); land.trees(land.P.tree, M, true); } }
   // Everything solid
-  into(T.ms); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.depthMask(false); use(P.back, {uInv: Inv}); fullscreen(); gl.depthMask(true);
+  into(T.ms); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.depthMask(false); use(P.back, {uInv: Inv}); fullscreen(); lights.drawStars(VP, pixel); gl.depthMask(true);
   land.ground(VP, eye, false, .35 + .5 * shared.uHs); if (land.groups.length) land.structures(land.P.solid, VP, now, elevation, false); land.trees(land.P.tree, VP, false); bodies(land.P.body, VP, {hide}); offshore.moorings(land.P.solid, VP, eye);
   if (sea.ice) ice.draw(VP, eye);
   gl.enable(gl.BLEND); gl.depthMask(false); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); lines(VP, 1); tethers(VP); plans(VP, false); if (marks) for (const s of D.scans) if (!(s.sensor === 'radar' || s.sensor === 'lidar') || view !== 'onboard') { use(P.dots, {uVP: VP, uModel: s.on ? s.on.pose : M4.identity, uNow: now, uSpan: s.span, uColor: s.v.color, uRamp: s.keep ? 1 : 0, uRange: s.range, uSmall: s.keep ? 3 * canvas.width / canvas.clientWidth : 2}); draw(s.g); }
@@ -220,12 +234,13 @@ function render(dt) {
     const c = D.current || [0, 0]; gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); use(P.snow, {uVP: VP, uDrift: [c[1] * now, 0, -c[0] * now]}); draw(flecks);
     gl.disable(gl.DEPTH_TEST); gl.disable(gl.BLEND); into(T.volume); use(P.volume, {uDepth: T.solid.depth, uInv: Inv}); fullscreen(); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); into(T.final); use(copyProgram, {uScene: T.volume.colors[0]}); fullscreen();
   }
+  if (sky.night) lights.drawFlares(VP, Inv, eye, pixel, T.solid.depth, hide);
   gl.disable(gl.BLEND); gl.depthMask(true); gl.disable(gl.DEPTH_TEST);
   // Glare, exposure and display
   into(T.b1); use(P.shrink, {uScene: T.final.colors[0], uStep: [1 / T.final.w, 1 / T.final.h]}); fullscreen(); into(T.c1); use(P.shrink, {uScene: T.b1.colors[0], uStep: [1 / T.b1.w, 1 / T.b1.h]}); fullscreen();
   for (const [a, b] of [[T.b1, T.b2], [T.c1, T.c2]]) { into(b); use(P.blur, {uScene: a.colors[0], uStep: [1 / a.w, 0]}); fullscreen(); into(a); use(P.blur, {uScene: b.colors[0], uStep: [0, 1 / a.h]}); fullscreen(); }
-  into(meter); use(P.meter, {uScene: T.b1.colors[0]}); fullscreen(); mipmap(meter.colors[0]); levels.reverse(); into(levels[0]); use(P.adapt, {uMeter: meter.colors[0], uOld: levels[1].colors[0], uMix: jumped ? 1 : 1 - Math.exp(-dt * 1.6)}); fullscreen();
-  into(null); use(P.post, {uScene: T.final.colors[0], uBloom: T.b1.colors[0], uWide: T.c1.colors[0], uLevel: levels[0].colors[0], ...lens(under ? -eye[1] : 0), uBias: bias + (under ? -.35 - 1.2 * Math.min(1, -Math.log10(shared.uVeil[1]) / 2) : sea.ice ? 1.25 * ice.white : 0)}); fullscreen();
+  into(meter); use(P.meter, {uScene: T.b1.colors[0], uRange: sky.night ? [1.5e-3 / sky.lux, 40 / sky.lux] : [1e-5, 4]}); fullscreen(); mipmap(meter.colors[0]); levels.reverse(); into(levels[0]); use(P.adapt, {uMeter: meter.colors[0], uOld: levels[1].colors[0], uMix: jumped ? 1 : 1 - Math.exp(-dt * 1.6)}); fullscreen();
+  into(null); use(P.post, {uScene: T.final.colors[0], uBloom: T.b1.colors[0], uWide: T.c1.colors[0], uLevel: levels[0].colors[0], uShow: show, ...lens(under ? -eye[1] : 0)}); fullscreen();
   instruments.labels(VP); jumped = false; if (sky.ready) drawn++; return true;
 }
 const copyProgram = program(QUAD_VS, HEAD + 'in vec2 uv; out vec4 o; uniform sampler2D uScene; void main() { vec2 e = 1. / vec2(textureSize(uScene, 0)); vec2 q = (floor(uv / e) + .5) * e; o = (texture(uScene, q + e * vec2(1.5, 1.5)) + texture(uScene, q + e * vec2(-.5, 1.5)) + texture(uScene, q + e * vec2(1.5, -.5)) + texture(uScene, q + e * vec2(-.5, -.5))) * .25; }');
@@ -255,7 +270,7 @@ window.oceantwin = {
   async finish() { while (!sky.fine) { sky.work(8); await new Promise(requestAnimationFrame); } jumped = true; }, // for pictures: the sky without grain
   set(o) {
     if ('time' in o) { jumped = jumped || Math.abs(o.time - now) > .6; now = o.time; } if ('vehicle' in o) choose(V.findIndex(v => v.name === o.vehicle)); if ('view' in o) setView(o.view); if ('playing' in o) playing = o.playing; if ('marks' in o) marks = o.marks; if ('bias' in o) bias = o.bias; if ('visibility' in o) visibility = o.visibility;
-    if ('quality' in o) { quality = o.quality; tick.fixed = true; } if ('sun' in o || 'from' in o || 'clouds' in o || 'haze' in o || 'seed' in o) { Object.assign(sunlight, {height: o.sun ?? sunlight.height, from: o.from ?? sunlight.from, cover: o.clouds ?? sunlight.cover, haze: o.haze ?? sunlight.haze, seed: o.seed ?? sunlight.seed}); makeSky(); }
+    if ('quality' in o) { quality = o.quality; tick.fixed = true; } if (['sun', 'from', 'clouds', 'haze', 'seed', 'moon'].some(k => k in o)) { Object.assign(sunlight, {height: o.sun ?? sunlight.height, from: o.from ?? sunlight.from, cover: o.clouds ?? sunlight.cover, haze: o.haze ?? sunlight.haze, seed: o.seed ?? sunlight.seed, moon: o.moon ?? sunlight.moon}); makeSky(); }
     Object.assign(camera, o.camera || {}); instruments.select();
   },
   stats: () => ({now: D && now, view, quality: +quality.toFixed(2), ms: Math.round(slow * 1000), under: shared.uUnder, foam: D && sea.squares && sea.squares[0].center ? sea.measure() : null, size: [canvas.width, canvas.height], error: gl.getError(), gpu: (e => e && gl.getParameter(e.UNMASKED_RENDERER_WEBGL))(gl.getExtension('WEBGL_debug_renderer_info'))})

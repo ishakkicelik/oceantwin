@@ -8,11 +8,11 @@ Verification answers one question: does the program calculate what its equations
 
 | System | Date | Part | Passed | Failed | Skipped | Code |
 |---|---|---|---|---|---|---|
-| Ubuntu 24.04.5 LTS | 2026-12-29 | core | 741 | 0 | 0 | this version |
-| Ubuntu 24.04.5 LTS | 2026-12-29 | ROS 2 and Gazebo | 15 | 0 | 0 | this version |
-| Windows 11 | 2026-12-28 | core | 741 | 0 | 0 | this version |
+| Ubuntu 24.04.5 LTS | 2026-12-29 | core | 741 | 0 | 0 | older, 7ec23da2608686a6 |
+| Ubuntu 24.04.5 LTS | 2026-12-29 | ROS 2 and Gazebo | 15 | 0 | 0 | older, 7ec23da2608686a6 |
+| Windows 11 | 2026-12-29 | core | 761 | 0 | 0 | this version |
 
-The fingerprint of this version of the code is `7ec23da2608686a6`. The software: Ubuntu 24.04.5 LTS: Python 3.12.3, numpy 1.26.4, scipy 1.11.4, matplotlib 3.6.3, pillow 10.2.0, pytest 7.4.4, ROS jazzy, Gazebo 8.16.0; Windows 11: Python 3.12.10, numpy 2.4.1, scipy 1.16.3, matplotlib 3.10.8, pillow 12.0.0, pytest 9.0.2.
+The fingerprint of this version of the code is `050cf0496769a1bd`. The software: Ubuntu 24.04.5 LTS: Python 3.12.3, numpy 1.26.4, scipy 1.11.4, matplotlib 3.6.3, pillow 10.2.0, pytest 7.4.4, ROS jazzy, Gazebo 8.16.0; Windows 11: Python 3.12.10, numpy 2.4.1, scipy 1.16.3, matplotlib 3.10.8, pillow 12.0.0, pytest 9.0.2.
 
 ## Largest difference that was measured
 
