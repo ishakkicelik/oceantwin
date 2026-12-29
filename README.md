@@ -157,7 +157,12 @@ The complete list is in [Limits](manual/limits.md).
 
 [CITATION.cff](CITATION.cff) has the same for reference managers. On GitHub, use *Cite this repository* on the right.
 
-**Ismail Hakki Celik** is the developer of OceanTwin and the author of the accompanying book.
+## Development credits
+
+| Contributor | Role |
+|---|---|
+| **[Ismail Hakki Celik](https://github.com/ishakkicelik)** | Lead developer and copyright holder of OceanTwin, author of the book |
+| **Claude** (Anthropic) | AI assistance with visualization and testing |
 
 ## License and help
 
