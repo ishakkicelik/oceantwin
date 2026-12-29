@@ -6,7 +6,7 @@
 | `figures/` | figures of the [book](../book/OceanTwin_Book.pdf), made by the programs in `book/figures` |
 | `scenarios/` | scenarios that were written for a picture |
 
-`social_preview.jpg` is `harbor.jpg` with the name on it. `banner.jpg` has parts of three pictures of the viewer: `rov_inspection`, `harbor.jpg` and `turbine_inspection.jpg`.
+The GitHub sharing card (`social_preview.jpg`) uses the OceanTwin logo and the harbor scene from `harbor.jpg`. `banner.jpg` has parts of three pictures of the viewer: `rov_inspection`, `harbor.jpg` and `turbine_inspection.jpg`.
 
 The files whose names begin with `gazebo_` are recordings of Gazebo with the ROS 2 nodes running. All others were made with the viewer of OceanTwin and `tools/capture.py`. Only `vehicles.jpg` was made in Blender.
 
