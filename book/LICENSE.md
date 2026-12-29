@@ -11,4 +11,4 @@ Name the book like this:
 Not under this license:
 
 - the Python programs and the examples in this folder. They have the [MIT license](../LICENSE), as the rest of OceanTwin,
-- KaTeX in `tools/katex`, which has its own license, see [THIRD_PARTY.md](../THIRD_PARTY.md).
+- KaTeX in `tools/katex`, which has its own [MIT license](tools/katex/LICENSE).

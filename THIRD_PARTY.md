@@ -1,5 +1,21 @@
 # Sources and licenses
 
+## Licenses at a glance
+
+| Part of this repository | License | Copyright |
+|---|---|---|
+| Program, vehicles, scenarios, viewer, packages for ROS 2 and Gazebo, tools, examples, manual, pictures and videos | [MIT](LICENSE) | 2026 Ismail Hakki Celik |
+| Text and figures of the book and the guide | [CC BY 4.0](book/LICENSE.md) | 2026 İsmail Hakkı Çelik |
+| Models and functions written after files of the Marine Systems Simulator | [MIT](#license-of-the-marine-systems-simulator) | 2004 Thor I. Fossen |
+| Numbers of the drone X500 | [BSD 3-Clause](#license-of-px4-gazebo-models) | 2022 PX4 Autopilot for Drones |
+| Numbers of the mooring lines | [BSD 3-Clause](#license-of-moorpy) | 2021 Alliance for Sustainable Energy, LLC |
+| Numbers of RexROV 2, of the fins of LAUV Marie, of the drone Firefly and of the friction of mooring lines | [Apache License 2.0](licenses/Apache-2.0.txt) | the authors in the table below |
+| Numbers of the aircraft Skywalker X8 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | the authors of the paper in the table below |
+| KaTeX in `book/tools/katex`, only for the book | [MIT](book/tools/katex/LICENSE) | 2013-2020 Khan Academy and other contributors |
+| Maps and magnetic field | public domain in the United States | NOAA, see below |
+
+*Published values* in the tables below means that we took numbers from a paper, a report or a data sheet and named it. No text and no figure of it is in this repository.
+
 ## Models and code
 
 | Used for | Source | License |
@@ -7,7 +23,7 @@
 | `otter.m` with its Capytaine results (`otter_55kg.mat`, `otter_80kg.mat`), `otter_legacy.m`, `remus100.m`, `container.m`, `clarke83.m`, `waveresponse345.m`, `ALOSpsi.m`, wave spectra, `blendermann94.m`, `blueROV2.m`, `blueROV2Heavy.m`, `lauvMarie.m`, `eelume.m`, `surveyUSV.m`, `northernClipper.m`, `skywalkerX8.m`, and the controllers in the `SIM` files of these vehicles | Marine Systems Simulator, T. I. Fossen, state of 25 December 2026, commit 801cd77, https://github.com/cybergalactic/MSS | MIT |
 | `osv.m`, drift forces of the S175 and the supply vessel (`s175.mat`, `supply.mat`) | Marine Systems Simulator, T. I. Fossen and T. Perez, state of 20 November 2025 | MIT |
 | BlueROV2 Heavy, first parameter set | C.-J. Wu, 6-DoF Modelling and Control of a Remotely Operated Vehicle, Flinders University, 2018 | published values |
-| BlueROV2 Heavy, second parameter set | M. von Benzon et al., J. Mar. Sci. Eng. 2022, 10, 1898, doi:10.3390/jmse10121898 | published values |
+| BlueROV2 Heavy, second parameter set | M. von Benzon et al., J. Mar. Sci. Eng. 2022, 10, 1898, doi:10.3390/jmse10121898 | published values, paper CC BY 4.0 |
 | Container ship | K. Son and K. Nomoto, 1981, and the shaft of `container.m` | published values |
 | BlueROV2 with six thrusters: thrust and speed | data sheet of Blue Robotics, https://cdn.robotshop.com/media/B/Blu/RB-Blu-46/pdf/bluerov2-datasheet.pdf | published values |
 | RexROV 2 | package `rexrov2` of the UUV Simulator, https://github.com/uuvsimulator/rexrov2, Copyright (c) 2016 The UUV Simulator Authors; M. M. M. Manhaes et al., OCEANS 2016, doi:10.1109/OCEANS.2016.7761080; V. Berg, master thesis, NTNU, 2012, https://brage.bibsys.no/xmlui/handle/11250/238170. We took the numbers and changed the signs of the axes | Apache License 2.0 |
@@ -133,12 +149,30 @@ NOAA states that its depth models are not subject to copyright protection within
 | `monterey_canyon.tif` | the same, Monterey, California 1/3 arc-second NAVD 88 Coastal Digital Elevation Model, 2012 |
 | `maui.tif` | the same, Lahaina, Hawaii 1/3 arc-second MHW Coastal Digital Elevation Model, 2007 |
 | Waves, wind, water temperature | National Data Buoy Center, stations 46237, 46026, 46236, 46092 and 51213, monthly means from the ERDDAP server of NOAA CoastWatch, https://coastwatch.pfeg.noaa.gov/erddap |
-| Waves and wind off Maui | regional models SWAN and WRF, Pacific Islands Ocean Observing System, University of Hawaii, https://www.pacioos.hawaii.edu |
+| Waves and wind off Maui | regional models SWAN and WRF, Pacific Islands Ocean Observing System (PacIOOS), University of Hawaii, a part of the U.S. Integrated Ocean Observing System, https://www.pacioos.hawaii.edu |
 | Tide and tidal current | harmonic constants of NOAA CO-OPS, stations 9414290, 9413450, 1615680, SFB1203 and HAI1120, https://tidesandcurrents.noaa.gov |
 
 ## Shapes
 
 The three-dimensional models of the vehicles were drawn by us in Blender, by eye from photographs on the pages of the makers. They contain no files of the makers. The hulls of NIVALIS and ARTEMIS 56 are drawn from our own designs. BlueROV2 is a product of Blue Robotics, Otter of Maritime Robotics, and REMUS of its maker, Eelume of Eelume AS, LAUV of OceanScan-MST, and X500 of Holybro. The names belong to these companies, which have no part in this project. The dimensions of the suspension bridge follow the Bosphorus Bridge.
+
+## Fonts
+
+The lettering on the instruments of the viewer, OceanTwin Engraved, is our own drawing, made by `tools/font/make_font.py`, and has the MIT license of the project. The book and the guide are set in Palatino Linotype, Source Sans and Consolas. These fonts are embedded in the PDF files and are not in this repository.
+
+## Programs that OceanTwin uses
+
+They are not in this repository. You install them yourself, and each one keeps its own license.
+
+| Program | License |
+|---|---|
+| NumPy, SciPy | BSD 3-Clause |
+| PyYAML, Gymnasium, pytest | MIT |
+| Pillow | MIT-CMU |
+| Matplotlib | its own license, after the one of Python |
+| ROS 2 Jazzy, Gazebo Harmonic | mostly Apache License 2.0 |
+| ArduPilot | GNU General Public License, version 3. OceanTwin exchanges messages with it over the network and has none of its code |
+| Blender | GNU General Public License. We drew the shapes with it, and the drawings are ours |
 
 ## License of the Marine Systems Simulator
 
@@ -269,4 +303,4 @@ SOFTWARE.
 
 ## Apache License
 
-RexROV 2, `lauv_gazebo`, RotorS and the tests of OpenFAST have the Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0. Only numbers were taken from them, no files.
+RexROV 2, `lauv_gazebo`, RotorS and the tests of OpenFAST have the Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0, with a copy in [licenses/Apache-2.0.txt](licenses/Apache-2.0.txt). Only numbers were taken from them, no files.

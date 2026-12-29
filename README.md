@@ -1,13 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/logo_dark.svg">
-  <img src="media/logo.svg" alt="OceanTwin logo" width="110">
-</picture>
-
-# OceanTwin
-
-**A simulator and digital twin for underwater robots, survey boats and ships in a realistic sea**
+<a href="https://ishakkicelik.github.io/oceantwin/"><img src="media/banner.jpg" alt="OceanTwin: simulator and digital twin for underwater robots, survey boats and ships" width="100%"></a>
 
 [![tests](https://github.com/ishakkicelik/oceantwin/actions/workflows/tests.yml/badge.svg)](https://github.com/ishakkicelik/oceantwin/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-257de0)](LICENSE)
@@ -173,7 +166,11 @@ The complete list is in [Limits](manual/limits.md).
 
 ## License and help
 
-The program has the [MIT license](LICENSE): use it, change it, also in a product. The text and the figures of the book and the guide have the license [CC BY 4.0](book/LICENSE.md): share them and change them, but name the author. [THIRD_PARTY.md](THIRD_PARTY.md) has the sources and licenses of what comes from others.
+| | License | It means |
+|---|---|---|
+| Program, vehicles, hull designs, pictures and videos | [MIT](LICENSE) | use it and change it, also in a product, and keep the copyright line |
+| Text and figures of the book and the guide | [CC BY 4.0](book/LICENSE.md) | share it and change it, and name the author |
+| What comes from others | [THIRD_PARTY.md](THIRD_PARTY.md) | every source with its own license |
 
 Something is wrong, or a vehicle is missing? Open an [issue](https://github.com/ishakkicelik/oceantwin/issues). [CONTRIBUTING.md](CONTRIBUTING.md) says how to add something of your own.
 

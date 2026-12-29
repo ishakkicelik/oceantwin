@@ -6,6 +6,7 @@ Bug reports, new vehicles, sensors and scenes are welcome.
 - **A formula or a number.** Name the source in the code and in `THIRD_PARTY.md`, and add a test that compares the result with the source: a printed value, an exact solution or a measurement. A number without a source is allowed, but then the comment must say that it is assumed.
 - **A vehicle.** One YAML file in `oceantwin_core/oceantwin_core/config/` is enough. Say at its top where the coefficients come from.
 - **Code.** Plain Python with NumPy in the core. The core must run without ROS.
+- **License.** What you send in gets the license of the part that it belongs to: MIT for the program, CC BY 4.0 for the book. Send only work that you may give under it, and name the source and license of everything that comes from others.
 
 The tests:
 
