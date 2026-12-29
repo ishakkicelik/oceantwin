@@ -1,0 +1,17 @@
+name: survey
+duration: 300
+seed: 1
+ocean:
+  seabed_depth: 20
+  current: {speed: 0.2, direction_to: 90}
+world:
+  structures:
+    - {type: wreck, at: [70, 20], length: 30, beam: 7}
+vehicles:
+  - name: auv
+    model: remus100
+    start: [-20, 0, 12]
+    navigation: sensors
+    sensors: {sidescan: {}, ctd: {}, battery: {}}
+    mission: {type: survey, corner: [0, 0], length: 160, width: 50,
+              spacing: 50, depth: 12, speed: 1.6}

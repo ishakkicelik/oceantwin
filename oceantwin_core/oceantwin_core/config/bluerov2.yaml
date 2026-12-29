@@ -1,0 +1,48 @@
+# BlueROV2 with six T200 thrusters: four at 48 degrees in the plane and two vertical ones.
+# Coefficients: blueROV2.m of the Marine Systems Simulator, December 2026 (T. I. Fossen, MIT License). Fossen computed the added
+# mass with the program Capytaine from a 3-D model of the hull and took the places of the thrusters from the same 3-D model.
+# Body axes FRD, origin at the center of gravity.
+# blueROV2.m has no quadratic drag along the three axes, so it is made for slow motion. The entries marked "assumed" add it.
+# The model has not been validated against measurements on one specific vehicle.
+name: bluerov2
+type: rov
+size: [0.457, 0.338, 0.254]        # length, width, height in m, data sheet of Blue Robotics
+battery: {energy: 266.4, voltage: 14.8}  # Wh and V, the pack of Blue Robotics (18 Ah), from its product page. For the sensor battery
+mass: 11.5
+inertia: [0.1713, 0.2620, 0.3096]  # about the center of gravity
+gravity: 9.81
+rho: 1025.0
+buoyancy: 114.95                   # N, volume 0.01143 m3
+center_of_gravity: [0.0, 0.0, 0.0]
+center_of_buoyancy: [0.0, 0.0, -0.01996]
+added_mass:
+  - [5.8856, -0.0046, -0.1227, -0.0002, -0.1202, 0.0001]
+  - [-0.0046, 13.6350, -0.0016, 0.2946, -0.0001, -0.1253]
+  - [-0.1227, -0.0016, 20.2766, -0.0002, 0.1848, 0.0003]
+  - [-0.0002, 0.2946, -0.0002, 0.1561, 0.0, -0.0048]
+  - [-0.1202, -0.0001, 0.1848, 0.0, 0.1665, 0.0]
+  - [0.0001, -0.1253, 0.0003, -0.0048, 0.0, 0.1654]
+linear_damping: [4.3464, 6.2837, 6.3553, 0.3467, 0.4048, 0.0950]
+# Surge, assumed: the data sheet gives a forward thrust of 9 kgf and a top speed of 1.5 m/s, so the drag at 1.5 m/s is 88 N. This is a
+# drag coefficient of 0.83 on the front of 0.338 m x 0.254 m. Sway and heave, assumed: the same coefficient on the side and on the top.
+# Roll, pitch and yaw: five times the linear damping, as in blueROV2.m.
+quadratic_damping: [36.3, 49.1, 65.4, 1.733, 2.024, 0.475]
+thrusters:
+  propeller_diameter: 0.076         # m, T200
+  curve: t200_16v.csv
+  thrust_share: [0.641, 0.752]     # data sheet: 9 kgf forward and 7 kgf up and down, less than the thrusters give one by one in a tank
+  time_constant: 0.1               # assumed
+  update_period: 0.02
+  position:                        # from the center of gravity
+    - [0.1372, 0.0867, 0.0217]
+    - [0.1372, -0.0867, 0.0217]
+    - [-0.1721, 0.0850, 0.0217]
+    - [-0.1721, -0.0850, 0.0217]
+    - [-0.0094, 0.1109, -0.0668]
+    - [-0.0094, -0.1109, -0.0668]
+  direction_deg: [132, -132, 48, -48, down, down]  # force for a positive request
+  polarity: [-1, -1, 1, 1, 1, -1]  # assumed: the propellers push best forward, and the two vertical ones turn against each other
+control:
+  bandwidth: [1.0, 1.0, 1.0, 2.0, 2.0, 2.0]
+  acceleration_feedback: 0.25      # share of the inertia added by acceleration feedback
+  acceleration_filter: 0.25        # s

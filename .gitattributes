@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.glb binary
+*.npz binary
+*.tif binary
+*.pdf binary
+*.webp binary
+*.woff2 binary
+# Pages and texts that are made by programs do not count as code on GitHub
+docs/** linguist-documentation
+book/** linguist-documentation
+*.html linguist-generated

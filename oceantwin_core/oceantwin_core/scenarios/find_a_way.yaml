@@ -1,0 +1,35 @@
+name: find_a_way
+description: >
+  A boat has to cross a field of piles. Its planner tries 500 ways every 0.3 s and takes the mean of the good ones.
+  White lines are ways that it thought about, the orange one is what it does. Another boat crosses its route.
+duration: 95
+seed: 2
+ocean:
+  seabed_depth: 9
+  visibility: 7
+  current: {speed: 0.2, direction_to: 70}
+  waves: {hs: 0.12, tp: 2.3, direction_from: 230, spreading: 4}
+  wind: {speed: 3.5, direction_from: 230, gust: 0.4}
+world:
+  structures:
+    - {type: pier, from: [28, -1.5], to: [28, 3.5], width: 2.5}
+    - {type: pier, from: [44, -16], to: [44, -8], width: 2.5}
+    - {type: pier, from: [47, 7], to: [47, 15], width: 2.5}
+    - {type: pier, from: [64, -4], to: [64, 5], width: 2.5}
+    - {type: pier, from: [80, -15], to: [80, -7], width: 2.5}
+    - {type: pier, from: [82, 6], to: [82, 13], width: 2.5}
+    - {type: buoy, at: [97, -2], mark: special}
+    - {type: pier, from: [120, -9], to: [120, 6], width: 3}
+view: {focus: boat, sun: 38, sun_from: 220, clouds: 0.3}
+vehicles:
+  - name: boat
+    model: survey_boat
+    start: [0, 0, 0]
+    heading: 0
+    mission: {type: follow, points: [[0, 0, 0], [150, 0, 0]]}
+    planner: true
+  - name: other
+    model: otter
+    start: [106, 40, 0]
+    heading: 270
+    mission: {type: follow, points: [[106, 40, 0], [106, -60, 0]], speed: 0.75}

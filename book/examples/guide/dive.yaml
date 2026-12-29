@@ -1,0 +1,14 @@
+name: dive
+duration: 120
+seed: 1
+ocean:
+  seabed_depth: 12
+  visibility: 10
+  waves: {hs: 0.5, tp: 6, direction_from: 250}
+  current: {speed: 0.2, direction_to: 60}
+vehicles:
+  - name: rov
+    model: bluerov2_heavy
+    start: [0, 0, 5]
+    mission: {type: follow, speed: 0.4,
+              points: [[0, 6, 5, 0], [0, 6, 8, 0], [0, 0, 8, 0]]}

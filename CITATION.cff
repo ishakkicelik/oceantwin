@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use OceanTwin in your work, please cite it as below.
+title: 'OceanTwin: a simulator and digital twin for underwater robots, survey boats and ships'
+type: software
+authors:
+  - family-names: Celik
+    given-names: Ismail Hakki
+license: MIT
+doi: 10.5281/zenodo.25706613
+date-released: 2026-12-28
+repository-code: 'https://github.com/ishakkicelik/oceantwin'
+url: 'https://ishakkicelik.github.io/oceantwin/'
+version: 0.1.0
+references:
+  - type: book
+    title: 'OceanTwin: A digital twin of the sea and its vehicles: models, data and use'
+    authors:
+      - family-names: Çelik
+        given-names: İsmail Hakkı
+    year: 2026
+    doi: 10.5281/zenodo.25706568
+    license: CC-BY-4.0

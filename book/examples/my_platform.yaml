@@ -1,0 +1,22 @@
+# A platform of the book: four columns, a deck, and four chains in 100 m of water. It is an example and no design that was checked.
+name: my_platform
+type: platform
+depth: 100
+members:                                   # forward, starboard, down in m
+  - {from: [20, 20, -12], to: [20, 20, 15], diameter: 9, repeat: 4, color: orange}
+  - {from: [20, -15.5, 15], to: [20, 15.5, 15], width: 7, height: 6, repeat: 4, color: orange}
+  - {from: [-25, 0, -13], to: [25, 0, -13], width: 50, height: 2, load: false}
+masses:
+  - {mass: 5.0e+6, at: [0, 0, -4], inertia: [3.0e+9, 3.0e+9, 5.0e+9]}
+ballast: {at: [0, 0, 15]}
+wind:
+  - {area: 600, at: [0, 0, -12]}
+mooring:
+  lines: 4
+  first: 45
+  fairlead: {radius: 30, depth: 10}
+  anchor: {radius: 500}
+  pretension: 6.0e+5
+  pieces: [{type: chain, length: auto}]
+  types:
+    chain: {material: chain, nominal: 0.09}

@@ -1,0 +1,14 @@
+name: first
+duration: 150
+seed: 1
+ocean:
+  seabed_depth: 15
+  wind: {speed: 8, direction_from: 270, gust: natural}
+  waves: {fetch: 5000}
+  current: {speed: 0.3, direction_to: 90}
+vehicles:
+  - name: boat
+    model: otter
+    start: [0, 0, 0]
+    navigation: sensors
+    mission: {type: follow, points: [[60, 0, 0], [60, 40, 0], [0, 40, 0]], speed: 1.2}

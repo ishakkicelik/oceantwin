@@ -1,0 +1,55 @@
+# BlueROV2 Heavy with eight T200 thrusters and the coefficients of Fossen.
+# Coefficients: blueROV2Heavy.m of the Marine Systems Simulator, December 2026 (T. I. Fossen, MIT License). Fossen computed the added
+# mass with the program Capytaine from a 3-D model of the hull. Thrusters: the places of bluerov2_heavy.yaml, which are also those of
+# blueROV2Heavy.m (M. Skaldebo et al., IEEE ICMA 2023, Eq. 24, doi:10.1109/ICMA57826.2023.10215600). In the matrix of that file the
+# pitch moments of thrusters 2 and 3 have the wrong sign. Ours follow from the places and the directions.
+# Body axes FRD, origin at the center of gravity.
+# blueROV2Heavy.m has no quadratic drag along the three axes, so it is made for slow motion. The entries marked "assumed" add it.
+# The model has not been validated against measurements on one specific vehicle.
+name: bluerov2_heavy_fossen
+type: rov
+model: bluerov2_heavy            # shape for the display
+size: [0.457, 0.575, 0.254]        # length, width, height in m (display and Gazebo)
+lamps:                             # four Lumen lights, 1500 lm and 135 deg in water (Blue Robotics)
+  lumens: 1500
+  beam: 135
+  points: [[0.193, -0.150, 0.052], [0.193, 0.150, 0.052], [0.225, -0.189, -0.100], [0.225, 0.189, -0.100]]
+battery: {energy: 266.4, voltage: 14.8}  # Wh and V, the pack of Blue Robotics (18 Ah), from its product page. For the sensor battery
+mass: 11.5
+inertia: [0.16, 0.16, 0.16]        # about the center of gravity
+gravity: 9.81
+rho: 1025.0
+buoyancy: 116.41                   # N, volume 0.01158 m3
+center_of_gravity: [0.0, 0.0, 0.0]
+center_of_buoyancy: [0.0, 0.0, -0.01998]
+added_mass:
+  - [5.1670, 0.0004, 0.2300, -0.0001, -0.0108, -0.0001]
+  - [0.0004, 11.0746, -0.0082, 0.1440, 0.0004, -0.0538]
+  - [0.2300, -0.0082, 23.0234, -0.0001, 0.1894, -0.0004]
+  - [-0.0001, 0.1440, -0.0001, 0.2839, 0.0, -0.0015]
+  - [-0.0108, 0.0004, 0.1894, 0.0, 0.1962, 0.0]
+  - [-0.0001, -0.0538, -0.0004, -0.0015, 0.0, 0.1619]
+linear_damping: [4.1668, 5.6436, 6.9047, 0.4026, 0.3724, 0.0644]
+# Surge, sway and heave, assumed: the drag coefficient of 0.83 that bluerov2.yaml has from the data sheet of the BlueROV2 with six
+# thrusters, on the larger front, side and top of this vehicle. Roll, pitch and yaw: five times the linear damping, as in blueROV2Heavy.m.
+quadratic_damping: [61.8, 49.1, 111.2, 2.013, 1.862, 0.322]
+thrusters:
+  propeller_diameter: 0.076         # m, T200
+  curve: t200_16v.csv
+  time_constant: 0.1               # assumed
+  update_period: 0.02
+  position:                        # from the center of gravity
+    - [0.156, 0.111, 0.085]
+    - [0.156, -0.111, 0.085]
+    - [-0.156, 0.111, 0.085]
+    - [-0.156, -0.111, 0.085]
+    - [0.120, 0.218, 0.0]
+    - [0.120, -0.218, 0.0]
+    - [-0.120, 0.218, 0.0]
+    - [-0.120, -0.218, 0.0]
+  direction_deg: [-45, 45, -135, 135, down, down, down, down]  # force for a positive request
+  polarity: [1, 1, 1, 1, -1, 1, 1, -1]
+control:
+  bandwidth: [1.0, 1.0, 1.0, 2.0, 2.0, 2.0]
+  acceleration_feedback: 0.25      # share of the inertia added by acceleration feedback
+  acceleration_filter: 0.25        # s

@@ -1,0 +1,33 @@
+name: drone_search
+description: >
+  A person drifts in the sea. A drone takes off from the deck of a boat, searches the area and finds the person. It tells the place by radio.
+  The boat goes there, and the drone lands on its deck again, which moves in the waves.
+duration: 330
+dt: 0.02
+seed: 4
+ocean:
+  seabed_depth: 40
+  current: {speed: 0.3, direction_to: 90}
+  waves: {hs: 0.7, tp: 4.5, direction_from: 300, spreading: 4}
+  wind: {speed: 7, direction_from: 300, gust: natural}
+objects:
+  - {name: person, type: person, at: [135, -5, 0]}
+vehicles:
+  - name: boat
+    model: survey_usv
+    start: [0, 0, 0]
+    heading: 0
+    navigation: sensors
+    pad: {at: [-3.1, 0, -2.15], size: [2.2, 2.2], posts: 1.25}
+    mission: {type: assist, of: drone, points: [[260, 0, 0]], distance: 12, speed: 2.0}
+  - name: drone
+    model: x500
+    deck: boat
+    navigation: sensors
+    sensors: {battery: true}
+    mission: {type: scout, home: boat, look_for: [person], corner: [60, -40], length: 120, width: 96, spacing: 24, height: 25, speed: 8}
+teams:
+  - name: search_team
+    members: [boat, drone]
+    link: {type: radio}
+view: {focus: drone}

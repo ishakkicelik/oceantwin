@@ -1,0 +1,28 @@
+name: fleet
+description: An ROV, an AUV and a USV work together. The USV gives the AUV its USBL position.
+duration: 400
+seed: 5
+ocean:
+  seabed_depth: 30
+  current: {speed: 0.25, direction_to: 45, sigma: 0.02}
+  waves: {hs: 0.6, tp: 5, direction_from: 240, spreading: 4}
+  wind: {speed: 6, direction_from: 240, gust: 1}
+  surface_effects: true
+vehicles:
+  - name: usv
+    model: otter
+    start: [0, -20, 0]
+    navigation: sensors
+    mission: {type: follow, points: [[150, -20, 0], [150, 60, 0], [0, 60, 0], [0, -20, 0]]}
+  - name: auv
+    model: remus100
+    start: [0, 0, 12]
+    navigation: sensors
+    sensors: {usbl: {reference: usv, max_range: 400}}
+    mission: {type: follow, points: [[180, 0, 12], [180, 90, 15], [0, 90, 15]]}
+  - name: rov
+    model: bluerov2_heavy
+    start: [60, 35, 20]
+    navigation: sensors
+    sensors: {usbl: {reference: usv, noise: 0.2}}
+    mission: {type: follow, points: [[66, 35, 20], [66, 38, 20], [60, 38, 20], [60, 35, 20]]}

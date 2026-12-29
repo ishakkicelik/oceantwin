@@ -1,0 +1,51 @@
+# Skywalker X8, a flying wing with a span of 2.1 m, one propeller and two elevons.
+# Model: skywalkerX8.m of the Marine Systems Simulator, December 2026 (T. I. Fossen, MIT License). The numbers come from flight tests:
+# B. Low-Hansen, R. Hann, K. Gryte, T. A. Johansen and C. Deiler, Modeling and identification of a small fixed-wing UAV using estimated
+# aerodynamic angles, CEAS Aeronautical Journal 16, 2025, 501-523, doi:10.1007/s13272-025-00816-3, Tables 1 and 6 to 8 (CC BY 4.0).
+# Body axes FRD, origin at the center of gravity. See aircraft.py.
+name: skywalker_x8
+type: plane
+size: [0.82, 2.10, 0.22]             # length and height from our 3-D model, for the display and for contacts
+mass: 3.364
+inertia:
+  - [0.325, 0.0, -0.029]
+  - [0.0, 0.140, 0.0]
+  - [-0.029, 0.0, 0.400]
+gravity: 9.81
+air_density: 1.225
+wing_area: 0.75
+span: 2.10
+chord: 0.36
+aerodynamics:                        # with alpha, beta, the rates made dimensionless, elevator and aileron
+  lift: [-0.077, 2.573, 17.119, 1.369]           # 1, alpha, q, elevator
+  drag: [0.058, 0.480, -0.217, -0.034, 0.225]    # 1, q, thrust coefficient, lift, lift squared
+  pitch: [0.027, -0.274, -1.608, -0.276]         # 1, alpha, q, elevator
+  side: [0.011, -0.285, -0.270, 0.108, 0.097]    # 1, beta, p, r, aileron
+  roll: [0.007, -0.108, -0.313, 0.037, 0.102]
+  yaw: [-0.00063, 0.022, -0.009, -0.050, -0.007]
+propeller:
+  diameter: 0.3556
+  inertia: 3.46e-4
+  thrust: [0.0847, -0.2370, -0.0300, 0.1400]     # polynomial of the advance ratio, highest power first
+  torque: [-0.0211, 0.0112, 0.0082]
+  max_advance_ratio: 0.831
+  motor_constant: 0.0157             # V s/rad
+  resistance: 0.017                  # ohm
+  voltage: 16.0
+elevons:
+  max_angle_deg: 25.0                # SIMskywalkerX8.m
+  time_constant: 0.05                # s, assumed. The MATLAB files have no servos
+control:                             # gains of SIMskywalkerX8.m, tuned at 18 m/s
+  course: [1.6, 0.09]
+  altitude: [0.014, 0.0007, 0.055]
+  roll: [0.63, 0.055]
+  pitch: [0.50, 0.10]
+  airspeed: [0.07, 0.022]
+  max_roll_deg: 30.0
+  max_pitch_change_deg: 12.0
+  min_speed: 15.0                    # m/s through the air, assumed
+  max_speed: 22.0                    # assumed
+  lookahead: 85.0
+  acceptance_radius: 50.0
+  cruise_speed: 18.0
+  loiter_radius: 100.0

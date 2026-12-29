@@ -1,0 +1,46 @@
+# Container ship of 175 m with one propeller and one rudder.
+# Model: Son and Nomoto (1981), "On the coupled motion of steering and rolling of a high speed container ship",
+# J. Soc. Naval Architects of Japan 150, with the shaft of container.m of the Marine Systems Simulator (T. I. Fossen, MIT License).
+# The hydrodynamic coefficients are in the class ContainerShip.
+name: container_ship
+type: container_ship
+size: [175.0, 25.4, 24.0]
+draft: 8.5
+depth: 15.4                          # m, S175 in the literature, for the stability at large angles
+midship_coefficient: 0.97            # assumed, usual for such a hull
+shaft_depth: 5.0                      # m, assumed. The propeller has a diameter of 6.533 m (container.m)
+entrance_slope: 0.18                 # tangent of half the entrance angle of the waterline, assumed (10 deg)
+entrance_length: 75.0                # m from the stem to the full width of the waterline, from our 3-D model
+gravity: 9.81
+rho: 1025.0
+displacement: 21222.0                # m^3
+waterplane_coefficient: 0.709        # for the waves, from the table s175.mat of MSS for the same hull
+longitudinal_inertia_factor: 0.442   # inertia of the waterplane over L^3 B / 12, from the same table
+noise: {class: container}  # class for the noise under water, see noise.py
+windage: {shape: container_ship, frontal_area: 686.0, lateral_area: 3383.0, height: 10.5, offset: 1.9}  # outline of our 3-D model
+icing_surfaces:                      # where spray freezes, see icing.py: height above the water, area, x and length. Measured on our 3-D model
+  above: [[8.3, 1602, -10.9, 204], [20.9, 2577, 1.5, 138]]
+  side: [[7, 2406, 5.3, 171], [19.1, 955, -5.6, 155]]
+deck:                                # fore deck of our 3-D model, see deck.py. x, half width and height above the waterline
+  - stations: [[74.6, 7.41, 10.63], [77.0, 6.56, 10.78], [79.6, 5.5, 10.96], [82.2, 4.24, 11.13], [84.9, 2.68, 11.25], [87.5, 0.08, 11.3]]
+    bulwark: 1.5
+    ports: 0.5                       # m^2 for each side, half of 0.7 + 0.035 l of the Load Line Convention for a raised deck
+    port_height: 0.3
+wave_drift: s175                     # table of MSS for the same hull, the S175
+coefficients: son_nomoto             # mss gives the numbers of container.m, see the class ContainerShip
+metacentric_height: 0.3
+max_rudder_deg: 35.0                 # largest angle in the tests of the paper; container.m has 10
+max_rudder_rate_deg: 3.0             # steering gear of the paper; container.m has 5 deg/s and 1 s
+rudder_time_constant: 2.5
+max_rpm: 160.0
+initial_rpm: 70.0
+control:
+  max_rudder_deg: 10.0                 # the autopilot uses no more
+  yaw_bandwidth: 0.04
+  max_yaw_rate: 0.006
+  lookahead: 900.0
+  acceptance_radius: 150.0
+  cruise_speed: 7.0
+  yaw_gain: 0.010                      # 1/m, from turns of the model
+  yaw_time_constant: 250.0             # m, from turns of the model
+  loiter_radius: 1300.0

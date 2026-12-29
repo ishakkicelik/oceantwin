@@ -1,0 +1,16 @@
+name: depth_20m
+ocean:
+  seabed_depth: 21.05
+  visibility: 20
+  waves: {hs: 0.25, tp: 3, direction_from: 200}
+  wind: {speed: 5, direction_from: 200}
+world:
+  structures:
+    - {type: pipeline, points: [[-8, 1.9], [4, 1.5], [14, -0.9]], diameter: 0.4}
+view: {focus: rov, sun: 55, sun_from: 225}
+vehicles:
+  - name: rov
+    model: bluerov2_heavy
+    start: [0, 0, 20]
+    heading: 0
+    mission: {type: hold}

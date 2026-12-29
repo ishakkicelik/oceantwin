@@ -1,0 +1,6 @@
+# Damage or repair one actuator of the simulated vehicle
+string name       # for example thruster_3
+float64 loss      # 0 repairs it, 1 stops it
+---
+bool success
+string message

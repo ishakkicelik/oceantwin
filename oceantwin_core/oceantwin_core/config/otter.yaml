@@ -1,0 +1,87 @@
+# Maritime Robotics Otter USV, a catamaran with two fixed propellers.
+# Model and parameters: otter.m of the Marine Systems Simulator, December 2026 (T. I. Fossen, MIT License).
+name: otter
+type: usv
+size: [2.0, 1.08, 0.45]
+gravity: 9.81
+rho: 1025.0
+mass: 55.0
+center_of_gravity: [0.2, 0.0, -0.2]
+gyration_radii: [0.432, 0.5, 0.5]
+payload: {mass: 0.0, position: [0.05, 0.0, -0.35]}
+pontoon: {beam: 0.25, offset: 0.395, waterplane_coefficient: 0.75, block_coefficient: 0.4, depth: 0.33}  # depth: height of a hull in our 3-D model
+time_constants: [5.0, 0.5, 1.0]    # surge, sway and yaw in s
+damping_ratios: [0.0, 0.2, 0.1]    # heave, roll and pitch, on top of the damping by waves
+quadratic_damping: [5.0, 0.0, 5.0] # roll, pitch and yaw: the damping grows with 1 + 5 times the rate in rad/s
+max_speed: 3.0864                  # m/s, 6 knots
+propeller:
+  forward: 0.01108                 # N s^2 per propeller
+  reverse: 0.006445
+  max_forward_thrust: 119.682      # N per propeller
+  max_reverse_thrust: 66.708
+  time_constant: 0.1
+  radius: 0.09                     # read from the side view on the page of the maker
+  depth: 0.15                      # shaft below the still water in m, from the same view
+windage: {frontal_area: 0.28, lateral_area: 0.66, height: 0.20, offset: 0.0}  # outline of our 3-D model
+icing_surfaces:                      # where spray freezes, see icing.py: height above the water, area, x and length. Measured on our 3-D model
+  above: [[0.31, 1.6, 0, 1.7]]
+  side: [[0.2, 0.65, 0, 1.7]]
+control:
+  yaw_bandwidth: 1.5
+  speed_bandwidth: 0.5
+  lookahead: 5.0
+  acceptance_radius: 2.0
+  cruise_speed: 1.5
+  hold_radius: 1.5
+# For a catamaran of your own delete the entries from here on, and damping_ratios and quadratic_damping. The program then
+# estimates these values from the dimensions.
+table_payload: [0.0, 0.0, 0.105]   # where the second table has its payload of 25 kg
+hydrodynamics:                     # otter_55kg.mat and otter_80kg.mat of MSS, made with Capytaine. Mean over a wave spectrum, as in otter.m
+  - mass: 55.0
+    center_of_gravity: [0.201, 0.0, -0.199]
+    inertia: [10.264, 13.75, 13.75]  # roll, pitch and yaw
+    added_mass:
+      - [3.396, 0, -3.613, 0, -5.595, 0]
+      - [0, 67.01, 0, -10.44, 0, 3.679]
+      - [-3.613, 0, 117.6, 0, 16.59, 0]
+      - [0, -10.44, 0, 16.55, 0, -0.6945]
+      - [-5.595, 0, 16.59, 0, 16.9, 0]
+      - [0, 3.679, 0, -0.6945, 0, 7.473]
+    wave_damping:
+      - [3.136, 0, -2.783, 0, -6.539, 0]
+      - [0, 26.39, 0, 5.247, 0, 1.419]
+      - [-2.783, 0, 346.7, 0, 50.91, 0]
+      - [0, 5.247, 0, 7.789, 0, -0.08069]
+      - [-6.539, 0, 50.91, 0, 21.84, 0]
+      - [0, 1.419, 0, -0.08069, 0, 1.16]
+    stiffness:
+      - [0, 0, 0, 0, 0, 0]
+      - [0, 0, 0, 0, 0, 0]
+      - [0, 0, 6851.4, 0, 958.8, 0]
+      - [0, 0, 0, 959.5, 0, 0]
+      - [0, 0, 958.8, 0, 1402.3, 0]
+      - [0, 0, 0, 0, 0, 0]
+  - mass: 80.0
+    center_of_gravity: [0.1375, 0.0, -0.1039]
+    inertia: [10.952, 15.124, 14.436]  # roll, pitch and yaw
+    added_mass:
+      - [5.22, 0, -4.232, 0, -7.825, 0]
+      - [0, 112.6, 0, -9.201, 0, 5.747]
+      - [-4.232, 0, 127.2, 0, 14.92, 0]
+      - [0, -9.201, 0, 16.57, 0, -0.8243]
+      - [-7.825, 0, 14.92, 0, 21.04, 0]
+      - [0, 5.747, 0, -0.8243, 0, 16.8]
+    wave_damping:
+      - [5.716, 0, -3.945, 0, -10.6, 0]
+      - [0, 55.65, 0, 10.13, 0, 2.851]
+      - [-3.945, 0, 391.7, 0, 50.2, 0]
+      - [0, 10.13, 0, 8.383, 0, -0.08946]
+      - [-10.6, 0, 50.2, 0, 27.14, 0]
+      - [0, 2.851, 0, -0.08946, 0, 3.512]
+    stiffness:
+      - [0, 0, 0, 0, 0, 0]
+      - [0, 0, 0, 0, 0, 0]
+      - [0, 0, 7541.4, 0, 905.8, 0]
+      - [0, 0, 0, 1075.4, 0, 0]
+      - [0, 0, 905.8, 0, 1756.1, 0]
+      - [0, 0, 0, 0, 0, 0]

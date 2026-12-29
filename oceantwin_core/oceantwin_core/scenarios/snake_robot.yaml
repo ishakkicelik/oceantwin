@@ -1,0 +1,32 @@
+name: snake_robot
+description: >
+  An underwater robot with eight joints swims along a pipeline. It bends its body on the way, first to a U and then to a wave, and its
+  middle stays on the path.
+duration: 230
+dt: 0.02
+seed: 4
+ocean:
+  seabed_depth: 24
+  current: {speed: 0.15, direction_to: 60}
+  visibility: 16
+world:
+  relief: 0.5
+  structures:
+    - {type: pipeline, points: [[-30, 0], [40, 0]]}
+vehicles:
+  - name: robot
+    model: eelume
+    start: [-12, -2.2, 20.5]
+    heading: 0
+    navigation: sensors
+    autopilot:
+      shape:                          # angles of the eight joints in deg, from a time in s on
+        - [0, [0, 0, 0, 0, 0, 0, 0, 0]]
+        - [40, [40, 0, 40, 0, 40, 0, 40, 0]]
+        - [80, [35, 0, -35, 0, -35, 0, 35, 0]]
+        - [120, [0, 0, 0, 0, 0, 0, 0, 0]]
+    mission:
+      type: follow
+      points: [[-6, -2.2, 21, 0], [8, -2.2, 21, 0], [16, -2.2, 21, 0]]
+      speed: 0.25
+view: {focus: robot, sun: 55, sun_from: 160, clouds: 0.2}

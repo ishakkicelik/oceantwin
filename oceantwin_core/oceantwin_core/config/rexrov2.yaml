@@ -1,0 +1,52 @@
+# RexROV 2, a work-class ROV of 1.9 t with six thrusters. It is a simulation model and no real vehicle.
+# Parameters: the package rexrov2 of UUV Simulator (Manhães et al., OCEANS 2016), Apache License 2.0, Copyright (c) 2016 The UUV Simulator
+# Authors. Its authors took them from the ROV SF 30k in V. Berg, Development and Commissioning of a DP system for ROV SF 30k, master thesis,
+# NTNU, 2012. The files of the package give the axes FLU for places, here they are FRD: the signs of y and z are changed. The matrices of
+# the package are used in FRD as they are. Body origin at the center of gravity.
+name: rexrov2
+type: rov
+size: [2.6, 1.5, 1.6]              # length, width, height in m
+lamps:                             # assumed
+  lumens: 10000
+  beam: 90
+  points: [[1.33, -0.55, -0.45], [1.33, 0.55, -0.45], [1.33, -0.30, -0.45], [1.33, 0.30, -0.45]]
+mass: 1862.87
+inertia: [525.39, 794.20, 691.23]  # about the center of gravity. The products (1.4, 33.4 and 2.6) are left out, because their signs are not sure
+gravity: 9.81
+rho: 1028.0
+buoyancy: 18538.4                  # N, 1.83826 m^3. It is 1.4 % more than the weight, so the vehicle rises slowly without thrust
+center_of_gravity: [0.0, 0.0, 0.0]
+center_of_buoyancy: [0.0, 0.0, -0.3]
+added_mass:
+  - [779.79, -6.8773, -103.32, 8.5426, -165.54, -7.8033]
+  - [-6.8773, 1222.0, 51.29, 409.44, -5.8488, 62.726]
+  - [-103.32, 51.29, 3659.9, 6.1112, -386.42, 10.7745]     # 10.774 and 10.775 in the package
+  - [8.5426, 409.44, 6.1112, 534.9, -10.027, 21.019]
+  - [-165.54, -5.8488, -386.42, -10.027, 842.69, -1.1162]
+  - [-7.8033, 62.726, 10.7745, 21.019, -1.1162, 224.32]
+linear_damping: [74.82, 69.48, 728.4, 268.8, 309.77, 105.0]
+quadratic_damping: [748.22, 992.53, 1821.01, 672.0, 774.44, 523.27]
+thrusters:
+  propeller_diameter: 0.25         # m, measured on the shape of the propeller in the package
+  curve: {max_thrust: 1540}        # N. Thrust = 0.026547 n |n| with n in rad/s, so 241 rad/s. The limit is assumed
+  time_constant: 0.05
+  update_period: 0.02
+  position:
+    - [0.4878, 0.0, -0.2373]
+    - [-0.8217, 0.0, -0.589]
+    - [0.8654, 0.5322, -0.5332]
+    - [0.8654, -0.5322, -0.5332]
+    - [-0.7076, -0.5129, -0.2404]
+    - [-0.7076, 0.5129, -0.2404]
+  direction:                       # of the force for a positive command
+    - [0.0, -1.0, 0.0]
+    - [0.258819, 0.0, -0.965926]
+    - [0.0, -0.382683, -0.923880]
+    - [0.0, -0.382683, 0.923880]
+    - [0.906308, -0.422618, 0.0]
+    - [0.906308, 0.422618, 0.0]
+  polarity: [1, 1, 1, 1, 1, 1]
+control:
+  bandwidth: [0.5, 0.5, 0.5, 1.0, 1.0, 0.8]
+  acceleration_feedback: 0.25
+  acceleration_filter: 0.25

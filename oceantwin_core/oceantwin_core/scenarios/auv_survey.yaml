@@ -1,0 +1,16 @@
+name: auv_survey
+description: A REMUS 100 surveys an area at 15 m depth in a current, with GNSS only at the surface and DVL below.
+duration: 900
+seed: 3
+ocean:
+  seabed_depth: 40
+  current: {speed: 0.3, direction_to: 120, profile: power, sigma: 0.02}
+  waves: {hs: 1.0, tp: 7, direction_from: 270}
+  wind: {speed: 6, direction_from: 270, gust: 1}
+vehicles:
+  - name: auv
+    model: remus100
+    start: [-60, 0, 10]
+    navigation: sensors
+    twin: true
+    mission: {type: survey, corner: [0, 0], length: 200, width: 200, spacing: 50, depth: 15}

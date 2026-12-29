@@ -1,0 +1,21 @@
+name: swarm_search
+description: Six survey boats share the lanes of a search area by radio. One fails and the others take its lane.
+duration: 440
+dt: 0.04
+seed: 3
+ocean:
+  seabed_depth: 20
+  current: {speed: 0.2, direction_to: 20}
+  waves: {hs: 0.5, tp: 4.5, direction_from: 300}
+  wind: {speed: 6, direction_from: 300, gust: 1}
+  surface_effects: true
+swarms:
+  - name: survey_boat
+    model: survey_boat
+    count: 6
+    start: [-20, 75, 0]
+    formation: {shape: line, spacing: 14}
+    behavior: coverage
+    link: {type: radio}
+    mission: {type: survey, corner: [0, 0], length: 260, width: 150, spacing: 15, depth: 0, speed: 2.2}
+    failures: [{member: 2, time: 70}]

@@ -1,0 +1,27 @@
+# A boat goes around a floating wind turbine and scans it with a lidar. The turbine is stopped for the inspection after 40 s.
+name: turbine_inspection
+description: A survey boat goes around a floating 5-MW wind turbine, scans tower, blades and columns with its lidar and measures how the tower leans.
+duration: 320
+seed: 4
+dt: 0.02
+ocean:
+  seabed_depth: 200
+  waves: {hs: 1.0, tp: 6.0, direction_from: 215}
+  wind: {speed: 8, direction_from: 200}
+  surface_effects: true            # foam and the push of breaking waves
+  current: {speed: 0.3, direction_to: 40}
+vehicles:
+  - name: turbine
+    model: oc4_semi
+    turbine: {stop: 40}
+  - name: usv
+    model: survey_usv
+    start: [-190, 40, 0]
+    heading: 0
+    navigation: sensors
+    sensors:
+      ais: {}
+      anemometer: {}
+      lidar: {rate: 1, max_range: 250, beams: 720, channels: 48, vertical_fov: 70, tilt: -28, noise: 0.03}     # turned up to see the blades
+    mission: {type: inspect, of: turbine, distance: 60, laps: 1, speed: 2.5}
+view: {focus: usv, sun: 28, sun_from: 250, clouds: 0.35, camera: {distance: 28, height: 2.1, angle: 82, fov: 94}}

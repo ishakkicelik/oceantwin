@@ -1,0 +1,16 @@
+name: usv_harbor_patrol
+description: An Otter USV patrols a rectangle in wind, waves and current and then keeps its station.
+duration: 300
+seed: 4
+ocean:
+  seabed_depth: 15
+  current: {speed: 0.3, direction_to: 60, sigma: 0.02}
+  waves: {hs: 0.4, tp: 4, direction_from: 250, spreading: 4}
+  wind: {speed: 7, direction_from: 250, gust: 1.5}
+  surface_effects: true
+vehicles:
+  - name: usv
+    model: otter
+    navigation: sensors
+    twin: true
+    mission: {type: follow, points: [[80, 0, 0], [80, 60, 0], [0, 60, 0], [0, 0, 0]]}

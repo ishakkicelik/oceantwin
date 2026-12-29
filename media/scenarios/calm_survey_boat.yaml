@@ -1,0 +1,11 @@
+name: calm_survey_boat
+description: Waves of a moving hull on calm water.
+duration: 200
+seed: 4
+ocean:
+  seabed_depth: 80
+  wind: {speed: 1.5, direction_from: 240}
+  waves: {hs: 0.03, tp: 2.0, direction_from: 240}
+view: {sun: 24, sun_from: 285, clouds: 0.3}
+vehicles:
+  - {name: boat, model: survey_boat, start: [0, 0, 0], heading: 180, initial_speed: 2.8, mission: {type: follow, points: [[0, 0, 0], [-900, 0, 0]], speed: 2.8}}

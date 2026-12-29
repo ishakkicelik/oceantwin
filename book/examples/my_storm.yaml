@@ -1,0 +1,13 @@
+name: my_storm
+description: A line of my platform breaks in a storm.
+duration: 600
+dt: 0.05
+ocean:
+  seabed_depth: 100
+  waves: {hs: 5, tp: 11, direction_from: 0}
+  wind: {speed: 18, direction_from: 0}
+  current: {speed: 0.6, direction_to: 180}
+vehicles:
+  - name: rig
+    model: my_platform.yaml
+    mooring: {breaks: [{line: 1, at: 300}]}

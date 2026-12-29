@@ -1,0 +1,7711 @@
+{
+ "system": "Ubuntu 24.04.5 LTS",
+ "date": "2026-12-29",
+ "code": "7ec23da2608686a6",
+ "packages": {
+  "Python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "matplotlib": "3.6.3",
+  "pillow": "10.2.0",
+  "pytest": "7.4.4",
+  "ROS": "jazzy",
+  "Gazebo": "8.16.0"
+ },
+ "tests": [
+  {
+   "test": "test_colregs::test_who_gives_way[place0-180-1.0-head_on-head_on]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_who_gives_way[place1-184-1.0-head_on-head_on]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_who_gives_way[place2--90-1.0-give_way-stand_on]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_who_gives_way[place3-90-1.0-stand_on-give_way]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_who_gives_way[place4-0-0.4-overtaking-overtaken]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_who_gives_way[place5-0-2.0-overtaken-overtaking]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_who_gives_way[place6--45-1.6-overtaken-overtaking]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_who_gives_way[place7--60-1.6-give_way-stand_on]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_closest_approach",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_all_ships_of_the_table_meet",
+   "seconds": 0.382,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[1]",
+   "seconds": 1.464,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[2]",
+   "seconds": 1.296,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[3]",
+   "seconds": 1.978,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[4]",
+   "seconds": 1.893,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[5]",
+   "seconds": 1.575,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[6]",
+   "seconds": 1.539,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[7]",
+   "seconds": 1.596,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[8]",
+   "seconds": 1.146,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[9]",
+   "seconds": 1.607,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[10]",
+   "seconds": 2.45,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[11]",
+   "seconds": 1.965,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[12]",
+   "seconds": 1.681,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[13]",
+   "seconds": 1.67,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[14]",
+   "seconds": 1.257,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[15]",
+   "seconds": 2.079,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[16]",
+   "seconds": 1.572,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[17]",
+   "seconds": 2.307,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[18]",
+   "seconds": 1.74,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[19]",
+   "seconds": 1.455,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[20]",
+   "seconds": 1.781,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[21]",
+   "seconds": 1.775,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_encounters_of_imazu[22]",
+   "seconds": 2.09,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_two_pilots_pass_port_to_port",
+   "seconds": 2.631,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_judge_finds_broken_rules",
+   "seconds": 0.465,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_track",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_vehicle_on_a_track_is_seen_and_makes_waves",
+   "seconds": 0.705,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_wrong_entries",
+   "seconds": 0.15,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_colregs::test_avoidance_in_the_full_simulation",
+   "seconds": 10.779,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[1-1-bluerov2_heavy]",
+   "seconds": 11.293,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     1.473731603418571e-08,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[1-1-bluerov2_heavy_benzon]",
+   "seconds": 10.154,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     1.7826304668511206e-12,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[1-2-bluerov2_heavy]",
+   "seconds": 9.086,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     2.332145365713245e-09,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[1-2-bluerov2_heavy_benzon]",
+   "seconds": 9.16,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     1.2298721069337049e-12,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[1-3-bluerov2_heavy]",
+   "seconds": 9.089,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     3.235344214758129e-09,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[1-3-bluerov2_heavy_benzon]",
+   "seconds": 8.909,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     1.3445477370366277e-12,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[4-1-bluerov2_heavy]",
+   "seconds": 10.339,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     5.85648717021936e-13,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[4-1-bluerov2_heavy_benzon]",
+   "seconds": 10.516,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     2.3098744271476956e-11,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[4-2-bluerov2_heavy]",
+   "seconds": 10.465,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     5.123236904158723e-13,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[4-2-bluerov2_heavy_benzon]",
+   "seconds": 10.408,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     4.7089061816496525e-11,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[4-3-bluerov2_heavy]",
+   "seconds": 10.297,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     4.0161624026424647e-13,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_closed_loop[4-3-bluerov2_heavy_benzon]",
+   "seconds": 10.68,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with controller in a current, runs of 120 and 180 s",
+     "our Simulink model",
+     1.9857671063050475e-11,
+     1e-07,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_open_loop_turn[otter-ott-start0]",
+   "seconds": 3.32,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Otter and REMUS 100: a turn of 120 s",
+     "MSS",
+     8.239625201751644e-09,
+     1e-06,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_open_loop_turn[remus100-rem-start1]",
+   "seconds": 2.851,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Otter and REMUS 100: a turn of 120 s",
+     "MSS",
+     2.895006590009075e-08,
+     1e-06,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_inspection::test_rov_finds_the_chain_with_the_slipped_anchor",
+   "seconds": 62.615,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_inspection::test_boat_scans_the_turbine_and_keeps_clear",
+   "seconds": 21.117,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_inspection::test_mistakes_in_the_mission[change0-nobody]",
+   "seconds": 0.412,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_inspection::test_mistakes_in_the_mission[change1-line]",
+   "seconds": 0.463,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_inspection::test_only_boats_and_rovs_inspect",
+   "seconds": 0.813,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_slipped_anchor_takes_tension_away",
+   "seconds": 0.324,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_file_of_moordyn_gives_the_same_lines",
+   "seconds": 0.491,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_materials_grow_with_the_square_of_the_diameter",
+   "seconds": 0.0,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_mistakes_get_a_clear_answer[change0-unknown entries]",
+   "seconds": 0.232,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_mistakes_get_a_clear_answer[change1-line]",
+   "seconds": 0.221,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_mistakes_get_a_clear_answer[change2-by]",
+   "seconds": 0.239,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_a_tumbling_drone_moves_as_in_gazebo",
+   "seconds": 0.103,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_hover_needs_the_power_that_the_maker_measured",
+   "seconds": 0.012,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_ground_effect",
+   "seconds": 0.018,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_allocation_gives_the_wanted_thrust_and_moments",
+   "seconds": 0.021,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_flight_path_is_smooth_and_keeps_its_limits",
+   "seconds": 0.031,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_drone_in_gusty_wind[x500]",
+   "seconds": 2.946,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_drone_in_gusty_wind[firefly]",
+   "seconds": 2.982,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_drone_with_a_dead_rotor_falls_into_the_water",
+   "seconds": 0.259,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_landing_on_a_boat_in_waves",
+   "seconds": 12.057,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_a_drone_slides_from_a_steep_deck",
+   "seconds": 0.441,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_drone_finds_a_person_and_the_boat_comes",
+   "seconds": 15.498,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_drone_without_a_find_comes_back",
+   "seconds": 9.998,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-whale]",
+   "seconds": 0.113,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-nobody]",
+   "seconds": 0.054,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-pad]",
+   "seconds": 0.04,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-team]",
+   "seconds": 0.045,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-ghost]",
+   "seconds": 0.05,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-start]",
+   "seconds": 0.035,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-land]",
+   "seconds": 0.131,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-size]",
+   "seconds": 0.017,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-before]",
+   "seconds": 0.013,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_mistakes_in_the_scenario_are_named[<lambda>-probability]",
+   "seconds": 0.05,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_radio_does_not_reach_a_vehicle_under_water",
+   "seconds": 0.806,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_link_gives_every_member_its_turn",
+   "seconds": 0.008,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_floating_person_drifts_with_current_and_wind",
+   "seconds": 0.878,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_person_in_the_picture_of_the_drone",
+   "seconds": 0.022,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_two_swarms_in_the_air",
+   "seconds": 6.466,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_aircraft_flies_its_route_in_the_wind",
+   "seconds": 3.67,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_aircraft_without_motor_glides_into_the_sea",
+   "seconds": 1.144,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_aircraft_leaves_out_lanes_that_are_too_close",
+   "seconds": 0.026,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_gyro_makes_the_boat_calmer",
+   "seconds": 10.211,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_snake_robot_bends_on_its_way",
+   "seconds": 5.114,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_air::test_drone_swings_around_its_heading",
+   "seconds": 0.305,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_pulses",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_boat_keeps_a_heading_with_pulses",
+   "seconds": 6.264,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_pulse_above_the_middle_turns_to_starboard[survey_boat]",
+   "seconds": 3.279,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_pulse_above_the_middle_turns_to_starboard[container_ship]",
+   "seconds": 2.317,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_pulse_above_the_middle_turns_to_starboard[artemis]",
+   "seconds": 2.895,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_thrusters_of_the_rov_push_like_the_frame_of_ardusub[bluerov2_heavy]",
+   "seconds": 0.027,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_thrusters_of_the_rov_push_like_the_frame_of_ardusub[bluerov2_heavy_benzon]",
+   "seconds": 0.027,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_rov_dives",
+   "seconds": 1.705,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ardupilot::test_clear_errors",
+   "seconds": 0.54,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_artemis::test_weight_and_stability_of_the_design",
+   "seconds": 0.03,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_artemis::test_top_speed",
+   "seconds": 4.315,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_artemis::test_turning_circle_is_inside_the_limits_of_the_imo[20]",
+   "seconds": 2.636,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_artemis::test_turning_circle_is_inside_the_limits_of_the_imo[35]",
+   "seconds": 2.451,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_breaking::test_published_formulas",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_breaking::test_wind_shortens_the_acoustic_range",
+   "seconds": 0.0,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_breaking::test_one_wave_has_the_exact_crest_speed_and_height",
+   "seconds": 0.038,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_breaking::test_foam_covers_the_measured_area[8.0]",
+   "seconds": 1.398,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_breaking::test_foam_covers_the_measured_area[12.0]",
+   "seconds": 1.485,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_breaking::test_breaker_pushes_a_boat_along_with_the_waves",
+   "seconds": 33.149,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_breaking::test_no_effect_in_a_gentle_sea",
+   "seconds": 3.266,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_breaking::test_propeller_loses_thrust_near_the_surface_only",
+   "seconds": 9.783,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_cache::test_results_are_made_once_for_the_same_input",
+   "seconds": 0.692,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_cache::test_waves_near_the_coast_are_the_same_with_and_without_cache",
+   "seconds": 2.789,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_cache::test_first_run_is_like_the_later_ones",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_camera::test_projection",
+   "seconds": 0.16,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_camera::test_pan_and_tilt",
+   "seconds": 0.022,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_camera::test_scenario_entries",
+   "seconds": 0.185,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_camera::test_boxes",
+   "seconds": 0.154,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_camera::test_other_vehicles",
+   "seconds": 0.167,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_camera::test_floating_wind_turbine",
+   "seconds": 0.392,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_tide_is_that_of_noaa[golden_gate]",
+   "seconds": 0.039,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Tide at the three real places",
+     "predictions of NOAA",
+     0.004363401291526597,
+     0.012,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_tide_is_that_of_noaa[monterey_canyon]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Tide at the three real places",
+     "predictions of NOAA",
+     0.0054445632826714,
+     0.012,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_tide_is_that_of_noaa[maui]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Tide at the three real places",
+     "predictions of NOAA",
+     0.0025849072756954326,
+     0.012,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_tidal_current_is_that_of_noaa[golden_gate]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Tidal current at two of them",
+     "predictions of NOAA",
+     0.379301042100991,
+     1.0,
+     "cm/s"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_tidal_current_is_that_of_noaa[maui]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Tidal current at two of them",
+     "predictions of NOAA",
+     0.34228152674619494,
+     1.0,
+     "cm/s"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_speeds_and_factors",
+   "seconds": 0.012,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_season",
+   "seconds": 0.03,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_entries_of_the_user_go_first",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_wrong_entries_are_explained[entry0-unknown place]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_wrong_entries_are_explained[entry1-needs a time]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_wrong_entries_are_explained[entry2-needs a place]",
+   "seconds": 0.0,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_wrong_entries_are_explained[entry3-name of a month]",
+   "seconds": 0.0,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_tidal_current_turns_in_a_run",
+   "seconds": 0.233,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_climate::test_distances_are_exact",
+   "seconds": 0.019,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_coastal::test_edge_function",
+   "seconds": 0.013,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_coastal::test_shelter_behind_a_breakwater",
+   "seconds": 0.109,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Shelter behind a breakwater, rms",
+     "solution of Sommerfeld",
+     0.060040544109410635,
+     0.08,
+     "of the wave height"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_coastal::test_height_follows_the_depth",
+   "seconds": 0.564,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_coastal::test_harbor_is_calm_for_the_boats",
+   "seconds": 13.378,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_energy_of_a_right_angle_collision_after_minorsky",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of a collision at a right angle",
+     "formula of Minorsky (1959)",
+     0.0,
+     1e-09,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_energy_of_a_collision_away_from_the_middle[0.0]",
+   "seconds": 0.023,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of a collision away from the middle",
+     "momentum and angular momentum, Chen (2000)",
+     0.0,
+     1e-09,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_energy_of_a_collision_away_from_the_middle[30.0]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of a collision away from the middle",
+     "momentum and angular momentum, Chen (2000)",
+     0.0,
+     1e-09,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_energy_of_a_collision_away_from_the_middle[-70.0]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of a collision away from the middle",
+     "momentum and angular momentum, Chen (2000)",
+     4.440892098500626e-16,
+     1e-09,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_a_rod_that_hits_with_its_end",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_friction_slides_or_sticks[0.1-True]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_friction_slides_or_sticks[0.6-False]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_two_vehicles_keep_their_momentum",
+   "seconds": 0.443,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_nearest_points_of_a_hull_and_a_solid",
+   "seconds": 1.198,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_an_rov_stops_at_a_wall_and_a_boat_at_a_quay",
+   "seconds": 12.139,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Impulse of an ROV at a wall, whole simulation",
+     "(1 + e) M v",
+     0.0002050655406509172,
+     0.03,
+     "relative"
+    ],
+    [
+     "Lost energy of an ROV at a wall, whole simulation",
+     "(1 - e^2) M v^2 / 2",
+     0.003931007854798163,
+     0.05,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_a_boat_does_not_pass_a_thin_pile",
+   "seconds": 2.044,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_an_rov_lies_still_on_the_ground",
+   "seconds": 1.852,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_ship_runs_aground_and_buoys_give_way",
+   "seconds": 4.517,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_nothing_changes_for_vehicles_that_touch_nothing",
+   "seconds": 8.235,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_the_command_line_tells_about_a_hit",
+   "seconds": 1.217,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_contact::test_contact_can_be_switched_off_and_checks_its_entries",
+   "seconds": 1.864,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_control_law[bluerov2_heavy]",
+   "seconds": 0.583,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_control_law[bluerov2_heavy_benzon]",
+   "seconds": 0.425,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_estimator[bluerov2_heavy]",
+   "seconds": 0.248,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Kalman filter of the ROV: state after every step",
+     "our MATLAB code",
+     1.9954754515438822e-10,
+     1e-08,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_estimator[bluerov2_heavy_benzon]",
+   "seconds": 0.22,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Kalman filter of the ROV: state after every step",
+     "our MATLAB code",
+     7.949912950167004e-11,
+     1e-08,
+     "m, m/s, rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_references[0-path0]",
+   "seconds": 0.086,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_references[1-path1]",
+   "seconds": 0.068,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_references[2-path2]",
+   "seconds": 0.111,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_control_against_matlab::test_references[3-path3]",
+   "seconds": 0.062,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_under_water[rov]",
+   "seconds": 37.579,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "BlueROV2: acceleration at 200 random states",
+     "blueROV2.m of MSS",
+     2.942091015256665e-14,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_under_water[heavy]",
+   "seconds": 16.488,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "BlueROV2 Heavy of Fossen: acceleration at 200 random states",
+     "blueROV2Heavy.m of MSS",
+     1.5654144647214707e-14,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_under_water[lauv]",
+   "seconds": 6.667,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "LAUV Marie: acceleration at 200 random states",
+     "lauvMarie.m of MSS",
+     4.0162122200344827e-13,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_run_under_water[rov]",
+   "seconds": 3.656,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "BlueROV2: 120 s with a constant load in a current",
+     "blueROV2.m of MSS",
+     1.3367150586418575e-07,
+     1e-06,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_run_under_water[heavy]",
+   "seconds": 3.499,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "BlueROV2 Heavy of Fossen: 120 s with a constant load in a current",
+     "blueROV2Heavy.m of MSS",
+     2.1152536788804355e-07,
+     1e-06,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_run_under_water[lauv]",
+   "seconds": 4.422,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "LAUV Marie: 120 s with a constant load in a current",
+     "lauvMarie.m of MSS",
+     2.3284307815174543e-10,
+     1e-06,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_files_under_water[rov]",
+   "seconds": 0.364,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_files_under_water[heavy]",
+   "seconds": 0.338,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_files_under_water[lauv]",
+   "seconds": 0.151,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_thrusters_of_the_bluerov2",
+   "seconds": 0.295,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_assumed_drag_of_the_bluerov2",
+   "seconds": 0.164,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_speed_of_lauv_marie",
+   "seconds": 1.229,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_survey_usv",
+   "seconds": 0.781,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Survey USV: acceleration at 200 random states",
+     "surveyUSV.m of MSS",
+     2.657873920952625e-13,
+     1e-10,
+     "relative"
+    ],
+    [
+     "Gyrostabilizer: acceleration of the gimbal at 200 random states",
+     "surveyUSV.m of MSS",
+     2.138005268466751e-14,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_roll_of_the_survey_usv[False]",
+   "seconds": 2.496,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Survey USV: free roll for 20 s without the gyro",
+     "surveyUSV.m of MSS",
+     5.188419138768552e-13,
+     1e-09,
+     "rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_roll_of_the_survey_usv[True]",
+   "seconds": 3.097,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Survey USV: free roll for 20 s with the gyro",
+     "surveyUSV.m of MSS",
+     2.90878432451791e-13,
+     1e-09,
+     "rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_northern_clipper",
+   "seconds": 0.089,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Northern Clipper: surge, sway and yaw at 200 random states",
+     "northernClipper.m of MSS",
+     1.5703180047954568e-08,
+     1e-05,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_thrusters_of_the_northern_clipper",
+   "seconds": 0.064,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_skywalker_x8",
+   "seconds": 0.111,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Skywalker X8: acceleration at 200 random states",
+     "skywalkerX8.m of MSS",
+     1.63202784619898e-14,
+     1e-09,
+     "relative"
+    ],
+    [
+     "Skywalker X8: acceleration of the propeller at 200 random states",
+     "skywalkerX8.m of MSS",
+     2.522217566775551e-16,
+     1e-09,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_level_flight_of_the_skywalker_x8",
+   "seconds": 0.101,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_flight_of_the_skywalker_x8",
+   "seconds": 2.736,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Skywalker X8: flight of 90 s along four points",
+     "SIMskywalkerX8.m of MSS",
+     3.3460167969678878e-09,
+     1e-05,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_eelume",
+   "seconds": 0.218,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Eelume: accelerations of the base and the joints at 100 random states",
+     "eelume.m of MSS",
+     6.056266599330229e-13,
+     1e-09,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_craft_against_matlab::test_run_of_the_eelume",
+   "seconds": 18.317,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Eelume: 120 s with a changing shape in a current",
+     "SIMeelume.m of MSS",
+     3.378373969464832e-15,
+     1e-06,
+     "m"
+    ],
+    [
+     "Eelume: joint angles in these 120 s",
+     "SIMeelume.m of MSS",
+     6.661338147750939e-16,
+     1e-06,
+     "rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_flow_through_an_opening",
+   "seconds": 0.015,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_dam_break",
+   "seconds": 0.174,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Break of a dam of 1 m, mean depth",
+     "solution of Ritter",
+     0.004144021074699818,
+     0.012,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_water_at_rest",
+   "seconds": 0.02,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_period_of_the_sloshing",
+   "seconds": 0.544,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_filling_and_emptying",
+   "seconds": 1.414,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_weight_and_free_surface",
+   "seconds": 5.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_ships_in_high_waves",
+   "seconds": 3.177,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_water_on_deck_is_in_the_records",
+   "seconds": 10.199,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_boat_that_capsizes_is_reported",
+   "seconds": 1.708,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_deck::test_boat_that_carries_more_water_than_it_weighs",
+   "seconds": 2.962,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Heave of a flooded boat",
+     "the same run with a quarter of the time step",
+     0.0037203579169806655,
+     0.05,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_a_plate_gives_the_echo_of_an_image_source[2.0]",
+   "seconds": 0.044,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Echo of a plate that faces the sonar",
+     "image source",
+     5.5067062021407764e-14,
+     0.03,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_a_plate_gives_the_echo_of_an_image_source[5.0]",
+   "seconds": 0.04,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Echo of a plate that faces the sonar",
+     "image source",
+     2.0071678874522547e-08,
+     0.03,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_a_cylinder_gives_the_echo_of_curved_mirrors",
+   "seconds": 0.259,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Echo of a smooth cylinder",
+     "curved mirror",
+     0.00021922547739472442,
+     0.03,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_ghosts_of_a_target_below_calm_water_have_the_range_of_image_sources",
+   "seconds": 0.016,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Range of the echo and of its two ghosts below calm water",
+     "image sources",
+     0.022458032915258386,
+     0.08,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_strength_of_the_ghosts_of_a_rough_ball_below_calm_water",
+   "seconds": 0.017,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Strength of the ghost behind calm water",
+     "the image itself without water",
+     0.0010606050491333008,
+     0.15,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_strength_of_the_way_that_goes_over_calm_water_once",
+   "seconds": 0.113,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Strength of the ghost with one way over calm water",
+     "image sources",
+     0.025568861594807313,
+     0.1,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_a_bundle_behind_a_bent_mirror_has_the_width_of_three_real_rays",
+   "seconds": 0.005,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Width of a bundle of sound behind a mirror",
+     "traced rays",
+     7.715255989637626e-09,
+     0.0001,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_a_corner_flashes_from_everywhere",
+   "seconds": 0.232,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_wind_spreads_the_ghost_and_keeps_its_energy",
+   "seconds": 2.299,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of a ghost below rough water, slope 0.03",
+     "calm water",
+     0.0960955023765564,
+     0.15,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_a_flash_shows_side_lobes_and_a_rough_wall_does_not",
+   "seconds": 0.016,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_without_mirrors_nothing_has_changed",
+   "seconds": 0.055,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_echo_mirrors::test_entries_of_the_mirror",
+   "seconds": 0.0,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_everything_on_the_list_can_be_placed",
+   "seconds": 1.597,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_wrong_routes_are_found",
+   "seconds": 2.792,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_no_built_in_scenario_has_a_wrong_route",
+   "seconds": 31.577,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_save_run_and_errors",
+   "seconds": 1.501,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_other_pages_cannot_use_the_server",
+   "seconds": 0.527,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_comments_of_an_old_file_are_kept",
+   "seconds": 0.011,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_a_page_needs_no_other_file[page.html-scripts0]",
+   "seconds": 0.726,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_a_page_needs_no_other_file[edit.html-scripts1]",
+   "seconds": 0.698,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_edit::test_every_platform_can_be_placed_and_its_lines_changed",
+   "seconds": 6.185,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_displaced_water_and_heave_stiffness_as_printed",
+   "seconds": 0.914,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Displaced water of oc3_hywind",
+     "report of NREL",
+     9.96092756055944e-06,
+     0.2,
+     "%"
+    ],
+    [
+     "Stiffness of the water in heave, oc3_hywind",
+     "report of NREL",
+     0.18295926556930464,
+     0.5,
+     "%"
+    ],
+    [
+     "Displaced water of oc4_semi",
+     "report of NREL",
+     0.015068921232508359,
+     0.2,
+     "%"
+    ],
+    [
+     "Stiffness of the water in heave, oc4_semi",
+     "report of NREL",
+     0.3977254134087116,
+     0.5,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_righting_moment",
+   "seconds": 1.959,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Righting moment of the water, oc3_hywind",
+     "report of NREL",
+     0.18288444272347437,
+     1.0,
+     "%"
+    ],
+    [
+     "Righting moment of the water, oc4_semi",
+     "report of NREL",
+     0.858596270079115,
+     1.0,
+     "%"
+    ],
+    [
+     "Metacentric height of drilling_semi",
+     "report of 1971",
+     0.12191268425840729,
+     1.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_free_motion_has_the_natural_period[oc3_hywind-0.02]",
+   "seconds": 3.49,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_free_motion_has_the_natural_period[oc4_semi-0.02]",
+   "seconds": 2.762,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_free_motion_has_the_natural_period[drilling_semi-0.02]",
+   "seconds": 5.322,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_free_motion_has_the_natural_period[columns-0.005]",
+   "seconds": 2.908,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_free_motion_has_the_natural_period[columns-0.06]",
+   "seconds": 1.825,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_added_mass_of_known_sections",
+   "seconds": 0.009,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_short_waves_push_a_column_as_maccamy_and_fuchs_found",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_natural_periods[oc3_hywind-printed0]",
+   "seconds": 0.602,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Natural period in surge, oc3_hywind",
+     "printed value",
+     0.7657984940594997,
+     8.0,
+     "%"
+    ],
+    [
+     "Natural period in heave, oc3_hywind",
+     "printed value",
+     2.850243500348626,
+     8.0,
+     "%"
+    ],
+    [
+     "Natural period in pitch, oc3_hywind",
+     "printed value",
+     1.5518072968957908,
+     8.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_natural_periods[oc4_semi-printed1]",
+   "seconds": 0.367,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Natural period in heave, oc4_semi",
+     "printed value",
+     1.0484710840990896,
+     8.0,
+     "%"
+    ],
+    [
+     "Natural period in pitch, oc4_semi",
+     "printed value",
+     5.185984577816837,
+     8.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_natural_periods[issc_tlp-printed2]",
+   "seconds": 0.179,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Natural period in surge, issc_tlp",
+     "printed value",
+     2.6099630073087132,
+     8.0,
+     "%"
+    ],
+    [
+     "Natural period in heave, issc_tlp",
+     "printed value",
+     2.8264512331534153,
+     8.0,
+     "%"
+    ],
+    [
+     "Natural period in pitch, issc_tlp",
+     "printed value",
+     0.6432060517202132,
+     8.0,
+     "%"
+    ],
+    [
+     "Natural period in yaw, issc_tlp",
+     "printed value",
+     6.308521690693447,
+     8.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_natural_periods[drilling_semi-printed3]",
+   "seconds": 0.141,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Natural period in heave, drilling_semi",
+     "printed value",
+     1.463746013624312,
+     8.0,
+     "%"
+    ],
+    [
+     "Natural period in pitch, drilling_semi",
+     "printed value",
+     1.1271674187200764,
+     8.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_free_heave_of_the_drilling_platform_dies_out_as_in_the_tank",
+   "seconds": 1.722,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Decay of heave of drilling_semi, first part",
+     "tank test of 1971",
+     1.8344342809918812,
+     8.0,
+     "%"
+    ],
+    [
+     "Decay of heave of drilling_semi, part that grows with the amplitude",
+     "tank test of 1971",
+     1.366945518845153,
+     8.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_platform_stays_where_it_is_at_rest[oc3_hywind]",
+   "seconds": 1.613,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_platform_stays_where_it_is_at_rest[oc4_semi]",
+   "seconds": 1.628,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_platform_stays_where_it_is_at_rest[issc_tlp]",
+   "seconds": 1.427,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_platform_stays_where_it_is_at_rest[drilling_semi]",
+   "seconds": 2.226,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_tension_leg_platform_swings_up_and_down_with_its_stiff_tendons",
+   "seconds": 2.82,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_long_waves_lift_the_platform_and_short_waves_do_not",
+   "seconds": 13.386,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_command_line_for_the_designer",
+   "seconds": 0.793,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_own_platform_next_to_a_scenario",
+   "seconds": 1.798,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_vehicle_cannot_go_through_a_column[bluerov2_heavy-start0-0-course0-0.02]",
+   "seconds": 16.25,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_vehicle_cannot_go_through_a_column[survey_usv-start1-0-course1-0.02]",
+   "seconds": 17.063,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_rov_stops_at_a_chain",
+   "seconds": 8.498,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_warning_when_the_platform_would_turn_over",
+   "seconds": 0.461,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_all_platforms_are_offered",
+   "seconds": 0.015,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_turned_platform_comes_back",
+   "seconds": 1.774,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floating::test_draft_is_the_lowest_edge",
+   "seconds": 1.014,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_equation_4_gives_its_own_table[KCS-230.0-32.2-58.0-18.0-7.64]",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Factor of the resistance in floes",
+     "Huang et al. (2021), table 4",
+     0.013378451413547432,
+     0.035,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_equation_4_gives_its_own_table[JBC-280.0-45.0-61.0-50.0-5.5]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Factor of the resistance in floes",
+     "Huang et al. (2021), table 4",
+     0.025808629330254407,
+     0.035,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_equation_4_gives_its_own_table[AIV-186.4-28.5-90.0-30.0-11.0]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Factor of the resistance in floes",
+     "Huang et al. (2021), table 4",
+     0.03174423377791635,
+     0.035,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_equation_4_at_rest_and_in_open_water",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_tile_has_the_size_and_the_cover[3.0-0.6]",
+   "seconds": 0.565,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_tile_has_the_size_and_the_cover[0.2-0.7]",
+   "seconds": 0.349,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_tile_has_the_size_and_the_cover[1.5-0.4]",
+   "seconds": 0.329,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_tile_has_the_size_and_the_cover[3.0-0.8]",
+   "seconds": 0.426,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_size_of_the_pieces_follows_the_thickness",
+   "seconds": 0.686,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_a_single_hit_keeps_the_momentum[0.2]",
+   "seconds": 0.444,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_a_single_hit_keeps_the_momentum[0.5]",
+   "seconds": 0.44,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_a_single_hit_keeps_the_momentum[0.9]",
+   "seconds": 0.468,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_water_stops_a_piece",
+   "seconds": 0.627,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_no_piece_gets_faster_than_the_boat",
+   "seconds": 3.052,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_whole_ice_stops_the_pieces",
+   "seconds": 0.512,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_single_pieces_against_tank_tests[0.6-0.12-4.2]",
+   "seconds": 17.716,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Resistance of a ship model in floes, Froude number 0.12 and 0.18",
+     "tank tests in Huang et al. (2021)",
+     0.20542080596992052,
+     0.35,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_single_pieces_against_tank_tests[0.6-0.18-10.3]",
+   "seconds": 12.383,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Resistance of a ship model in floes, Froude number 0.12 and 0.18",
+     "tank tests in Huang et al. (2021)",
+     0.3311071358864781,
+     0.35,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_single_pieces_against_tank_tests[0.7-0.12-6.8]",
+   "seconds": 19.262,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Resistance of a ship model in floes, Froude number 0.12 and 0.18",
+     "tank tests in Huang et al. (2021)",
+     0.047608434034985936,
+     0.35,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_single_pieces_against_tank_tests[0.7-0.18-14.4]",
+   "seconds": 14.168,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Resistance of a ship model in floes, Froude number 0.12 and 0.18",
+     "tank tests in Huang et al. (2021)",
+     0.050604167104833286,
+     0.35,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_boats_in_a_field_of_pieces",
+   "seconds": 10.923,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_entries_of_the_floes",
+   "seconds": 0.436,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_freezing_point_and_viscosity",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Freezing point of sea water",
+     "UNESCO (1983), check value",
+     4.663916648439681e-07,
+     1e-06,
+     "deg C"
+    ],
+    [
+     "Viscosity of fresh water and sea water",
+     "ITTC procedure 7.5-02-01-03 (2011)",
+     0.0005215492737526972,
+     0.001,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_water_under_ice_is_at_its_freezing_point",
+   "seconds": 0.962,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_cold_water_slows_a_ship",
+   "seconds": 0.057,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_floes::test_a_vehicle_gets_heavier_in_lighter_water",
+   "seconds": 0.313,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gazebo::test_world_has_all_vehicles",
+   "seconds": 9.835,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gazebo::test_array_sizes_in_the_shaders_are_plain_numbers",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gazebo::test_names_that_are_already_in_use",
+   "seconds": 0.064,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gazebo::test_loose_objects_and_the_gripper_are_in_the_world",
+   "seconds": 6.863,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gazebo::test_every_link_of_a_snake_robot_has_its_own_shape",
+   "seconds": 9.293,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gazebo::test_a_floating_wind_turbine_has_its_blades_and_lines",
+   "seconds": 8.109,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gazebo::test_first_place_of_the_camera",
+   "seconds": 8.363,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_a_sphere_sinks_as_the_formula_says",
+   "seconds": 0.041,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Speed of a sinking sphere",
+     "V tanh(a t / V)",
+     1.994422369692385e-05,
+     0.01,
+     "of the final speed"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_a_light_box_floats_with_the_right_draft",
+   "seconds": 0.176,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_friction_on_the_seabed",
+   "seconds": 0.071,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Speed of an object that slides over the seabed",
+     "balance of drag and friction",
+     5.118523776958101e-16,
+     0.01,
+     "of the current"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_an_object_as_heavy_as_water_follows_the_waves",
+   "seconds": 0.174,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_taking_an_object_keeps_the_momentum_and_loses_energy",
+   "seconds": 0.093,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Momentum when the gripper takes an object",
+     "momentum of the two bodies before",
+     1.7763568394002505e-15,
+     1e-09,
+     "N s and N m s"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_weight_of_the_object_pulls_the_bow_down_and_goes_with_it",
+   "seconds": 0.049,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_jaws_need_the_right_width_and_place",
+   "seconds": 0.167,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_carry_an_object_to_its_place",
+   "seconds": 9.367,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Place where the ROV puts an object down, in waves and current",
+     "the wanted place",
+     0.017124420173108446,
+     0.06,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_load_of_the_jaws_and_the_loss_of_a_heavy_object",
+   "seconds": 6.177,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Force of the jaws of an ROV that hovers",
+     "weight of the object in water",
+     0.0002960278349561912,
+     0.02,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_wrong_objects_get_a_clear_message[change0-type must be one of]",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_wrong_objects_get_a_clear_message[change1-needs 2 sizes]",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_wrong_objects_get_a_clear_message[change2-mass must be above zero]",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_wrong_objects_get_a_clear_message[change3-unknown entries]",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_wrong_objects_get_a_clear_message[change4-at needs north and east]",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_gripper::test_wrong_missions_get_a_clear_message",
+   "seconds": 0.158,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_level_ice_against_a_published_calculation",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "resistance in level ice",
+     "Fan et al. (2019), 12 values",
+     0.008585494779355995,
+     0.01,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_level_ice_against_the_towing_tank",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "resistance in level ice, bow first",
+     "ice tank, Fan et al. (2019), 6 runs",
+     0.05405843250454012,
+     0.09,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_level_ice_is_too_strong_for_mt_uikku",
+   "seconds": 0.0,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_channel_of_the_ice_class_rules",
+   "seconds": 0.0,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_ship_keeps_the_speed_of_the_balance",
+   "seconds": 23.748,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_thick_ice_stops_the_ship",
+   "seconds": 10.249,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_turning_circle_in_ice",
+   "seconds": 36.553,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_a_channel_is_shared_and_boats_cannot_break_ice",
+   "seconds": 27.44,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_underwater_vehicle_stays_below_the_ice",
+   "seconds": 12.559,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_waves_lose_height_in_the_ice",
+   "seconds": 1.194,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_whole_ice_stops_short_waves_and_long_waves_break_it",
+   "seconds": 4.477,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_way_through_two_pieces_of_ice",
+   "seconds": 0.971,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_wrong_entries_are_refused",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_old_channel_costs_less_than_level_ice",
+   "seconds": 11.587,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_resistance_of_the_example_of_holtrop",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "resistance of a ship in calm water",
+     "example of Holtrop and Mennen (1982)",
+     0.011271772215179388,
+     0.015,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_turning_circle_meets_the_standard_of_the_imo",
+   "seconds": 0.693,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "advance of NIVALIS in lengths",
+     "IMO MSC.137(76), at most 4.5",
+     3.108250282974814,
+     4.5,
+     ""
+    ],
+    [
+     "tactical diameter of NIVALIS in lengths",
+     "IMO MSC.137(76), at most 5",
+     2.4403899973194023,
+     5.0,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_thrust_falls_with_the_speed",
+   "seconds": 0.014,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_ship_follows_a_path_and_stays",
+   "seconds": 16.899,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_drawing_of_a_known_hull",
+   "seconds": 0.193,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "volume of a hull from its drawing",
+     "exact values of a Wigley hull",
+     0.0005554774130965834,
+     0.003,
+     ""
+    ],
+    [
+     "waterplane of a hull from its drawing",
+     "exact values of a Wigley hull",
+     0.00027777625057445743,
+     0.003,
+     ""
+    ],
+    [
+     "midship of a hull from its drawing",
+     "exact values of a Wigley hull",
+     0.0006019130731823585,
+     0.003,
+     ""
+    ],
+    [
+     "bm of a hull from its drawing",
+     "exact values of a Wigley hull",
+     9.253251479757196e-05,
+     0.003,
+     ""
+    ],
+    [
+     "bm_long of a hull from its drawing",
+     "exact values of a Wigley hull",
+     9.261403346716435e-05,
+     0.003,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_righting_arm_from_a_drawing",
+   "seconds": 0.016,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_righting_arm_of_nivalis",
+   "seconds": 0.056,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ice::test_forces_of_the_ice_never_drive_a_ship",
+   "seconds": 0.698,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_the_table",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_measured_cases",
+   "seconds": 0.011,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Ice from spray, mean rate of 58 cases",
+     "cases at sea (NOAA)",
+     12.674476603770046,
+     15.0,
+     "%"
+    ],
+    [
+     "Ice from spray, cases in another class",
+     "cases at sea (NOAA)",
+     27.586206896551722,
+     30.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_wind_from_behind",
+   "seconds": 0.026,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_load_on_a_trawler",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_allowance_by_hand",
+   "seconds": 0.142,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ship_with_ice_floats_at_rest[artemis]",
+   "seconds": 1.206,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ship_with_ice_floats_at_rest[supply_vessel]",
+   "seconds": 0.661,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ship_with_ice_floats_at_rest[northern_clipper]",
+   "seconds": 0.699,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ship_with_ice_floats_at_rest[container_ship]",
+   "seconds": 0.711,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ship_with_ice_floats_at_rest[otter]",
+   "seconds": 1.111,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_roll_gets_slower",
+   "seconds": 2.795,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Roll period of a ship with ice, share of that without",
+     "mass and stability",
+     0.04576863246108509,
+     1.5,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ice_grows_in_the_storm",
+   "seconds": 0.706,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change0]",
+   "seconds": 0.036,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change1]",
+   "seconds": 0.041,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change2]",
+   "seconds": 0.039,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change3]",
+   "seconds": 0.038,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change4]",
+   "seconds": 0.045,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_no_ice_without_cold_air_spray_or_wind[change5]",
+   "seconds": 0.81,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ships_outside_the_measurements",
+   "seconds": 0.291,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_wrong_entries[entry0-hours]",
+   "seconds": 0.041,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_wrong_entries[entry1-only one]",
+   "seconds": 0.042,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_wrong_entries[entry2-negative]",
+   "seconds": 0.035,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_wrong_entries[entry3-number]",
+   "seconds": 0.038,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_wrong_entries[6-hours: 6]",
+   "seconds": 0.045,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_only_ships",
+   "seconds": 0.042,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_only_in_cold_air[sea0]",
+   "seconds": 0.189,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_only_in_cold_air[sea1]",
+   "seconds": 0.205,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_only_in_cold_air[sea2]",
+   "seconds": 0.245,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_only_in_cold_air[sea3]",
+   "seconds": 0.247,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_cold_air_is_heavier",
+   "seconds": 0.019,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_barometer_and_drone_in_cold_air",
+   "seconds": 0.058,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ice_in_the_records",
+   "seconds": 0.165,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_icing::test_ice_in_the_viewer",
+   "seconds": 16.513,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_identify::test_the_true_model_predicts_its_own_recording",
+   "seconds": 2.292,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_identify::test_finds_the_coefficients_of_another_vehicle",
+   "seconds": 4.606,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_identify::test_axes_of_ros_and_shares_of_the_pulse",
+   "seconds": 1.258,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_identify::test_coriolis_of_many_velocities",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_identify::test_a_gap_is_left_out_and_wrong_names_are_reported",
+   "seconds": 0.623,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_identify::test_command_writes_a_vehicle_that_runs",
+   "seconds": 5.463,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_hit_is_the_same_as_cast_and_the_normals_belong_to_the_surface",
+   "seconds": 0.146,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_flat_seabed_shows_the_law_of_lambert[6.0]",
+   "seconds": 0.051,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Sonar pictures of a flat seabed",
+     "law of Lambert and pattern of the beam",
+     0.030294499476575254,
+     0.4,
+     "dB"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_flat_seabed_shows_the_law_of_lambert[12.0]",
+   "seconds": 0.032,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Sonar pictures of a flat seabed",
+     "law of Lambert and pattern of the beam",
+     0.020274992674757186,
+     0.4,
+     "dB"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_length_of_a_shadow",
+   "seconds": 0.008,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_grain_has_the_statistics_of_many_scatterers",
+   "seconds": 0.916,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_ctd_reads_the_layers",
+   "seconds": 0.082,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_adcp_against_the_formulas_of_the_maker",
+   "seconds": 0.049,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_adcp_loses_the_last_part_above_the_seabed",
+   "seconds": 0.067,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_anemometer_gives_the_apparent_wind",
+   "seconds": 0.215,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_magnetometer_shows_the_earth_and_a_steel_body",
+   "seconds": 0.083,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_transmissometer_and_visibility",
+   "seconds": 0.025,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_hydrophone_hears_a_near_ship_louder",
+   "seconds": 0.236,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_lbl_error_comes_from_the_assumed_sound_speed",
+   "seconds": 0.067,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_lbl_does_not_go_through_structures",
+   "seconds": 0.027,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_navigation_with_lbl_stays_near_the_truth",
+   "seconds": 12.399,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_battery_gives_its_energy_and_then_the_vehicle_stops",
+   "seconds": 0.855,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_battery_switches_off_when_the_load_is_too_large",
+   "seconds": 0.179,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_battery_of_the_bluerov",
+   "seconds": 0.075,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_wrong_settings_are_reported",
+   "seconds": 0.272,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_new_sensors_do_not_change_the_noise_of_the_old_ones",
+   "seconds": 0.213,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_instruments::test_files_of_a_run",
+   "seconds": 1.492,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lamps::test_light_of_a_lamp_in_all_directions",
+   "seconds": 0.035,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lamps::test_entries_of_the_lamps",
+   "seconds": 0.27,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lamps::test_sun_of_the_report",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lamps::test_rays_follow_the_law_of_snell",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lamps::test_one_wave_focuses_the_light",
+   "seconds": 0.1,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lamps::test_light_maps_lose_no_light_and_become_soft",
+   "seconds": 0.077,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_lamps::test_red_light_is_lost_first",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-otter]",
+   "seconds": 1.043,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-bluerov2_heavy]",
+   "seconds": 0.781,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-remus100]",
+   "seconds": 0.816,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-survey_boat]",
+   "seconds": 0.626,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-supply_vessel]",
+   "seconds": 0.552,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-container_ship]",
+   "seconds": 0.518,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-artemis]",
+   "seconds": 0.773,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-rexrov2]",
+   "seconds": 0.662,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-x500]",
+   "seconds": 0.365,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-skywalker_x8]",
+   "seconds": 0.853,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[actuators-eelume]",
+   "seconds": 0.629,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-otter]",
+   "seconds": 0.766,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-bluerov2_heavy]",
+   "seconds": 0.62,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-remus100]",
+   "seconds": 0.278,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-survey_boat]",
+   "seconds": 0.499,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-supply_vessel]",
+   "seconds": 0.759,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-container_ship]",
+   "seconds": 1.382,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-artemis]",
+   "seconds": 0.611,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-rexrov2]",
+   "seconds": 0.428,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-x500]",
+   "seconds": 0.301,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-skywalker_x8]",
+   "seconds": 0.384,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_checker_of_gymnasium_has_no_complaint[velocity-eelume]",
+   "seconds": 0.606,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_names",
+   "seconds": 0.794,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_the_same_seed_gives_the_same_episode",
+   "seconds": 1.932,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_an_episode_is_the_run_of_the_scenario",
+   "seconds": 3.975,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[otter]",
+   "seconds": 0.317,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[bluerov2_heavy]",
+   "seconds": 0.686,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[remus100]",
+   "seconds": 0.137,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[survey_boat]",
+   "seconds": 0.777,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[supply_vessel]",
+   "seconds": 0.715,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[container_ship]",
+   "seconds": 0.172,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[artemis]",
+   "seconds": 0.161,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[rexrov2]",
+   "seconds": 0.529,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[x500]",
+   "seconds": 0.317,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[skywalker_x8]",
+   "seconds": 0.138,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_commands[eelume]",
+   "seconds": 0.2,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_reward_of_the_way_to_the_goal",
+   "seconds": 1.304,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_goal_in_body_axes",
+   "seconds": 0.144,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_a_wall_is_seen_and_ends_the_episode",
+   "seconds": 0.884,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_hold_and_own_task",
+   "seconds": 0.32,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_film_of_an_episode",
+   "seconds": 1.05,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_wrong_settings[wrong0]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_wrong_settings[wrong1]",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_learning::test_distance_and_time_fit_the_turning_circle",
+   "seconds": 0.551,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_turning_circle_of_mss",
+   "seconds": 37.801,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: track of the turning circle, 700 s",
+     "container.m of MSS",
+     0.20850284669930436,
+     0.5,
+     "m"
+    ],
+    [
+     "Container ship: heel in the turning circle",
+     "container.m of MSS",
+     0.006457621891610094,
+     0.02,
+     "deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_zigzag_of_mss",
+   "seconds": 31.163,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: track of the zigzag, 600 s",
+     "zigzag.m of MSS",
+     0.31796912535634203,
+     0.6,
+     "m"
+    ],
+    [
+     "Container ship: heading in the zigzag",
+     "zigzag.m of MSS",
+     0.07336741349728548,
+     0.15,
+     "deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_pull_out_of_mss[1]",
+   "seconds": 70.022,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: rate of turn in the pull-out",
+     "container.m of MSS",
+     1.3608797834955178e-07,
+     0.001,
+     "deg/s"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_pull_out_of_mss[-1]",
+   "seconds": 64.318,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: rate of turn in the pull-out",
+     "container.m of MSS",
+     1.3608797834955178e-07,
+     0.001,
+     "deg/s"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_rudder_step_and_simulator_of_mss",
+   "seconds": 43.019,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: track after a rudder step of 5 deg",
+     "container.m of MSS",
+     0.17055430349115552,
+     0.4,
+     "m"
+    ],
+    [
+     "Container ship: track of SIMcontainer.m, 600 s",
+     "SIMcontainer.m of MSS",
+     0.005083395486777449,
+     0.05,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_simulators_of_mss[sim_otter_1-Otter: heading steps, 1000 s-SIMotter.m of MSS-1e-05]",
+   "seconds": 21.581,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Otter: heading steps, 1000 s",
+     "SIMotter.m of MSS",
+     3.5448814229648924e-06,
+     1e-05,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_simulators_of_mss[sim_otter_2-Otter: waypoints, 1000 s-SIMotter.m of MSS-1e-05]",
+   "seconds": 27.114,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Otter: waypoints, 1000 s",
+     "SIMotter.m of MSS",
+     8.626653098626356e-07,
+     1e-05,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_simulators_of_mss[sim_osv-Supply vessel: dynamic positioning, 250 s-SIMosv.m of MSS, November 2025-1e-06]",
+   "seconds": 18.278,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Supply vessel: dynamic positioning, 250 s",
+     "SIMosv.m of MSS, November 2025",
+     7.080460703486155e-09,
+     1e-06,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_simulators_of_mss[sim_remus_1-REMUS 100: steps of heading and depth, 1400 s-SIMremus100.m of MSS-0.0001]",
+   "seconds": 39.063,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "REMUS 100: steps of heading and depth, 1400 s",
+     "SIMremus100.m of MSS",
+     2.0196587952818957e-05,
+     0.0001,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_simulators_of_mss[sim_remus_3-REMUS 100: waypoints, 1400 s-SIMremus100.m of MSS-0.001]",
+   "seconds": 40.881,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "REMUS 100: waypoints, 1400 s",
+     "SIMremus100.m of MSS",
+     1.9666121102051507e-05,
+     0.001,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_simulators_of_mss[zigzag_remus-REMUS 100: zigzag 20-20, 100 s-zigzag6dof.m of MSS-1e-06]",
+   "seconds": 7.325,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "REMUS 100: zigzag 20-20, 100 s",
+     "zigzag6dof.m of MSS",
+     5.0227749121947163e-11,
+     1e-06,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_turning_circle_of_the_paper[3.0-1248-873-None]",
+   "seconds": 16.259,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: size of the turning circle for three GM",
+     "Fig. 9 of Son and Nomoto (1981)",
+     2.174717167020731,
+     6.0,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_turning_circle_of_the_paper[0.5-1110-808--263]",
+   "seconds": 11.367,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: size of the turning circle for three GM",
+     "Fig. 9 of Son and Nomoto (1981)",
+     2.9211294187059593,
+     6.0,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_turning_circle_of_the_paper[0.3-957-731--236]",
+   "seconds": 21.839,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: size of the turning circle for three GM",
+     "Fig. 9 of Son and Nomoto (1981)",
+     2.9777452650123735,
+     6.0,
+     "m"
+    ],
+    [
+     "Container ship: largest heel in the turn",
+     "Fig. 9 of Son and Nomoto (1981)",
+     0.04768976190468166,
+     0.5,
+     "deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_zigzag_of_the_paper[3.0-peaks0]",
+   "seconds": 16.704,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: largest headings in the zigzag for two GM",
+     "Fig. 14 of Son and Nomoto (1981)",
+     0.21937029729688362,
+     0.8,
+     "deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_zigzag_of_the_paper[0.3-peaks1]",
+   "seconds": 16.64,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: largest headings in the zigzag for two GM",
+     "Fig. 14 of Son and Nomoto (1981)",
+     0.4290935917681864,
+     0.8,
+     "deg"
+    ],
+    [
+     "Container ship: largest heel in the zigzag",
+     "Fig. 14 of Son and Nomoto (1981)",
+     0.16723476335417686,
+     0.8,
+     "deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_maneuvers::test_measured_turns",
+   "seconds": 10.456,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: rate of turn r' in steady turns to 35 deg of rudder",
+     "model tests of Matsumoto",
+     0.03289728423530802,
+     0.045,
+     ""
+    ],
+    [
+     "Container ship: speed V/V0 in steady turns",
+     "model tests of Matsumoto",
+     0.10527285692874111,
+     0.12,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_rov_plant[bluerov2_heavy]",
+   "seconds": 7.447,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "BlueROV2 Heavy: acceleration at 200 random states",
+     "our Simulink model",
+     1.0930604048145617e-15,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_rov_plant[bluerov2_heavy_benzon]",
+   "seconds": 11.224,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "BlueROV2 Heavy: acceleration at 200 random states",
+     "our Simulink model",
+     1.9995544634067904e-15,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_thruster_map",
+   "seconds": 0.094,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_remus100",
+   "seconds": 0.22,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "REMUS 100: acceleration at 200 random states",
+     "remus100.m of MSS",
+     1.1102230246251565e-14,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_otter[Otter: acceleration at 200 random states-otter.m of MSS-ott-change0]",
+   "seconds": 11.186,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Otter: acceleration at 200 random states",
+     "otter.m of MSS",
+     3.552713678800501e-15,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_otter[Catamaran without tables: acceleration at 200 random states-otter_legacy.m of MSS-leg-change1]",
+   "seconds": 10.187,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Catamaran without tables: acceleration at 200 random states",
+     "otter_legacy.m of MSS",
+     3.0795337258245844e-15,
+     1e-10,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_catamaran_of_your_own",
+   "seconds": 2.03,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_otter_file_and_payload",
+   "seconds": 0.097,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_wind_load",
+   "seconds": 0.264,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_models_against_matlab::test_wave_spectra",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_catenary_of_a_stiff_line_is_the_textbook_one",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_tension_from_the_place_is_the_inverse_of_the_place_from_the_tension",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_stiffness_of_the_lines_as_printed_by_nrel[oc3_hywind-1607000.0-41180.0-11940.0-311100000.0-11560000.0]",
+   "seconds": 0.437,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Lines of oc3_hywind, stiffness of the lines in surge",
+     "report of NREL",
+     0.0032026036944188263,
+     1.5,
+     "%"
+    ],
+    [
+     "Lines of oc3_hywind, stiffness of the lines in heave",
+     "report of NREL",
+     0.012614090097806674,
+     1.5,
+     "%"
+    ],
+    [
+     "Lines of oc3_hywind, stiffness of the lines in pitch",
+     "report of NREL",
+     0.10111270244231862,
+     1.5,
+     "%"
+    ],
+    [
+     "Lines of oc3_hywind, stiffness of the lines in yaw",
+     "report of NREL",
+     0.057760544160845306,
+     1.5,
+     "%"
+    ],
+    [
+     "Lines of oc3_hywind, pull of the lines at rest",
+     "report of NREL",
+     0.011347344065515408,
+     3,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_stiffness_of_the_lines_as_printed_by_nrel[oc4_semi-1839000.0-70800.0-19100.0-87300000.0-117000000.0]",
+   "seconds": 0.433,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Lines of oc4_semi, stiffness of the lines in surge",
+     "report of NREL",
+     0.9534402692052191,
+     1.5,
+     "%"
+    ],
+    [
+     "Lines of oc4_semi, stiffness of the lines in heave",
+     "report of NREL",
+     0.10048821720255452,
+     1.5,
+     "%"
+    ],
+    [
+     "Lines of oc4_semi, stiffness of the lines in pitch",
+     "report of NREL",
+     0.6790620769520195,
+     1.5,
+     "%"
+    ],
+    [
+     "Lines of oc4_semi, stiffness of the lines in yaw",
+     "report of NREL",
+     0.7805825137936262,
+     1.5,
+     "%"
+    ],
+    [
+     "Lines of oc4_semi, pull of the lines at rest",
+     "report of NREL",
+     2.6051368795498853,
+     3,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_moving_line_comes_to_the_shape_at_rest",
+   "seconds": 1.547,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_current_leans_the_lines",
+   "seconds": 2.389,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_line_breaks_at_its_strength_and_at_a_chosen_time",
+   "seconds": 0.426,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_mistakes_get_a_clear_answer[change3-rubber]",
+   "seconds": 0.914,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_user_changes_the_lines_in_the_scenario",
+   "seconds": 2.905,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_curve_for_sensors_is_the_catenary",
+   "seconds": 0.762,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_a_shape_for_every_line",
+   "seconds": 1.288,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mooring::test_tendon_that_becomes_slack_for_a_moment",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_filter_has_the_weights_of_savitzky_and_golay",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_distance_transform_against_all_pairs",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_chart_agrees_with_the_world",
+   "seconds": 0.039,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_shallow_water_counts_as_an_obstacle",
+   "seconds": 0.022,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_model_follows_the_first_order_delay",
+   "seconds": 0.246,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_stays_on_a_free_route",
+   "seconds": 0.571,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_goes_around_a_pier_that_the_boat_would_hit",
+   "seconds": 18.853,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_keeps_clear_of_a_boat_that_comes_across",
+   "seconds": 25.985,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_same_seed_same_way",
+   "seconds": 3.127,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_a_planner_of_the_user",
+   "seconds": 5.676,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_wrong_use_is_reported[more0]",
+   "seconds": 0.186,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_wrong_use_is_reported[more1]",
+   "seconds": 0.114,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_ready_scenario",
+   "seconds": 0.046,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_mppi::test_random_field",
+   "seconds": 88.449,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_noise::test_bands",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_noise::test_ship_levels",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_noise::test_ship_levels_are_continuous_at_the_limit_of_the_cargo_peak",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_noise::test_noise_of_the_sea",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_noise::test_mirror_of_the_surface",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_noise::test_images_against_normal_modes",
+   "seconds": 0.125,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_noise::test_bottom",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_own::test_example",
+   "seconds": 12.741,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_own::test_same_seed_same_measurements",
+   "seconds": 3.009,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_own::test_mistakes_are_explained",
+   "seconds": 0.692,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_own::test_faults_of_an_own_sensor",
+   "seconds": 1.586,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_opening_is_the_edge_of_the_breakwater",
+   "seconds": 0.036,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_coefficients_of_the_manual",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_standing_wave_in_front_of_a_wall[1.0]",
+   "seconds": 0.25,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_standing_wave_in_front_of_a_wall[0.9]",
+   "seconds": 0.243,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_no_flow_through_a_perfect_wall",
+   "seconds": 0.423,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_wall_of_finite_length",
+   "seconds": 0.149,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Wave from a short wall, rms",
+     "integral of Rayleigh and Sommerfeld",
+     0.04247506804100893,
+     0.09,
+     "of the wave height"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_ship_waves_come_back_like_from_a_second_ship",
+   "seconds": 0.285,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_walls_of_a_world",
+   "seconds": 2.007,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_wave_in_a_corner",
+   "seconds": 0.291,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_waves_in_a_channel",
+   "seconds": 0.232,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Waves in a channel, rms with the phase",
+     "exact modes of the channel",
+     0.41958030596660345,
+     0.45,
+     "of the wave"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_reflection::test_ship_between_two_walls",
+   "seconds": 0.475,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_table_of_the_coastal_engineering_manual",
+   "seconds": 0.694,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Waves on a beach: direction",
+     "table II-3-1, Coastal Engineering Manual",
+     0.17468689723051511,
+     0.7,
+     "deg"
+    ],
+    [
+     "Waves on a beach: height",
+     "table II-3-1, Coastal Engineering Manual",
+     0.015739683539574,
+     0.025,
+     "of the wave height"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_law_of_snell_on_a_slanting_coast[0.0]",
+   "seconds": 1.005,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_law_of_snell_on_a_slanting_coast[25.0]",
+   "seconds": 1.389,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_law_of_snell_on_a_slanting_coast[60.0]",
+   "seconds": 1.403,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_round_shoal_against_the_exact_rays",
+   "seconds": 1.059,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Waves on a round shoal: phase",
+     "exact rays, logarithmic spirals",
+     0.0012369530953435515,
+     0.12,
+     "rad"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_headland_gathers_the_waves_and_a_bay_spreads_them",
+   "seconds": 6.578,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_flow_belongs_to_the_surface",
+   "seconds": 1.984,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_deep_water_does_not_turn_the_waves",
+   "seconds": 0.005,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_boat_feels_the_turned_waves",
+   "seconds": 45.462,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[0.0]",
+   "seconds": 0.006,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[30.0]",
+   "seconds": 0.005,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[90.0]",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_refraction::test_exactly_flat_ground_keeps_the_phase_at_the_sides[200.0]",
+   "seconds": 0.005,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rexrov2::test_thrusters_stand_as_in_the_package",
+   "seconds": 0.11,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rexrov2::test_thrust_follows_the_square_of_the_speed",
+   "seconds": 0.033,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rexrov2::test_speed_with_full_thrust_ahead",
+   "seconds": 0.03,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rexrov2::test_goes_to_a_point_in_a_current",
+   "seconds": 7.434,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_equivalent_damping_takes_the_same_energy",
+   "seconds": 0.005,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Equivalent roll damping, regular roll",
+     "energy lost in one period",
+     2.220446049250313e-16,
+     1e-06,
+     ""
+    ],
+    [
+     "Equivalent roll damping, irregular roll",
+     "mean over a normal distribution",
+     8.124612094206896e-13,
+     1e-06,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_edge_of_the_safe_region_is_the_exact_one",
+   "seconds": 0.134,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Edge of the safe region",
+     "tanh, the exact solution for GZ = x - x^3",
+     1.945632032537735e-06,
+     1e-05,
+     ""
+    ],
+    [
+     "Edge of the safe region in a steady wind",
+     "exact solution for GZ = x - x^3",
+     3.468981486953737e-06,
+     0.0001,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_melnikov_function",
+   "seconds": 0.055,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Critical wave of Melnikov",
+     "closed form for GZ = x - x^3",
+     7.841806438757537e-06,
+     0.0001,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_area_of_the_safe_region_in_calm_water",
+   "seconds": 5.526,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Area of the safe region in calm water",
+     "4 sqrt(2) / 3, the exact one",
+     0.0006673125367473443,
+     0.02,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_safe_region_breaks_up_beyond_the_critical_wave",
+   "seconds": 5.069,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_decay_test_gives_back_the_damping",
+   "seconds": 3.735,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_vehicle_file_and_decay_test_in_the_simulator_agree[survey_boat-damping0]",
+   "seconds": 2.284,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Damping that a roll test in the simulator finds",
+     "damping in the file of the boat",
+     0.00852924988303183,
+     0.12,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_vehicle_file_and_decay_test_in_the_simulator_agree[supply_vessel-damping1]",
+   "seconds": 4.647,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Damping that a roll test in the simulator finds",
+     "damping in the file of the boat",
+     0.0737911752160274,
+     0.12,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_vehicle_file_and_decay_test_in_the_simulator_agree[otter-damping2]",
+   "seconds": 1.983,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Damping that a roll test in the simulator finds",
+     "damping in the file of the boat",
+     0.00659051101874919,
+     0.12,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_vehicle_file_and_decay_test_in_the_simulator_agree[container_ship-damping3]",
+   "seconds": 8.794,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Damping that a roll test in the simulator finds",
+     "damping in the file of the boat",
+     0.017669980074605962,
+     0.12,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_roll_in_waves_is_the_same_in_the_simulator[survey_boat-1.0]",
+   "seconds": 5.995,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Roll in regular waves from the side",
+     "the roll equation alone",
+     0.0010991991299331705,
+     0.05,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_roll_in_waves_is_the_same_in_the_simulator[supply_vessel-0.85]",
+   "seconds": 5.497,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Roll in regular waves from the side",
+     "the roll equation alone",
+     0.03199696867749813,
+     0.05,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_roll_in_waves_is_the_same_in_the_simulator[supply_vessel-1.3]",
+   "seconds": 6.206,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Roll in regular waves from the side",
+     "the roll equation alone",
+     0.010651877241634411,
+     0.05,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_roll_in_waves_is_the_same_in_the_simulator[otter-1.3]",
+   "seconds": 8.143,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Roll in regular waves from the side",
+     "the roll equation alone",
+     0.005242350571851517,
+     0.05,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_buoyancy_does_not_push_a_heeled_boat_sideways[survey_boat]",
+   "seconds": 0.256,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_buoyancy_does_not_push_a_heeled_boat_sideways[supply_vessel]",
+   "seconds": 0.04,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_buoyancy_does_not_push_a_heeled_boat_sideways[otter]",
+   "seconds": 0.064,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_boat_without_damping_keeps_its_energy[survey_boat-1.4]",
+   "seconds": 4.359,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of a boat that rolls and heaves without damping",
+     "its energy at the start",
+     1.0043464286679793e-05,
+     0.0001,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_boat_without_damping_keeps_its_energy[supply_vessel-10.2]",
+   "seconds": 4.754,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of a boat that rolls and heaves without damping",
+     "its energy at the start",
+     9.302485525441995e-06,
+     0.0001,
+     ""
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_roll::test_entries_and_messages",
+   "seconds": 4.043,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_noise",
+   "seconds": 0.05,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_one_run[0]",
+   "seconds": 34.629,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with sensor noise, runs of 120 and 180 s",
+     "our Simulink model",
+     1.134452531914576e-10,
+     1e-06,
+     "m, m/s, rad"
+    ],
+    [
+     "ROV with sensor noise: rms error of each axis",
+     "table of the study",
+     2.8403945862010005e-11,
+     1e-05,
+     "m, deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_one_run[1]",
+   "seconds": 21.779,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with sensor noise, runs of 120 and 180 s",
+     "our Simulink model",
+     3.963119565852935e-08,
+     1e-06,
+     "m, m/s, rad"
+    ],
+    [
+     "ROV with sensor noise: rms error of each axis",
+     "table of the study",
+     2.3712306229661806e-08,
+     1e-05,
+     "m, deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_one_run[2]",
+   "seconds": 33.687,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with sensor noise, runs of 120 and 180 s",
+     "our Simulink model",
+     5.402340901017322e-13,
+     1e-06,
+     "m, m/s, rad"
+    ],
+    [
+     "ROV with sensor noise: rms error of each axis",
+     "table of the study",
+     5.98514293681518e-14,
+     1e-05,
+     "m, deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_one_run[3]",
+   "seconds": 28.974,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "ROV with sensor noise, runs of 120 and 180 s",
+     "our Simulink model",
+     1.7763568394002505e-15,
+     1e-06,
+     "m, m/s, rad"
+    ],
+    [
+     "ROV with sensor noise: rms error of each axis",
+     "table of the study",
+     1.5543122344752192e-15,
+     1e-05,
+     "m, deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_with_own_sensors",
+   "seconds": 36.754,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_paths_begin_at_the_vehicle[survey]",
+   "seconds": 1.456,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_paths_begin_at_the_vehicle[figure_eight]",
+   "seconds": 0.293,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_paths_begin_at_the_vehicle[inspection_loop]",
+   "seconds": 0.244,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_rovstudy::test_paths_begin_at_the_vehicle[maneuvers]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_heave_and_pitch_like_shipx[0-ship0-0.12-0.13]",
+   "seconds": 0.331,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: heave in waves of 1.5 ship lengths and more",
+     "ShipX tables in MSS",
+     0.03970025120768995,
+     0.12,
+     "of the wave height"
+    ],
+    [
+     "Container ship: pitch in the same waves",
+     "ShipX tables in MSS",
+     0.11235714049531823,
+     0.13,
+     "of the wave slope"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_heave_and_pitch_like_shipx[0-ship1-0.21-0.29]",
+   "seconds": 0.349,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Supply vessel: heave in waves of 1.5 ship lengths and more",
+     "ShipX tables in MSS",
+     0.15895136613864747,
+     0.21,
+     "of the wave height"
+    ],
+    [
+     "Supply vessel: pitch in the same waves",
+     "ShipX tables in MSS",
+     0.2766428455995871,
+     0.29,
+     "of the wave slope"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_heave_and_pitch_like_shipx[90-ship0-0.12-0.13]",
+   "seconds": 0.148,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: heave in waves of 1.5 ship lengths and more",
+     "ShipX tables in MSS",
+     0.112435008468048,
+     0.12,
+     "of the wave height"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_heave_and_pitch_like_shipx[90-ship1-0.21-0.29]",
+   "seconds": 0.138,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Supply vessel: heave in waves of 1.5 ship lengths and more",
+     "ShipX tables in MSS",
+     0.17087853233046682,
+     0.21,
+     "of the wave height"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_heave_and_pitch_like_shipx[180-ship0-0.12-0.13]",
+   "seconds": 0.1,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: heave in waves of 1.5 ship lengths and more",
+     "ShipX tables in MSS",
+     0.06723955602781542,
+     0.12,
+     "of the wave height"
+    ],
+    [
+     "Container ship: pitch in the same waves",
+     "ShipX tables in MSS",
+     0.04834894151607824,
+     0.13,
+     "of the wave slope"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_heave_and_pitch_like_shipx[180-ship1-0.21-0.29]",
+   "seconds": 0.13,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Supply vessel: heave in waves of 1.5 ship lengths and more",
+     "ShipX tables in MSS",
+     0.2060769018106619,
+     0.21,
+     "of the wave height"
+    ],
+    [
+     "Supply vessel: pitch in the same waves",
+     "ShipX tables in MSS",
+     0.2266732028743307,
+     0.29,
+     "of the wave slope"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_a_hull_in_very_long_waves_moves_like_the_water[supply_vessel]",
+   "seconds": 0.255,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_a_hull_in_very_long_waves_moves_like_the_water[survey_boat]",
+   "seconds": 0.257,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ship_motions::test_a_hull_in_very_long_waves_moves_like_the_water[otter]",
+   "seconds": 0.533,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ships_against_matlab::test_supply_vessel",
+   "seconds": 0.19,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Supply vessel: acceleration at 200 random states",
+     "osv.m of MSS, November 2025",
+     6.3352101342672995e-15,
+     1e-09,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ships_against_matlab::test_supply_vessel_turn",
+   "seconds": 34.077,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ships_against_matlab::test_container_ship",
+   "seconds": 0.161,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Container ship: acceleration at 200 random states",
+     "container.m of MSS",
+     2.9256517998163534e-14,
+     1e-09,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_ships_against_matlab::test_added_mass_estimate",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_ships_against_matlab::test_long_waves_carry_the_hull_and_short_waves_cancel",
+   "seconds": 0.007,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_box_like_the_wall_sided_formula",
+   "seconds": 0.007,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Righting arm of a box, 0 to 21.8 degrees",
+     "wall-sided formula",
+     1.9454660105111543e-11,
+     1e-09,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_box_on_its_side_and_upside_down",
+   "seconds": 0.029,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_two_boxes_like_the_wall_sided_formula",
+   "seconds": 0.005,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Righting arm of two boxes, 0 to 13 degrees",
+     "wall-sided formula",
+     3.28920224390572e-12,
+     1e-09,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_ship_hull_like_a_sum_over_small_cells",
+   "seconds": 0.563,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Righting arm of a ship hull at 10, 30, 50 and 80 degrees",
+     "sum over 4 million cells",
+     0.0021378599008556876,
+     0.02,
+     "m"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_hull_has_the_numbers_of_the_vehicle",
+   "seconds": 0.005,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_vehicles[otter-67.0]",
+   "seconds": 0.268,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_vehicles[survey_boat-99.8]",
+   "seconds": 0.228,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_vehicles[supply_vessel-54.2]",
+   "seconds": 0.257,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_vehicles[container_ship-56.7]",
+   "seconds": 0.226,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_boat_heels_until_the_arm_is_large_enough",
+   "seconds": 1.704,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_stability::test_boat_capsizes_under_a_larger_moment_and_the_linear_model_does_not",
+   "seconds": 2.562,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_gap_between_hulls",
+   "seconds": 0.03,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_two_failed_members_are_counted_apart",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_auvs_pass_a_failed_one_and_wait_at_the_end",
+   "seconds": 23.077,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_free_boat_takes_a_lane_from_one_that_is_far_away",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_free_member_does_not_wait_at_the_end_of_a_lane",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_a_boat_that_gives_way_keeps_its_place",
+   "seconds": 15.677,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_runs_differ_and_are_repeatable",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_small_swarm_does_its_work",
+   "seconds": 70.916,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_swarmtest::test_contacts_of_the_simulator_count",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_thruster_failure_is_found_and_no_other",
+   "seconds": 19.826,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_healthy_rov_gives_no_alarm_and_the_right_current",
+   "seconds": 18.729,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_strong_current_is_not_a_fault[0.5-315-points0]",
+   "seconds": 6.515,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_strong_current_is_not_a_fault[0.5-250-points1]",
+   "seconds": 7.661,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_strong_current_is_not_a_fault[0.35-60-points2]",
+   "seconds": 6.734,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_strong_current_is_not_a_fault[0.6-135-points3]",
+   "seconds": 7.561,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_path_following[otter-start0-points0-4.0]",
+   "seconds": 58.656,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_path_following[remus100-start1-points1-9.0]",
+   "seconds": 27.086,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_same_seed_gives_the_same_run",
+   "seconds": 2.388,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_lost_dvl_is_not_a_fault[1]",
+   "seconds": 30.665,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_lost_dvl_is_not_a_fault[2]",
+   "seconds": 25.648,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_dvl_dropout_increases_the_drift",
+   "seconds": 13.371,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_mistakes_in_a_scenario_are_reported",
+   "seconds": 0.456,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[0]",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[1]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[2]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[3]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[4]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[5]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[6]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[7]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[8]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[9]",
+   "seconds": 0.405,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[10]",
+   "seconds": 0.077,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[11]",
+   "seconds": 0.529,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[12]",
+   "seconds": 0.089,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[13]",
+   "seconds": 0.105,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[14]",
+   "seconds": 0.087,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[15]",
+   "seconds": 0.11,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[16]",
+   "seconds": 0.094,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_typing_errors_give_a_clear_message[17]",
+   "seconds": 0.496,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_viewer_file_is_complete",
+   "seconds": 2.74,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_acoustic_channel",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_geometry",
+   "seconds": 0.027,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_system::test_nested_seeds_give_the_numbers_of_a_flat_list",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_tether::test_heavy_cable_like_the_catenary",
+   "seconds": 2.415,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Cable between two points: sag of 20 m",
+     "catenary",
+     0.012702432108874007,
+     0.03,
+     "m"
+    ],
+    [
+     "Cable between two points: force at its end",
+     "catenary",
+     0.000611587113455179,
+     0.005,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_tether::test_towed_cable_like_the_critical_angle",
+   "seconds": 3.566,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Towed cable: angle to the stream",
+     "balance of weight and drag",
+     2.4986341884414287e-09,
+     0.05,
+     "deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_tether::test_tight_cable_stops_the_rov_and_pulls_the_boat",
+   "seconds": 13.231,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_tether::test_weak_cable_breaks_and_pulls_no_more",
+   "seconds": 12.047,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_tether::test_cable_across_a_stream",
+   "seconds": 0.942,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Cable across a stream of 0.5 m/s: tension",
+     "exact solution without weight",
+     0.003752680558521737,
+     0.01,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_tether::test_current_on_the_cable_pulls_the_rov",
+   "seconds": 11.345,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_tether::test_cable_lies_on_the_seabed",
+   "seconds": 7.05,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_tether::test_mistakes_are_reported",
+   "seconds": 0.598,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_turbine::test_pitch_and_power_above_the_rated_wind",
+   "seconds": 5.462,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Pitch of the blades at 12 to 25 m/s, NREL 5-MW turbine",
+     "report of NREL",
+     0.27569042298786783,
+     0.4,
+     "deg"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_turbine::test_force_in_the_shaft",
+   "seconds": 4.065,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Force in the shaft at 5 to 25 m/s, NREL 5-MW turbine",
+     "report of NREL, read from the graph",
+     4.592649877188892,
+     6.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_turbine::test_best_power_coefficient",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Largest power coefficient, NREL 5-MW turbine",
+     "report of NREL",
+     1.8856466213498013,
+     3.0,
+     "%"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_turbine::test_below_the_rated_wind_the_rotor_keeps_its_best_speed_ratio",
+   "seconds": 0.362,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_turbine::test_turbine_stops_when_the_scenario_says_so",
+   "seconds": 1.114,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_turbine::test_thrust_leans_the_platform_away_from_the_wind",
+   "seconds": 1.302,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_turbine::test_blades_turn_with_the_clock_for_someone_who_looks_along_the_wind",
+   "seconds": 0.68,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_turbine::test_drawn_blades_are_where_the_sensors_find_them",
+   "seconds": 0.021,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_wake_angle",
+   "seconds": 0.024,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_wave_energy_equals_the_resistance_of_michell[0.25]",
+   "seconds": 0.048,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of the ship waves before the scaling",
+     "wave resistance integral of Michell",
+     2.0952347989044995e-05,
+     0.01,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_wave_energy_equals_the_resistance_of_michell[0.32]",
+   "seconds": 0.047,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of the ship waves before the scaling",
+     "wave resistance integral of Michell",
+     4.953758549275378e-05,
+     0.01,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_wave_energy_equals_the_resistance_of_michell[0.45]",
+   "seconds": 0.043,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Energy of the ship waves before the scaling",
+     "wave resistance integral of Michell",
+     0.00010744289139386076,
+     0.01,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_waves_against_the_full_integral[9.0-60.0-83.0-88.0-5.0]",
+   "seconds": 0.406,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Ship waves beside the track, rms",
+     "direct integration of the wave integral",
+     0.16245668863795645,
+     0.2,
+     "of the rms wave"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_waves_against_the_full_integral[6.0-inf-83.0-88.0-5.0]",
+   "seconds": 0.357,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Ship waves beside the track, rms",
+     "direct integration of the wave integral",
+     0.1255288451208325,
+     0.2,
+     "of the rms wave"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_waves_against_the_full_integral[5.0-inf-12.0-1.2-0.8]",
+   "seconds": 0.386,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Ship waves beside the track, rms",
+     "direct integration of the wave integral",
+     0.11879159464665535,
+     0.2,
+     "of the rms wave"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_waves_against_the_full_integral[5.0-4.0-12.0-1.2-0.8]",
+   "seconds": 0.398,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Ship waves beside the track, rms",
+     "direct integration of the wave integral",
+     0.11623391602589378,
+     0.2,
+     "of the rms wave"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_height_formula_against_the_printed_example",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Height of the waves of a container ship",
+     "printed example, ERDC/CHL CHETN-IX-46",
+     0.09321499648425613,
+     0.25,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[supply_vessel-3.0]",
+   "seconds": 0.198,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[supply_vessel-5.0]",
+   "seconds": 0.267,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-4.5]",
+   "seconds": 0.199,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-7.0]",
+   "seconds": 0.425,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[container_ship-11.0]",
+   "seconds": 0.213,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[survey_boat-2.0]",
+   "seconds": 0.402,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[survey_boat-3.0]",
+   "seconds": 0.26,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_are_not_higher_than_measured[otter-2.0]",
+   "seconds": 0.615,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[otter]",
+   "seconds": 0.129,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[survey_boat]",
+   "seconds": 0.568,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[supply_vessel]",
+   "seconds": 0.268,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[container_ship]",
+   "seconds": 0.25,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[remus100]",
+   "seconds": 0.077,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_every_vehicle_makes_waves[bluerov2_heavy]",
+   "seconds": 0.138,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_bow_wave_lifts_the_boat_beside_the_ship",
+   "seconds": 0.06,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_velocity_of_the_waves_belongs_to_their_surface",
+   "seconds": 0.613,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_flow_around_a_hull_conserves_water",
+   "seconds": 0.19,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_wall_pulls_a_moving_hull",
+   "seconds": 0.211,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_squat_and_critical_speed",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_bow_wave",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_shake_other_vehicles[otter-at0]",
+   "seconds": 31.696,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_shake_other_vehicles[survey_boat-at1]",
+   "seconds": 30.926,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_ship_waves_shake_other_vehicles[bluerov2_heavy-at2]",
+   "seconds": 24.829,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_two_ships_attract_each_other",
+   "seconds": 1.352,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_slam_only_when_the_bow_falls_into_the_water",
+   "seconds": 1.131,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_pattern_does_not_jump_when_the_speed_changes[inf]",
+   "seconds": 0.139,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_pattern_does_not_jump_when_the_speed_changes[12.0]",
+   "seconds": 0.188,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_same_seed_same_result",
+   "seconds": 6.482,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wake::test_narrow_channel_scenario",
+   "seconds": 15.531,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_density_of_unesco",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Density of sea water",
+     "UNESCO Technical Paper 44",
+     4.810772225027904e-09,
+     1e-07,
+     "kg/m3"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_sound_speed_of_unesco",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Speed of sound in sea water",
+     "UNESCO Technical Paper 44",
+     4.690036803367548e-09,
+     1e-06,
+     "m/s"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_conductivity_of_unesco",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Conductivity of sea water",
+     "UNESCO Technical Paper 44",
+     3.6947644943552405e-09,
+     1e-07,
+     "ratio"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_pressure_against_the_standard_ocean",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_absorption_against_the_full_formula[4-34-1000-7.9]",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Absorption of sound, 0.2 to 1000 kHz",
+     "Francois and Garrison (1982)",
+     0.023182940810995145,
+     0.12,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_absorption_against_the_full_formula[10-35-0-8.0]",
+   "seconds": 0.003,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Absorption of sound, 0.2 to 1000 kHz",
+     "Francois and Garrison (1982)",
+     0.0783027908777898,
+     0.12,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_absorption_against_the_full_formula[18-36-50-8.1]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Absorption of sound, 0.2 to 1000 kHz",
+     "Francois and Garrison (1982)",
+     0.06312356683146025,
+     0.12,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_absorption_against_the_full_formula[25-38-20-8.2]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Absorption of sound, 0.2 to 1000 kHz",
+     "Francois and Garrison (1982)",
+     0.07642094253197995,
+     0.12,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_absorption_against_the_full_formula[6-30-100-7.9]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Absorption of sound, 0.2 to 1000 kHz",
+     "Francois and Garrison (1982)",
+     0.058746448479154445,
+     0.12,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_water_column",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_magnetic_model_with_official_values",
+   "seconds": 0.095,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Magnetic field of the earth, 100 places",
+     "test values of the World Magnetic Model 2025",
+     0.0007182205699791666,
+     0.001,
+     "nT"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_dipole",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_battery_against_its_own_paper",
+   "seconds": 0.106,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_battery_energy_and_charging",
+   "seconds": 0.054,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_water::test_power_of_a_propeller",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_waves_grow_with_the_wind",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_limits_of_the_growth",
+   "seconds": 0.017,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_scenario_entry_with_a_fetch",
+   "seconds": 0.102,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_statistics_of_the_sea",
+   "seconds": 0.566,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_wind_profile_and_gusts",
+   "seconds": 0.842,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_part_of_the_wave_that_is_thrown_back",
+   "seconds": 0.175,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_drift_formula_against_four_ships",
+   "seconds": 0.079,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Slow push of the waves from the side, four ships",
+     "ShipX and WAMIT tables in MSS",
+     0.2837076120171371,
+     0.35,
+     "relative"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_drift_follows_the_wave_groups",
+   "seconds": 0.269,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_short_waves_push_small_boats",
+   "seconds": 0.848,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_every_hull_feels_wind_and_waves[otter]",
+   "seconds": 0.112,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_every_hull_feels_wind_and_waves[survey_boat]",
+   "seconds": 0.382,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_every_hull_feels_wind_and_waves[supply_vessel]",
+   "seconds": 0.272,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_weather::test_every_hull_feels_wind_and_waves[container_ship]",
+   "seconds": 0.313,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_current_of_the_wind_follows_dnv",
+   "seconds": 0.004,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_waves_on_a_current_with_shear[8.0]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_waves_on_a_current_with_shear[30.0]",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_long_and_short_waves_feel_other_depths",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_wind_behind_a_building_against_the_wind_tunnel",
+   "seconds": 0.007,
+   "result": "passed",
+   "text": "",
+   "compare": [
+    [
+     "Wind behind a building, rms",
+     "wind tunnel, Snyder and Lawson (1994)",
+     0.10914665860486143,
+     0.12,
+     "of the free wind"
+    ]
+   ],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_length_of_the_calm_zone",
+   "seconds": 0.005,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_buildings_of_a_port",
+   "seconds": 0.105,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_a_boat_behind_a_hall_and_a_ship_beside_it",
+   "seconds": 0.479,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_wind::test_a_boat_in_the_lee_of_a_ship",
+   "seconds": 0.281,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_rays_against_exact_distances",
+   "seconds": 0.024,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_rays_agree_with_the_distance_function",
+   "seconds": 1.203,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_coast",
+   "seconds": 0.348,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_all_structures_can_be_built",
+   "seconds": 0.043,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_bridge_keeps_its_clearance[girder]",
+   "seconds": 0.012,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_bridge_keeps_its_clearance[cable_stayed]",
+   "seconds": 0.013,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_bridge_keeps_its_clearance[suspension]",
+   "seconds": 0.04,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_port_is_flat_and_dry",
+   "seconds": 0.104,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_bathymetry_file",
+   "seconds": 0.027,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_map_in_degrees[asc]",
+   "seconds": 0.067,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_map_in_degrees[tif]",
+   "seconds": 0.097,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_scenario_on_a_measured_map",
+   "seconds": 0.617,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_perception_sensors",
+   "seconds": 0.844,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_formation_shapes",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_acoustic_link_is_slow_and_radio_is_fast",
+   "seconds": 0.068,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_swarm_stays_together_after_a_failure[formation]",
+   "seconds": 20.219,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_swarm_stays_together_after_a_failure[flock]",
+   "seconds": 19.139,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_coverage_finishes_without_the_lost_member",
+   "seconds": 31.39,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_two_boats_avoid_each_other[courses0]",
+   "seconds": 0.525,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_two_boats_avoid_each_other[courses1]",
+   "seconds": 0.458,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_two_boats_avoid_each_other[courses2]",
+   "seconds": 0.49,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_two_boats_avoid_each_other[courses3]",
+   "seconds": 0.425,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_a_boat_does_not_slip_past_one_that_is_too_close",
+   "seconds": 0.002,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[9.0-0.0]",
+   "seconds": 0.331,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[9.0-4.0]",
+   "seconds": 0.332,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[15.0-0.0]",
+   "seconds": 0.302,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[15.0-4.0]",
+   "seconds": 0.318,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[40.0-0.0]",
+   "seconds": 0.307,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_world::test_a_boat_goes_around_one_that_lies_in_its_way[40.0-4.0]",
+   "seconds": 0.317,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "core"
+  },
+  {
+   "test": "test_node::test_axes_go_there_and_back",
+   "seconds": 0.134,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_every_topic_delivers",
+   "seconds": 31.479,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_numbers_have_the_signs_of_ros",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_tether_topics_or_the_cable_in_the_axes_of_ros",
+   "seconds": 0.001,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_frames_form_one_tree",
+   "seconds": 0.11,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_velocity_goal_path_and_course",
+   "seconds": 58.072,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_wrong_commands_are_refused_and_change_nothing",
+   "seconds": 0.188,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_actuators_stop_when_no_command_comes",
+   "seconds": 1.213,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_a_hit_stops_the_vehicle_and_stands_in_the_log",
+   "seconds": 0.73,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_a_fault_reaches_the_thruster_and_the_twin_finds_it",
+   "seconds": 44.037,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_pause_and_reset",
+   "seconds": 0.505,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_rviz_settings_have_every_vehicle",
+   "seconds": 0.154,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_node::test_the_program_keeps_the_time",
+   "seconds": 8.801,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "test_platforms::test_a_floating_wind_turbine_with_its_lines",
+   "seconds": 3.262,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  },
+  {
+   "test": "check_gazebo.sh::the scene fleet loads and a camera sends a picture",
+   "seconds": 20.013120412826538,
+   "result": "passed",
+   "text": "",
+   "compare": [],
+   "part": "ros"
+  }
+ ]
+}

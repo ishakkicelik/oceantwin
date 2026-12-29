@@ -1,0 +1,42 @@
+name: big_swarm
+description: >
+  37 vehicles at once. Twelve survey boats share a search area by radio, 24 micro AUVs swim below them with an acoustic link, and their ship
+  waits at the side. Three boats and four AUVs fail on the way.
+duration: 330
+dt: 0.04
+seed: 11
+ocean:
+  seabed_depth: 16
+  current: {speed: 0.2, direction_to: 40}
+  waves: {hs: 0.7, tp: 4.5, direction_from: 300}
+  wind: {speed: 7, direction_from: 300, gust: 1}
+  surface_effects: true
+  visibility: 25
+world:
+  relief: 1.5
+vehicles:
+  - name: mother_ship
+    model: supply_vessel
+    start: [-110, 170, 0]
+    heading: 300
+    mission: {type: hold}
+swarms:
+  - name: boat
+    model: survey_boat
+    count: 12
+    start: [-20, 165, 0]
+    formation: {shape: line, spacing: 14}
+    behavior: coverage
+    link: {type: radio}
+    mission: {type: survey, corner: [0, 0], length: 400, width: 330, spacing: 15, depth: 0, speed: 2.2}
+    failures: [{member: 2, time: 70}, {member: 7, time: 120}, {member: 10, time: 170}]
+  - name: auv
+    model: micro_auv
+    count: 24
+    start: [0, 60, 7]
+    formation: {shape: school, spacing: 6}
+    behavior: formation
+    link: {type: acoustic}
+    mission: {type: follow, points: [[180, 60, 7], [220, 180, 8.5], [60, 230, 7]], speed: 1.0}
+    failures: [{member: 4, time: 80}, {member: 9, time: 130}, {member: 15, time: 180}, {member: 20, time: 230}]
+view: {sun: 28, sun_from: 230, clouds: 0.35}

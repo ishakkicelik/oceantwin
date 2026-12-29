@@ -1,0 +1,23 @@
+# The measured map and the usual sea of July come with the place. See oceantwin_core/places.py.
+name: monterey_canyon
+description: A REMUS 100 crosses the Monterey Canyon at 40 m depth. Over the canyon the DVL loses the bottom, so a boat gives it the position with a USBL.
+place: monterey_canyon
+time: july
+duration: 900
+seed: 2
+view: {focus: auv, sun: 45, sun_from: 200, clouds: 0.3}
+vehicles:
+  - name: auv
+    model: remus100
+    start: [300, -300, 40]
+    heading: 180
+    navigation: sensors
+    twin: true
+    sensors: {multibeam: {}, altimeter: {max_range: 250}, usbl: {reference: boat, max_range: 1500}}
+    mission: {type: follow, points: [[300, -300, 40], [-900, -300, 40], [-600, 600, 40]]}
+  - name: boat
+    model: otter
+    start: [0, -200, 0]
+    heading: 180
+    sensors: {multibeam: {}}
+    mission: {type: follow, points: [[0, -200, 0], [-650, -200, 0], [-650, 300, 0]]}

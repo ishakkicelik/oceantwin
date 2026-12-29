@@ -1,0 +1,56 @@
+# LAUV Marie, a light AUV of 2.15 m of the type LAUV (OceanScan-MST) at NTNU in Trondheim.
+# Hull: lauvMarie.m of the Marine Systems Simulator, December 2026 (T. I. Fossen, MIT License). Fossen computed the added mass with
+# the program Capytaine from the bare hull. Its file has no propeller and no fins, they are added here:
+# Fins: size and lift of the LAUV of 1.08 m in lauv_gazebo (Apache License 2.0), which has the same hull diameter. That file takes them
+# from A. Sousa et al., IFAC Proceedings Volumes 45(5), 2012, and J. E. da Silva et al., MMAR 2007.
+# Propeller, assumed: the curves of the REMUS 100, with the shaft speed that gives the 2.5 m/s of the data page of NTNU.
+# The model has not been validated against measurements on this vehicle.
+name: lauv_marie
+type: auv
+size: [2.15, 0.15, 0.15]
+mass: 34.0
+gyration_radii: [0.053, 0.6218, 0.6218]
+gravity: 9.81
+rho: 1025.0
+center_of_gravity: [0.0, 0.0, 0.0]
+center_of_buoyancy: [0.0, 0.0, -0.01]
+added_mass:
+  - [0.6613, 0.0, 0.0023, 0.0, 0.0003, 0.0]
+  - [0.0, 33.9537, 0.0, 0.3395, 0.0, 0.0003]
+  - [0.0023, 0.0, 33.9827, 0.0, -0.0002, 0.0]
+  - [0.0, 0.3395, 0.0, 0.0034, 0.0, 0.0004]
+  - [0.0003, 0.0, -0.0002, 0.0, 9.7685, 0.0]
+  - [0.0, 0.0003, 0.0, 0.0004, 0.0, 9.7668]
+linear_damping: [0.6932, 13.5907, 13.5965, 0.2299, 3.5006, 4.5825]
+damping_growth: [5.0, 5.0, 0.0]    # s/rad, the damping of roll and pitch grows with the turn rate, as in lauvMarie.m
+drag_coefficient: 0.42             # as in lauvMarie.m, Allen et al. (2000)
+propeller:
+  diameter: 0.14
+  thrust_deduction: 0.1
+  wake: 0.056
+  kt: [0.4566, 0.1798]
+  kq: [0.0700, 0.0312]
+  max_advance_ratio: 0.6632
+  max_rpm: 1325.0
+  roll_moment_factor: 0.1
+  time_constant: 1.0
+fins:
+  area: 0.0128                     # m^2, two fins of 0.0064 m^2 for each direction
+  rudder_lift: 3.0                 # per rad
+  stern_lift: 3.0
+  lever: 0.94                      # m, assumed: as far from the tail as on the shorter LAUV
+  max_angle_deg: 20.0              # assumed
+  time_constant: 0.2
+control:
+  yaw_gain: 0.9                    # 1/m, steady turn rate per rudder angle and speed, from the model
+  yaw_time_constant: 3.0           # m, time constant times speed, from the model
+  max_yaw_rate: 0.12               # rad/s, about 5 deg of rudder at 1.5 m/s
+  yaw_bandwidth: 0.5
+  pitch_bandwidth: 0.8
+  pitch_damping: 0.8
+  max_pitch_deg: 25.0
+  depth_lookahead: 10.0
+  lookahead: 12.0
+  acceptance_radius: 5.0
+  cruise_speed: 1.5
+  loiter_radius: 25.0

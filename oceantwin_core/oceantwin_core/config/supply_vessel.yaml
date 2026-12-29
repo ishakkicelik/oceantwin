@@ -1,0 +1,53 @@
+# Offshore supply vessel of 83 m with two bow tunnel thrusters and two stern azimuth thrusters.
+# Model and parameters: osv.m of the Marine Systems Simulator, November 2025 (T. I. Fossen, MIT License).
+name: supply_vessel
+type: ship
+size: [83.0, 18.0, 9.0]
+entrance_length: 28.6                # m from the stem to the full width of the waterline, from our 3-D model
+draft: 5.0
+depth: 8.0                           # keel to the work deck of our 3-D model, for the stability at large angles
+midship_coefficient: 0.95            # assumed, usual for such a hull
+gravity: 9.81
+rho: 1025.0
+block_coefficient: 0.65
+waterplane_coefficient: 0.8
+center_of_gravity: [-4.5, 0.0, -1.2]
+center_of_flotation: -0.5
+gyration_radii: [6.3, 20.75, 20.75]
+added_mass:                        # from potential theory for a similar supply vessel
+  - [0.6e+6, 0, 0, 0, 0, 0]
+  - [0, 2.0e+6, 0, 3.1e+6, 0, -9.1e+6]
+  - [0, 0, 8.3e+6, 0, 90.7e+6, 0]
+  - [0, 3.1e+6, 0, 74.8e+6, 0, -112.7e+6]
+  - [0, 0, 90.7e+6, 0, 3987.5e+6, 0]
+  - [0, -9.1e+6, 0, -112.7e+6, 0, 1241.6e+6]
+time_constants: [100.0, 100.0, 1.0]  # surge, sway and yaw in s
+damping_ratios: [0.2, 0.15, 0.3]     # heave, roll and pitch
+max_speed: 7.7                       # m/s at full thrust of the azimuth thrusters
+thrusters:
+  - {name: bow_1, type: tunnel, position: [37.0, 0.0], max_thrust: 300.0e+3, max_rpm: 140}
+  - {name: bow_2, type: tunnel, position: [35.0, 0.0], max_thrust: 300.0e+3, max_rpm: 140}
+  - {name: stern_starboard, type: azimuth, position: [-41.5, 7.0], max_thrust: 420.0e+3, max_rpm: 150}
+  - {name: stern_port, type: azimuth, position: [-41.5, -7.0], max_thrust: 655.0e+3, max_rpm: 200}
+thruster_time_constant: 1.0          # assumed
+azimuth_rate_deg: 12.0               # assumed
+noise: {class: other}  # class for the noise under water, see noise.py. Supply vessels are not a class of their own there
+windage: {shape: supply_vessel, frontal_area: 381.0, lateral_area: 890.0, height: 7.3, offset: 9.9}  # outline of our 3-D model
+icing_surfaces:                      # where spray freezes, see icing.py: height above the water, area, x and length. Measured on our 3-D model
+  above: [[5.1, 1171, -6.3, 82], [20.8, 299, 17.2, 18]]
+  side: [[5.7, 769, 9.1, 77], [18.5, 111, 16.8, 17]]
+wave_drift: supply                    # table of MSS for a similar ship of 82.8 m
+deck:                                # work deck of our 3-D model, see deck.py. x, half width and height above the waterline
+  - stations: [[-41.5, 9.05, 3.0], [8.3, 9.05, 3.0]]
+    bulwark: 1.4
+    ports: 3.9                       # m^2 for each side, the minimum of the Load Line Convention, regulation 24, for 49.8 m
+    port_height: 0.5
+    bow: 100.0                       # front of the deckhouse. The stern is open
+control:
+  yaw_bandwidth: 0.3                 # rad/s, SIMosv.m
+  speed_bandwidth: 0.1
+  position_bandwidth: 0.1
+  max_yaw_rate: 0.006                # the model has strong yaw damping (1 s), full thrust gives 0.01
+  lookahead: 150.0
+  acceptance_radius: 40.0
+  cruise_speed: 2.5                 # osv.m is made for positioning. It does not keep a straight course above 3 m/s

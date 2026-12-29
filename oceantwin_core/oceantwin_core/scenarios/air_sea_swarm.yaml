@@ -1,0 +1,27 @@
+name: air_sea_swarm
+description: >
+  Two swarms on the same route: four boats on the water and six drones above them. Every swarm holds its formation with its own radio.
+duration: 150
+dt: 0.02
+seed: 3
+ocean:
+  seabed_depth: 25
+  current: {speed: 0.3, direction_to: 20}
+  waves: {hs: 0.5, tp: 4.0, direction_from: 250, spreading: 4}
+  wind: {speed: 6, direction_from: 250, gust: natural}
+swarms:
+  - name: boat
+    model: survey_boat
+    count: 4
+    start: [0, 0, 0]
+    formation: {shape: wedge, spacing: 9}
+    link: {type: radio}
+    mission: {type: follow, points: [[110, 0, 0], [110, 90, 0]], speed: 1.8}
+  - name: drone
+    model: x500
+    count: 6
+    start: [0, 0, -12]
+    formation: {shape: wedge, spacing: 7}
+    link: {type: radio}
+    mission: {type: follow, points: [[110, 0, -12], [110, 90, -18]], speed: 1.8}
+view: {focus: drone_01}

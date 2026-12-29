@@ -1,0 +1,16 @@
+title: OceanTwin
+subtitle: "Step by step: a short guide from the installation to your own test"
+author: İsmail Hakkı Çelik
+year: 2026
+keywords: OceanTwin, guide, installation, scenario, wind turbine, mooring, icebreaker, ROS 2, Gazebo, ArduPilot
+imprint: |
+  **OceanTwin. Step by step: a short guide from the installation to your own test.** © 2026 İsmail Hakkı Çelik, license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+  The program: [github.com/ishakkicelik/oceantwin](https://github.com/ishakkicelik/oceantwin). All files of this guide are in its folder `book/examples/guide`.
+
+  The guide describes version 0.1.0 of the program as it was in December 2026. We tried the commands on Windows 11 and on Ubuntu 24.04 inside WSL 2, except those that download packages in sections 1.2 and 10.1. The times were measured on a laptop with an Intel i7-14650HX.
+
+  The physics, with all formulas and sources, is in the book *OceanTwin: A digital twin of the sea and its vehicles*, DOI [10.5281/zenodo.25706568](https://doi.org/10.5281/zenodo.25706568). The maps in the program are not charts. Do not use them for navigation.
+front: [contents]
+parts:
+  - chapters: [install, look, sea, harbor, vehicles, offshore, cold, code, swarm, connect, errors]

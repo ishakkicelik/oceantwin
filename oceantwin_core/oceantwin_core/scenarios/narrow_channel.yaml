@@ -1,0 +1,45 @@
+name: narrow_channel
+description: >
+  A container ship and a supply vessel meet in a channel of 150 m width and 11.5 m depth. The ship squats,
+  the walls and the other ship pull at it, and its waves shake the small vehicles at the side.
+duration: 180
+seed: 4
+ocean:
+  seabed_depth: 11.5
+  visibility: 6
+  current: {speed: 0.2, direction_to: 0}
+  waves: {hs: 0.12, tp: 2.2, direction_from: 200, spreading: 4}
+  wind: {speed: 4.0, direction_from: 200, gust: 0.5}
+  surface_effects: true
+world:
+  structures:
+    - {type: quay, from: [-420, -75], to: [420, -75], width: 60, land: left}
+    - {type: quay, from: [-420, 75], to: [420, 75], width: 60, land: right}
+    - {type: lighthouse, at: [-428, -92], height: 14, house: false}
+    - {type: lighthouse, at: [-428, 92], height: 14, house: false}
+    - {type: buoy, at: [-470, -55], mark: port}
+    - {type: buoy, at: [-470, 55], mark: starboard}
+view: {focus: cargo, sun: 34, sun_from: 250, clouds: 0.35}
+vehicles:
+  - name: cargo
+    model: container_ship
+    start: [-480, -22, 0]
+    heading: 0
+    initial_speed: 4.5
+    mission: {type: follow, points: [[-480, -22, 0], [1500, -22, 0]], speed: 4.5}
+  - name: supply
+    model: supply_vessel
+    start: [310, 34, 0]
+    heading: 180
+    initial_speed: 2.5
+    mission: {type: follow, points: [[310, 34, 0], [-900, 34, 0]], speed: 2.5}
+  - name: otter
+    model: otter
+    start: [-60, 64, 0]
+    heading: 180
+    mission: {type: hold}
+  - name: rov
+    model: bluerov2_heavy
+    start: [-40, -66, 2.5]
+    heading: 270
+    mission: {type: hold}

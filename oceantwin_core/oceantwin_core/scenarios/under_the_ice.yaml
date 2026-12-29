@@ -1,0 +1,20 @@
+name: under_the_ice
+description: An AUV leaves the open water and runs below ice of 1.2 m. The waves stay behind at the edge.
+duration: 560
+seed: 4
+ocean:
+  seabed_depth: 40
+  current: {speed: 0.1, direction_to: 90, sigma: 0.01}
+  waves: {hs: 0.3, tp: 2.4, direction_from: 180, spreading: 4}   # longer or higher waves would break the ice
+  visibility: 25
+  ice:
+    areas: [[[80, -300], [900, -300], [900, 300], [80, 300]]]
+    thickness: 1.2
+    snow: 0.3
+vehicles:
+  - name: auv
+    model: remus100
+    start: [0, 0, 4]
+    navigation: sensors
+    mission: {type: follow, points: [[400, 0, 6], [400, 80, 6], [20, 80, 4]]}
+view: {focus: auv, sun: 18, sun_from: 150, clouds: 0.4}

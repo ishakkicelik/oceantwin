@@ -1,0 +1,73 @@
+# Survey USV of 9 m with a gyrostabilizer against the roll.
+# Hull and gyro: surveyUSV.m and SIMsurveyUSV.m of the Marine Systems Simulator, December 2026 (T. I. Fossen, MIT License), an example
+# hull and not a boat on the market. Fossen computed the added mass and the damping with the program Capytaine, here for a sea with a
+# peak at 3.4 rad/s, as in SIMsurveyUSV.m. The model is made for low speed.
+# The MATLAB files have no thrusters, no drag at speed and no wind. The entries marked "design" add them, they are choices.
+# Nothing has been compared with a real boat.
+name: survey_usv
+type: ship
+size: [9.0, 2.6, 2.0]
+entrance_length: 3.4                 # m from the stem to the full width of the waterline, from our 3-D model
+draft: 0.491
+depth: 1.35                          # design, keel to deck, for the stability at large angles
+mass: 5500.0
+gravity: 9.81
+rho: 1025.0
+center_of_gravity: [-0.9582, 0.0, -0.3]
+gyration_radii: [0.78, 2.25, 2.34]
+hydrodynamics:                       # about the center of gravity
+  added_mass:
+    - [282.13, 0.0, 294.24, 0.0, -1522.8, 0.0]
+    - [0.0, 1773.6, 0.0, 1310.2, 0.0, 1694.8]
+    - [294.24, 0.0, 12692.0, 0.0, -1047.4, 0.0]
+    - [0.0, 1310.2, 0.0, 2119.6, 0.0, -358.66]
+    - [-1522.8, 0.0, -1047.4, 0.0, 50859.0, 0.0]
+    - [0.0, 1694.8, 0.0, -358.66, 0.0, 12225.0]
+  damping:
+    - [1445.5, 0.0, 267.41, 0.0, -6278.3, 0.0]
+    - [0.0, 5595.1, 0.0, 3438.5, 0.0, 927.54]
+    - [267.41, 0.0, 28278.0, 0.0, -12740.0, 0.0]
+    - [0.0, 3438.5, 0.0, 5250.7, 0.0, -187.13]
+    - [-6278.3, 0.0, -12740.0, 0.0, 103450.0, 0.0]
+    - [0.0, 927.54, 0.0, -187.13, 0.0, 26463.0]
+  stiffness:
+    - [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+    - [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+    - [0.0, 0.0, 186236.0, 0.0, -47716.0, 0.0]
+    - [0.0, 0.0, 0.0, 60370.0, 0.0, 0.0]
+    - [0.0, 0.0, -47716.0, 0.0, 909560.0, 0.0]
+    - [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  quadratic_roll: 5250.7             # N m s^2, as large as the linear part, as in surveyUSV.m
+gyro:                                # SIMsurveyUSV.m, see gyro.py
+  rotor_mass: 60.0
+  rotor_radii: [0.12, 0.24]
+  rpm: 8000.0
+  inertia: 5.0
+  gravity: 80.0
+  friction: [16.0, 4.0]
+  travel_deg: 60.0
+  max_torque: 300.0
+  damping_ratio: 0.25
+  centering: 0.6
+  margin: 1.5
+damping_at_speed: clarke             # design, keeps the course at speed
+crossover_speed: 0.66                # 2 m/s of osv.m, scaled with the root of the length
+max_speed: 4.5                       # design, Froude number 0.48
+thrusters:                           # design
+  - {name: bow, type: tunnel, position: [3.2, 0.0], max_thrust: 500.0, max_rpm: 2000, depth: 0.28, radius: 0.10}
+  - {name: port, type: azimuth, position: [-4.4, -0.65], max_thrust: 1500.0, max_rpm: 1400, max_angle_deg: 35.0, depth: 0.45, radius: 0.17}
+  - {name: starboard, type: azimuth, position: [-4.4, 0.65], max_thrust: 1500.0, max_rpm: 1400, max_angle_deg: 35.0, depth: 0.45, radius: 0.17}
+thruster_time_constant: 0.3
+azimuth_rate_deg: 30.0
+windage: {frontal_area: 3.6, lateral_area: 9.5, height: 0.75, offset: 0.2}  # outline of our 3-D model
+icing_surfaces:                      # where spray freezes, see icing.py: height above the water, area, x and length. Measured on our 3-D model
+  above: [[1.15, 22.3, -0.3, 8.6]]
+  side: [[0.76, 12.5, 0.1, 8.7]]
+control:
+  yaw_bandwidth: 0.6                 # rad/s, SIMsurveyUSV.m, as the position bandwidth
+  speed_bandwidth: 0.3
+  position_bandwidth: 0.3
+  max_yaw_rate: 0.2
+  lookahead: 18.0
+  acceptance_radius: 9.0
+  cruise_speed: 2.0

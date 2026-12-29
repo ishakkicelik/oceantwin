@@ -1,0 +1,13 @@
+name: ardupilot_boat
+description: ArduPilot steers an Otter in waves and wind. See manual/ardupilot.md.
+duration: 600
+seed: 1
+ocean:
+  seabed_depth: 20
+  waves: {hs: 0.4, tp: 4, direction_from: 250}
+  wind: {speed: 6, direction_from: 270, gust: natural}
+  current: {speed: 0.2, direction_to: 60}
+vehicles:
+  - name: boat
+    model: otter
+    controller: {code: "oceantwin_core.ardupilot:ArduPilot"}

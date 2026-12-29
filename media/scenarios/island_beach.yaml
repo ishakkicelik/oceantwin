@@ -1,0 +1,18 @@
+name: island_beach
+description: Swell turns around an island and toward the beach.
+duration: 200
+seed: 3
+ocean:
+  seabed_depth: 14
+  visibility: 12
+  wind: {speed: 3, direction_from: 300}
+  waves: {hs: 1.0, tp: 8.0, direction_from: 300, spreading: 60}
+  surface_effects: true
+view: {sun: 24, sun_from: 40, clouds: 0.25}
+world:
+  coast: {line: [[-700, 60], [-300, 60], [-100, 80], [0, 160], [100, 90], [300, 60], [700, 60]], land: right, slope: 0.05, height: 30}
+  islands:
+    - {at: [-120, -180], radius: 25, slope: 0.1}
+  area: [-450, -500, 450, 300]
+vehicles:
+  - {name: boat, model: survey_boat, start: [-40, -60, 0], heading: 300, mission: {type: hold}}

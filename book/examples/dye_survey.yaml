@@ -1,0 +1,15 @@
+name: dye_survey
+duration: 420
+seed: 2
+ocean:
+  seabed_depth: 15
+  current: {speed: 0.2, direction_to: 90}
+  waves: {hs: 0.2, tp: 3, direction_from: 200}
+vehicles:
+  - name: boat
+    model: otter
+    start: [20, -60, 0]
+    heading: 0
+    sensors:
+      dye: {code: my_code.py:DyeSensor, rate: 2, source: [60, -40]}
+    mission: {type: survey, corner: [20, -30], length: 80, width: 120, spacing: 20, depth: 0, speed: 1.5}

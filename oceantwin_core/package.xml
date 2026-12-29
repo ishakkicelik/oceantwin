@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>oceantwin_core</name>
+  <version>0.1.0</version>
+  <description>Simulation, control and digital twin of ROVs, AUVs, USVs and ships in a realistic sea.</description>
+  <maintainer email="ishakkicelik@users.noreply.github.com">Ismail Hakki Celik</maintainer>
+  <license>MIT</license>
+  <url type="repository">https://github.com/ishakkicelik/oceantwin</url>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>python3-pil</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <test_depend>python3-scipy</test_depend>
+  <test_depend>python3-matplotlib</test_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

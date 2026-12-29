@@ -1,0 +1,33 @@
+    0.0  ArduPilot: Calibrating barometer
+    0.0  ArduPilot: Barometer 1 calibration complete
+    0.0  ArduPilot: Barometer 2 calibration complete
+    0.0  ArduPilot: Beginning INS calibration. Do not move vehicle
+    3.1  ArduPilot: ArduPilot Ready
+    3.1  ArduPilot: RCInput: decoding UDP (Pulses)
+    3.1  ArduPilot: AHRS: DCM active
+    5.1  ArduPilot: EKF3 IMU0 initialised
+    5.1  ArduPilot: EKF3 IMU1 initialised
+    6.7  ArduPilot: EKF3 IMU0 tilt alignment complete
+    6.7  ArduPilot: EKF3 IMU1 tilt alignment complete
+    6.8  ArduPilot: EKF3 IMU0 MAG0 initial yaw alignment complete
+    6.8  ArduPilot: EKF3 IMU1 MAG0 initial yaw alignment complete
+    6.8  ArduPilot: AHRS: EKF3 active
+   10.4  ArduPilot: GPS 1: probing for u-blox at 230400 baud
+   10.4  ArduPilot: GPS 1: detected u-blox
+   10.6  ArduPilot: Set HOME to 36.75000 -122.1000 at 0.13m
+   10.7  mode: guided
+   10.7  ArduPilot: Arm: Accels inconsistent
+   10.7  ArduPilot: Arm: Need Position Estimate
+   16.8  ArduPilot: Arm: Gyros inconsistent
+   20.6  ArduPilot: EKF3 IMU0 origin set
+   20.6  ArduPilot: EKF3 IMU1 origin set
+   20.7  ArduPilot: Field Elevation Set: 0m
+   30.1  ArduPilot: PreArm: Need Position Estimate
+   43.2  ArduPilot: EKF3 IMU0 is using GPS
+   43.2  ArduPilot: EKF3 IMU1 is using GPS
+   44.0  ArduPilot: Throttle armed
+   44.3  armed
+   75.0  60 m north, 0 m east: 2.9 m left after 31 s
+  103.9  60 m north, 50 m east: 3.0 m left after 29 s
+  137.3  0 m north, 50 m east: 2.9 m left after 33 s
+  137.3  mode: hold

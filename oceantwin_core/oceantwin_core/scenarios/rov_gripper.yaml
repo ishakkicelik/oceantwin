@@ -1,0 +1,20 @@
+name: rov_gripper
+description: A BlueROV2 Heavy with a gripper picks up an instrument from the seabed in current and swell and puts it down at another place.
+duration: 100
+seed: 4
+ocean:
+  seabed_depth: 9
+  current: {speed: 0.2, direction_to: 60, sigma: 0.02}
+  waves: {hs: 0.4, tp: 6, direction_from: 250}
+  wind: {speed: 5, direction_from: 250, gust: 1}
+objects:
+  - {name: instrument, type: cylinder, size: [0.05, 0.28], mass: 1.6, at: [3, 1.5], heading: 110, color: yellow}
+  - {name: weight, type: box, size: [0.30, 0.30, 0.15], mass: 30, at: [5.4, -1.8], color: grey}
+  - {name: buoy, type: sphere, size: 0.25, mass: 5, at: [6, 5, 0], color: red}
+vehicles:
+  - name: rov
+    model: bluerov2_heavy
+    start: [0, 0, 7]
+    gripper: {}
+    mission: {type: carry, object: instrument, to: [5, -2.6]}
+view: {focus: rov}

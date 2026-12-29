@@ -1,0 +1,43 @@
+# Micro AUV, our own design: 0.9 m long, for swarm tests.
+# No such vehicle exists yet. The hydrodynamic coefficients follow from the dimensions with the
+# formulas of remus100.m (see the class Auv). The values marked "design" are choices, and
+# the model has not been compared with a real vehicle.
+name: micro_auv
+type: auv
+size: [0.9, 0.1, 0.1]
+rho: 1025.0
+center_of_gravity: [0.0, 0.0, 0.012]   # design
+center_of_buoyancy: [0.0, 0.0, 0.0]
+roll_added_inertia: 0.3
+drag_coefficient: 0.42                 # as for the REMUS 100
+time_constants: [20.0, 20.0, 1.0]      # as in remus100.m
+damping_ratios: [0.3, 0.8]
+propeller:
+  diameter: 0.08                       # design
+  thrust_deduction: 0.1
+  wake: 0.056
+  kt: [0.4566, 0.1798]                 # curve of the REMUS 100 propeller in remus100.m
+  kq: [0.0700, 0.0312]
+  max_advance_ratio: 0.6632
+  max_rpm: 2600.0                      # design
+  roll_moment_factor: 0.1
+  time_constant: 0.3
+fins:
+  area: 0.006                          # design
+  rudder_lift: 0.5
+  stern_lift: 0.7
+  max_angle_deg: 20.0
+  time_constant: 0.08
+control:
+  yaw_bandwidth: 0.9
+  pitch_bandwidth: 1.2
+  pitch_damping: 0.8
+  max_pitch_deg: 25.0
+  depth_lookahead: 4.0
+  lookahead: 6.0
+  acceptance_radius: 3.0
+  cruise_speed: 1.0
+  yaw_gain: 0.7                        # 1/m, from turns of the model
+  yaw_time_constant: 0.9               # m, from turns of the model
+  max_yaw_rate: 0.13
+  loiter_radius: 14.0

@@ -1,0 +1,30 @@
+# A work-class ROV inspects two anchor chains of a drilling platform. The anchor of line 1 has slipped by 12 m since the chains were laid,
+# and the ROV does not know this. It follows each chain with its sonar and finds the tension from the shape.
+name: mooring_inspection
+description: An ROV follows two anchor chains of a semi-submersible drilling platform with its sonar and finds the one that has lost tension.
+duration: 620
+seed: 3
+dt: 0.025
+ocean:
+  seabed_depth: 150
+  visibility: 25
+  waves: {hs: 2.0, tp: 9.0, direction_from: 230}
+  wind: {speed: 10, direction_from: 230}
+  surface_effects: true            # foam and the push of breaking waves
+  current: {speed: 0.25, direction_to: 60}
+vehicles:
+  - name: rig
+    model: drilling_semi
+    mooring: {slipped: [{line: 1, by: 12}]}
+  - name: rov
+    model: rexrov2
+    start: [66, 62, 21]
+    heading: 225
+    navigation: sensors
+    sensors:
+      sonar: {max_range: 15, fov: 120, beams: 256}
+      usbl: {reference: rig}
+      dvl: {max_altitude: 200}         # as a DVL of 300 kHz
+    tether: {to: rig, at: [30, 36, 12], length: 260, diameter: 0.03, mass: 0.75, strength: 60000, stiffness: 5.0e+6}     # assumed: a cable that is almost neutral
+    mission: {type: inspect, of: rig, lines: [1, 2], down_to: 65, distance: 4, speed: 0.4}
+view: {focus: rov, sun: 40, sun_from: 200, clouds: 0.35, white_balance: 0.3, camera: {distance: 7.4, height: 0.9, angle: 285}}

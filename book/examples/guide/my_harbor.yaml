@@ -1,0 +1,22 @@
+name: my_harbor
+duration: 120
+seed: 2
+ocean:
+  seabed_depth: 12
+  wind: {speed: 6, direction_from: 200}
+  waves: {hs: 0.5, tp: 4, direction_from: 200}
+world:
+  coast: {line: [[60, -300], [75, 0], [60, 300]], land: left}
+  structures:
+    - {type: breakwater, points: [[80, -140], [-30, -120], [-60, -40]]}
+    - {type: quay, from: [60, -70], to: [60, 40], land: left}
+    - {type: crane, at: [72, -20], heading: 180}
+    - {type: buoy, at: [-70, 0], mark: port}
+    - {type: buoy, at: [-70, 40], mark: starboard}
+vehicles:
+  - name: boat
+    model: survey_boat
+    start: [30, -40, 0]
+    heading: 150
+    mission: {type: follow, speed: 2.0,
+              points: [[30, -40, 0], [-20, 15, 0], [-110, 20, 0]]}

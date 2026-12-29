@@ -1,0 +1,57 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  core:
+    name: core, Python ${{ matrix.python }}, ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-latest, python: '3.10'}
+          - {os: ubuntu-latest, python: '3.13'}
+          - {os: windows-latest, python: '3.12'}
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      # A normal installation, not an editable one, so that a file that is missing in the package is found
+      - run: python -m pip install "./oceantwin_core[test]" pytest-xdist
+      - run: python -m pytest -q -n auto oceantwin_core/test
+      - run: oceantwin view wreck_search --output wreck_search.html --no-browser
+      - uses: actions/upload-artifact@v4
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.13'
+        with:
+          name: wreck_search
+          path: wreck_search.html
+
+  ros:
+    name: ROS 2 Jazzy and Gazebo Harmonic
+    runs-on: ubuntu-latest
+    container: ros:jazzy
+    timeout-minutes: 60
+    env:
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+      OPENBLAS_NUM_THREADS: 1
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ws/src/oceantwin
+      - run: apt-get update && rosdep update && rosdep install --from-paths ws/src --ignore-src -y
+      - run: source /opt/ros/jazzy/setup.bash && cd ws && colcon build
+      - run: source ws/install/setup.bash && cd ws/src/oceantwin/oceantwin_ros && python3 -m pytest -q test
+      - name: Gazebo loads a scene with the two plugins
+        run: source ws/install/setup.bash && bash ws/src/oceantwin/tools/check_gazebo.sh fleet

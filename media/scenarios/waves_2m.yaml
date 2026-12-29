@@ -1,0 +1,12 @@
+name: waves_2m
+description: The survey boat in waves of 2 m from ahead.
+duration: 200
+seed: 2
+ocean:
+  seabed_depth: 60
+  wind: {speed: 10, direction_from: 0}
+  waves: {hs: 2, tp: 6.0, direction_from: 0}
+  surface_effects: true
+view: {sun: 38, sun_from: 110, clouds: 0.4}
+vehicles:
+  - {name: boat, model: survey_boat, start: [0, 0, 0], heading: 0, initial_speed: 1.5, mission: {type: follow, points: [[0, 0, 0], [900, 0, 0]], speed: 1.5}}

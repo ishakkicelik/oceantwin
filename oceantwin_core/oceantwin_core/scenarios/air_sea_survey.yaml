@@ -1,0 +1,35 @@
+name: air_sea_survey
+description: >
+  An aircraft with wings, a boat and an AUV in the same sea and wind. The aircraft looks for a lost float and tells the boat its place by radio.
+  Below them the AUV surveys the seabed.
+duration: 300
+dt: 0.02
+seed: 7
+ocean:
+  seabed_depth: 30
+  current: {speed: 0.25, direction_to: 60}
+  waves: {hs: 0.8, tp: 5.0, direction_from: 280, spreading: 4}
+  wind: {speed: 6, direction_from: 280, gust: natural}
+objects:
+  - {name: float, type: sphere, size: 0.9, mass: 110, at: [330, 150, 0]}
+vehicles:
+  - name: aircraft
+    model: skywalker_x8
+    start: [-150, -60, -90]
+    heading: 0
+    navigation: sensors
+    mission: {type: scout, look_for: [float], corner: [0, -60], length: 500, width: 320, spacing: 80, height: 90, camera: {fov_deg: [70, 50]}}
+  - name: boat
+    model: survey_usv
+    start: [0, 40, 0]
+    navigation: sensors
+    mission: {type: assist, of: aircraft, points: [[250, 40, 0]], distance: 12, speed: 3.5}
+  - name: auv
+    model: lauv_marie
+    start: [20, -80, 6]
+    mission: {type: survey, corner: [40, -80], length: 200, width: 60, spacing: 30, depth: 20}
+teams:
+  - name: search_team
+    members: [aircraft, boat]
+    link: {type: radio}
+view: {focus: aircraft}

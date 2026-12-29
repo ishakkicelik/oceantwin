@@ -1,0 +1,15 @@
+name: ice
+duration: 500
+dt: 0.04
+seed: 1
+ocean:
+  seabed_depth: 100
+  ice:
+    areas: [[[0, -300], [4000, -300], [4000, 300], [0, 300]]]
+    thickness: 0.7
+vehicles:
+  - name: ship
+    model: nivalis
+    start: [-300, 0, 0]
+    initial_speed: 6
+    mission: {type: follow, speed: 8, points: [[3900, 0, 0]]}

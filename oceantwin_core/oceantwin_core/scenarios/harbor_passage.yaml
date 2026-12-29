@@ -1,0 +1,45 @@
+name: harbor_passage
+description: A container ship passes below a bridge while the survey boat crosses the harbor.
+duration: 240
+seed: 5
+ocean:
+  seabed_depth: 22
+  visibility: 9
+  current: {speed: 0.3, direction_to: 10, sigma: 0.02}
+  waves: {hs: 0.5, tp: 3.5, direction_from: 230, spreading: 4}
+  wind: {speed: 7.5, direction_from: 230, gust: 1}
+  surface_effects: true
+world:
+  coast: {line: [[-900, 330], [-420, 250], [-160, 215], [120, 215], [330, 240], [620, 330], [1000, 420]], land: right, height: 55, hills: 160, slope: 0.25}
+  islands:
+    - {at: [170, -480], radius: 255, height: 66}
+  area: [-900, -620, 1000, 780]
+  structures:
+    - {type: bridge, from: [170, -260], to: [170, 262], clearance: 44, width: 22, style: cable_stayed}
+    - {type: port, from: [-250, 176], to: [110, 176], width: 150, land: right, cranes: 4, seed: 4}
+    - {type: tanks, at: [255, 300], along: 3, across: 2, radius: 9, height: 12}
+    - {type: town, at: [420, 400], radius: 110, count: 34}
+    - {type: town, at: [-470, 350], radius: 90, count: 20}
+    - {type: breakwater, points: [[-340, 250], [-365, 130], [-310, 75]], width: 7, height: 4}
+    - {type: lighthouse, at: [-312, 78], height: 18, house: false}
+    - {type: lighthouse, at: [60, -272], height: 26}
+    - {type: buoy, at: [-250, 45], mark: starboard}
+    - {type: buoy, at: [-250, -75], mark: port}
+    - {type: buoy, at: [20, 45], mark: starboard}
+    - {type: buoy, at: [20, -75], mark: port}
+    - {type: buoy, at: [340, 45], mark: starboard}
+    - {type: buoy, at: [340, -75], mark: port}
+    - {type: pier, from: [235, 250], to: [235, 180], width: 4}
+view: {focus: cargo, sun: 32, sun_from: 215, clouds: 0.4}
+vehicles:
+  - name: cargo
+    model: container_ship
+    start: [-700, -15, 0]
+    heading: 0
+    mission: {type: follow, points: [[-700, -15, 0], [1200, -15, 0]]}
+  - name: survey_boat
+    model: survey_boat
+    start: [-90, 120, 0]
+    heading: 180
+    sensors: {radar: {}, lidar: {}}
+    mission: {type: follow, points: [[-90, 120, 0], [-200, 115, 0], [-250, 70, 0], [-120, 25, 0], [60, 85, 0], [150, 70, 0], [240, 70, 0], [310, 110, 0]]}

@@ -1,0 +1,42 @@
+# BlueROV2 Heavy with eight T200 thrusters.
+# Coefficients: C.-J. Wu, 6-DoF Modelling and Control of a Remotely Operated Vehicle,
+# Flinders University, 2018. Body axes FRD, origin at the center of buoyancy.
+# The model has not been validated against measurements on one specific vehicle.
+name: bluerov2_heavy
+type: rov
+size: [0.457, 0.575, 0.254]        # length, width, height in m (display and Gazebo)
+lamps:                             # four Lumen lights, 1500 lm and 135 deg in water (Blue Robotics)
+  lumens: 1500
+  beam: 135
+  points: [[0.193, -0.150, 0.052], [0.193, 0.150, 0.052], [0.225, -0.189, -0.100], [0.225, 0.189, -0.100]]
+battery: {energy: 266.4, voltage: 14.8}  # Wh and V, the pack of Blue Robotics (18 Ah), from its product page. For the sensor battery
+mass: 11.5
+inertia: [0.16, 0.16, 0.16]        # about the center of gravity
+gravity: 9.81
+rho: 1028.0
+buoyancy: 114.8                    # N
+center_of_gravity: [0.0, 0.0, 0.02]
+center_of_buoyancy: [0.0, 0.0, 0.0]
+added_mass: [5.5, 12.7, 14.57, 0.12, 0.12, 0.12]
+linear_damping: [4.03, 6.22, 5.18, 0.07, 0.07, 0.07]
+quadratic_damping: [18.18, 21.66, 36.99, 1.55, 1.55, 1.55]
+thrusters:
+  propeller_diameter: 0.076         # m, T200
+  curve: t200_16v.csv
+  time_constant: 0.1               # assumed
+  update_period: 0.02
+  position:                        # from the center of gravity
+    - [0.156, 0.111, 0.085]
+    - [0.156, -0.111, 0.085]
+    - [-0.156, 0.111, 0.085]
+    - [-0.156, -0.111, 0.085]
+    - [0.120, 0.218, 0.0]
+    - [0.120, -0.218, 0.0]
+    - [-0.120, 0.218, 0.0]
+    - [-0.120, -0.218, 0.0]
+  direction_deg: [-45, 45, -135, 135, down, down, down, down]  # force for a positive request
+  polarity: [1, 1, 1, 1, -1, 1, 1, -1]
+control:
+  bandwidth: [1.0, 1.0, 1.0, 2.0, 2.0, 2.0]
+  acceleration_feedback: 0.25      # share of the inertia added by acceleration feedback
+  acceleration_filter: 0.25        # s

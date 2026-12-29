@@ -1,0 +1,72 @@
+# SCP III Mark 2, a semi-submersible drilling platform: two hulls, six columns and eight braces, 23,100 t, here with eight anchor chains in 150 m of water.
+# Dimensions, weight, periods and the tests in waves: C. H. Kim and F. Chou, Motions of a semi-submersible drilling platform in head seas,
+# Ocean Engineering Department, Stevens Institute of Technology, report SIT-OE-71-8, 1971. The report gives feet and long tons. Its lines were springs with 2,750 lb/ft each.
+# The drag 1.86 and the linear damping give the measured decay of heave: decrement 0.159 + 0.043 per ft of amplitude, for every cycle.
+# Assumed: the chains and the anchors (chosen for the same stiffness), the gyradii for roll and yaw, the wind area, and all above the columns.
+name: drilling_semi
+type: platform
+depth: 150.0                         # m of water for which the lines are made
+members:                             # from and to: forward, starboard, down in m
+  - {from: [-44.8, 31.55, 16.0], to: [47.55, 31.55, 16.0], diameter: 10.668, drag: 1.86, mirror: true, color: red}
+  - {from: [47.55, 31.55, 16.0], to: [52.0, 31.55, 16.0], diameter: [10.668, 8.0], drag: 1.86, mirror: true, color: red}
+  - {from: [52.0, 31.55, 16.0], to: [54.25, 31.55, 16.0], diameter: [8.0, 2.0], drag: 1.86, mirror: true, color: red}
+  - {from: [-64.6, 31.55, 16.0], to: [-44.8, 31.55, 16.0], diameter: [0.8, 10.668], drag: 1.86, mirror: true, color: red}
+  - {from: [38.71, 31.55, -15.24], to: [38.71, 31.55, 10.67], diameter: 8.23, drag: 1.86, mirror: true, color: yellow}
+  - {from: [0, 31.55, -15.24], to: [0, 31.55, 10.67], diameter: 8.23, drag: 1.86, mirror: true, color: yellow}
+  - {from: [-38.71, 31.55, -15.24], to: [-38.71, 31.55, 10.67], diameter: 8.23, drag: 1.86, mirror: true, color: yellow}
+  - {from: [38.71, 29.2, 12.0], to: [38.71, 6.3, -15.24], diameter: 3.048, drag: 1.86, mirror: true, color: yellow}
+  - {from: [-38.71, 29.2, 12.0], to: [-38.71, 6.3, -15.24], diameter: 3.048, drag: 1.86, mirror: true, color: yellow}
+  - {from: [6.9, 29.2, 12.0], to: [6.9, 6.3, -15.24], diameter: 3.048, drag: 1.86, mirror: true, color: yellow}
+  - {from: [-6.9, 29.2, 12.0], to: [-6.9, 6.3, -15.24], diameter: 3.048, drag: 1.86, mirror: true, color: yellow}
+  # Only for the picture and for the sensors: deck, derrick with drill floor, living quarters with a helicopter deck, cranes, pipe racks and lifeboats
+  - {from: [-46, 0, -18.3], to: [46, 0, -18.3], width: 74, height: 6.1, load: false, color: steel_dark}
+  - {from: [-46.5, 0, -21.6], to: [46.5, 0, -21.6], width: 75, height: 0.5, load: false, color: steel}
+  - {from: [-8, 0, -25.6], to: [10, 0, -25.6], width: 18, height: 7.4, load: false, color: steel}
+  - {from: [8, 7, -29], to: [2.4, 1.4, -78], diameter: 0.8, load: false, color: red}
+  - {from: [8, -7, -29], to: [2.4, -1.4, -78], diameter: 0.8, load: false, color: red}
+  - {from: [-6, 7, -29], to: [-0.4, 1.4, -78], diameter: 0.8, load: false, color: red}
+  - {from: [-6, -7, -29], to: [-0.4, -1.4, -78], diameter: 0.8, load: false, color: red}
+  - {from: [6.9, 5.9, -39], to: [6.9, -5.9, -39], diameter: 0.45, load: false, color: red}
+  - {from: [-4.9, 5.9, -39], to: [-4.9, -5.9, -39], diameter: 0.45, load: false, color: red}
+  - {from: [6.9, 5.9, -39], to: [-4.9, 5.9, -39], diameter: 0.45, load: false, mirror: true, color: red}
+  - {from: [5.7, 4.7, -49], to: [5.7, -4.7, -49], diameter: 0.45, load: false, color: red}
+  - {from: [-3.7, 4.7, -49], to: [-3.7, -4.7, -49], diameter: 0.45, load: false, color: red}
+  - {from: [5.7, 4.7, -49], to: [-3.7, 4.7, -49], diameter: 0.45, load: false, mirror: true, color: red}
+  - {from: [4.6, 3.6, -59], to: [4.6, -3.6, -59], diameter: 0.45, load: false, color: red}
+  - {from: [-2.6, 3.6, -59], to: [-2.6, -3.6, -59], diameter: 0.45, load: false, color: red}
+  - {from: [4.6, 3.6, -59], to: [-2.6, 3.6, -59], diameter: 0.45, load: false, mirror: true, color: red}
+  - {from: [6.9, 5.9, -39], to: [-3.7, 4.7, -49], diameter: 0.35, load: false, mirror: true, color: red}
+  - {from: [-4.9, 5.9, -39], to: [5.7, 4.7, -49], diameter: 0.35, load: false, mirror: true, color: red}
+  - {from: [5.7, 4.7, -49], to: [-2.6, 3.6, -59], diameter: 0.35, load: false, mirror: true, color: red}
+  - {from: [-3.7, 4.7, -49], to: [4.6, 3.6, -59], diameter: 0.35, load: false, mirror: true, color: red}
+  - {from: [4.6, 3.6, -59], to: [-0.4, 1.4, -78], diameter: 0.35, load: false, mirror: true, color: red}
+  - {from: [-2.6, 3.6, -59], to: [2.4, 1.4, -78], diameter: 0.35, load: false, mirror: true, color: red}
+  - {from: [-1.2, 0, -79], to: [3.2, 0, -79], width: 4.4, height: 2.2, load: false, color: steel_white}
+  - {from: [28, 0, -27.3], to: [43, 0, -27.3], width: 44, height: 11, load: false, color: office}
+  - {from: [40, 0, -34.2], to: [62, 0, -34.2], width: 22, height: 0.7, load: false, color: green}
+  - {from: [44, 9, -33.8], to: [54, 8, -33.8], diameter: 0.6, load: false, mirror: true, color: steel_white}
+  - {from: [46, 7, -24], to: [57, 7, -33.8], diameter: 0.6, load: false, mirror: true, color: steel_white}
+  - {from: [-42, 13, -23.4], to: [-14, 13, -23.4], width: 12, height: 3.2, load: false, mirror: true, color: steel}
+  - {from: [16, 31, -21.8], to: [16, 31, -35], diameter: 2.6, load: false, mirror: true, color: yellow}
+  - {from: [14.4, 31, -36.4], to: [18.6, 31, -36.4], width: 3.4, height: 3.2, load: false, mirror: true, color: white}
+  - {from: [16, 31, -36], to: [-22, 38, -52], diameter: 1.1, load: false, mirror: true, color: yellow}
+  - {from: [30, 39.2, -19.5], to: [38, 39.2, -19.5], width: 2.8, height: 2.8, load: false, mirror: true, color: orange}
+masses:
+  - {mass: 2.0e+7, at: [-0.248, 0, 2.042], inertia: [2.18e+10, 2.0480e+10, 3.7e+10]}
+damping: {linear: [0, 0, 6.6e+5, 0, 3.0e+8, 0]}
+ballast: {at: [-0.248, 0, 2.042], inertia: [3.14e+9, 2.95e+9, 5.32e+9]}
+wind: [{area: 1300.0, at: [0, 0, -18.0]}]
+mooring:
+  lines:                             # two chains at the outer side of every corner column
+    - {from: [42.51, 33.12, 9], anchor: [647.7, 283.8]}
+    - {from: [40.28, 35.35, 9], anchor: [290.9, 640.5]}
+    - {from: [-40.28, 35.35, 9], anchor: [-290.9, 640.5]}
+    - {from: [-42.51, 33.12, 9], anchor: [-647.7, 283.8]}
+    - {from: [-42.51, -33.12, 9], anchor: [-647.7, -283.8]}
+    - {from: [-40.28, -35.35, 9], anchor: [-290.9, -640.5]}
+    - {from: [40.28, -35.35, 9], anchor: [290.9, -640.5]}
+    - {from: [42.51, -33.12, 9], anchor: [647.7, -283.8]}
+  pretension: 7.6e+5
+  pieces: [{type: chain, length: auto}]
+  types:
+    chain: {material: studlink_chain, nominal: 0.076}

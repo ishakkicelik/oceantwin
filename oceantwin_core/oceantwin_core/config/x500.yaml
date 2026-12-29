@@ -1,0 +1,44 @@
+# X500, a drone with four rotors and an axis distance of 0.5 m. The frame is sold as a kit with open plans by Holybro.
+# Mass, inertia, rotors and motors: models x500 and x500_base of PX4-gazebo-models (PX4 Autopilot for Drones, BSD 3-Clause License),
+# here about the common center of gravity of body and rotors. Body axes FRD.
+# Battery: the maker names 18 minutes of hovering with 4 cells and 5000 mAh. See multirotor.py.
+name: x500
+type: drone
+size: [0.60, 0.60, 0.30]             # with the rotors, legs included
+mass: 2.0643
+inertia: [0.02389, 0.02389, 0.04400]
+gravity: 9.81
+air_density: 1.225
+rotors:                              # front right, rear left, front left, rear right
+  positions:
+    - [0.174, 0.174, -0.0581]
+    - [-0.174, -0.174, -0.0581]
+    - [0.174, -0.174, -0.0581]
+    - [-0.174, 0.174, -0.0581]
+  directions: [1, 1, -1, -1]         # 1: counterclockwise from above
+  radius: 0.127                      # propeller 1045
+  thrust_constant: 8.54858e-6        # N s^2
+  torque_ratio: 0.016                # m, torque over thrust
+  drag: 8.06428e-5                   # N s^2 / m
+  rolling_moment: 1.0e-6
+  inertia: 2.65e-5                   # kg m^2
+  time_constant_up: 0.0125
+  time_constant_down: 0.025
+  max_speed: 1000.0                  # rad/s
+drag_area: [0.03, 0.03, 0.10]        # m^2, assumed. The PX4 model has no drag of the body
+feet:                                # ends of the two skids
+  - [0.125, 0.132, 0.2289]
+  - [0.125, -0.132, 0.2289]
+  - [-0.125, 0.132, 0.2289]
+  - [-0.125, -0.132, 0.2289]
+battery: {voltage: 14.8, energy: 74.0, efficiency: 1.0}   # with the torque ratio of the model file this gives the 18 minutes of the maker
+control:
+  period: 0.02                       # s
+  position: 1.4                      # rad/s, bandwidth
+  attitude: 9.0                      # rad/s
+  integral: 0.5                      # m/s^2 for 1 m s
+  max_tilt_deg: 25.0
+  max_acceleration: 2.0              # m/s^2, of a planned flight
+  max_yaw_rate: 1.0
+  cruise_speed: 8.0
+  acceptance_radius: 1.0

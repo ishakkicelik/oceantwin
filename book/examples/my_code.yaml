@@ -1,0 +1,11 @@
+name: my_code
+duration: 90
+seed: 1
+ocean:
+  seabed_depth: 20
+  wind: {speed: 6, direction_from: 270, gust: natural}
+  waves: {hs: 0.5, tp: 3.5, direction_from: 270}
+vehicles:
+  - name: boat
+    model: otter
+    controller: {code: my_code.py:HeadingPI, heading: 45}

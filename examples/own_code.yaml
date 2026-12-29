@@ -1,0 +1,16 @@
+name: own_code
+description: An Otter in waves of 0.5 m with a controller and a sensor from this folder.
+duration: 60
+seed: 1
+ocean:
+  seabed_depth: 20
+  wind: {speed: 6, direction_from: 270, gust: natural}
+  waves: {hs: 0.5, tp: 3.5, direction_from: 270}
+vehicles:
+  - name: boat
+    model: otter
+    start: [0, 0, 0]
+    heading: 0
+    controller: {code: heading_control.py:HeadingControl, heading: 45}
+    sensors:
+      thermometer: {code: thermometer.py:Thermometer, rate: 2, surface: 21.0}

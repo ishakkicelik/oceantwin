@@ -1,0 +1,25 @@
+# The measured map, the waves of January and the tide of that hour come with the place. See oceantwin_core/places.py.
+# The bridge stands at its true place with a main span of 1280 m, side spans of 343 m, towers of 227 m and 67 m of free height
+# above the mean higher high water (numbers of the Golden Gate Bridge District).
+name: golden_gate
+description: A container ship enters San Francisco Bay below the Golden Gate Bridge against the ebb current, in the swell of January.
+place: golden_gate
+time: 2027-01-12 01:30
+duration: 240
+seed: 6
+world:
+  structures:
+    - {type: bridge, style: suspension, from: [-982, -1551], to: [977, -1717], clearance: 67.8, width: 27, tower: 227, towers: [0.1745, 0.8255], color: bridge_red}
+view: {focus: cargo, sun: 24, sun_from: 235, clouds: 0.45}
+vehicles:
+  - name: cargo
+    model: container_ship
+    start: [-260, -3100, 0]
+    heading: 80
+    mission: {type: follow, points: [[-260, -3100, 0], [0, -1634, 0], [350, 350, 0]]}
+  - name: survey_boat
+    model: survey_boat
+    start: [-120, -1900, 0]
+    heading: 260
+    sensors: {radar: {}}
+    mission: {type: follow, points: [[-120, -1900, 0], [-420, -2700, 0], [-420, -2950, 0], [-240, -2500, 0], [-60, -1700, 0]]}

@@ -1,0 +1,18 @@
+name: rov_inspection
+description: A BlueROV2 Heavy inspects a 6 m by 3 m wall in current and swell with its own sensors.
+duration: 150
+seed: 1
+ocean:
+  seabed_depth: 10.5
+  current: {speed: 0.2, direction_to: 60, sigma: 0.02}
+  waves: {hs: 0.5, tp: 6, direction_from: 250}
+  wind: {speed: 5, direction_from: 250, gust: 1}
+vehicles:
+  - name: rov
+    model: bluerov2_heavy
+    start: [0, 0, 6]
+    navigation: sensors
+    sensors: {usbl: {noise: 0.1, rate: 1.0}}
+    mission:
+      type: follow
+      points: [[0, 6, 6, 0], [0, 6, 7.5, 0], [0, 0, 7.5, 0], [0, 0, 9, 0], [0, 6, 9, 0]]

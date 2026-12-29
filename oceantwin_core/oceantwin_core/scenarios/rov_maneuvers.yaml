@@ -1,0 +1,17 @@
+name: rov_maneuvers
+description: A BlueROV2 Heavy without a tether moves up and down, rolls and pitches in a current of half a knot.
+duration: 182
+seed: 1
+ocean:
+  seabed_depth: 6
+  current: {speed: 0.257, direction_to: 45, profile: uniform}
+vehicles:
+  - name: rov
+    model: bluerov2_heavy
+    start: [0, 0, 2]
+    navigation: sensors
+    sensors: {usbl: {noise: 0.1, rate: 1.0}}
+    # heave 0 to 40 s, roll 40 to 100 s, pitch 100 to 160 s. Other paths: survey, figure_eight, inspection_loop
+    mission: {type: test, path: maneuvers}
+    # pid, pid_gc, pid_af or pid_af_gc: with feedback of the acceleration (af) and compensation of weight and buoyancy (gc)
+    autopilot: {mode: pid_af_gc}

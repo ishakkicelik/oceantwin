@@ -1,0 +1,18 @@
+name: four_boats
+duration: 260
+dt: 0.04
+seed: 1
+ocean:
+  seabed_depth: 15
+  waves: {hs: 0.4, tp: 4, direction_from: 250}
+swarms:
+  - name: boat
+    model: survey_boat
+    count: 4
+    start: [-15, 45, 0]
+    formation: {shape: line, spacing: 14}
+    behavior: coverage
+    link: {type: radio}
+    mission: {type: survey, corner: [0, 0], length: 120, width: 90,
+              spacing: 15, depth: 0, speed: 2.2}
+    failures: [{member: 1, time: 40}]

@@ -1,0 +1,35 @@
+name: small_port
+description: A small port with a breakwater, a quay and a pier.
+duration: 100
+seed: 3
+ocean:
+  seabed_depth: 14
+  visibility: 8
+  wind: {speed: 7, direction_from: 200, gust: natural}
+  waves: {fetch: 20000}
+  current: {speed: 0.2, direction_to: 90}
+  surface_effects: true
+world:
+  coast: {line: [[60, -500], [80, -150], [95, 0], [90, 180], [50, 500]], land: left, height: 30, hills: 120, slope: 0.12}
+  structures:
+    - {type: breakwater, points: [[85, -190], [-40, -170], [-85, -60]], width: 6, height: 3.5}
+    - {type: quay, from: [70, -90], to: [70, 60], width: 30, land: left}
+    - {type: crane, at: [84, -40], heading: 180}
+    - {type: warehouse, at: [125, 20], heading: 90}
+    - {type: pier, from: [80, 130], to: [15, 130]}
+    - {type: lighthouse, at: [-85, -58], height: 12, house: false}
+    - {type: buoy, at: [-110, -10], mark: port}
+    - {type: buoy, at: [-110, 40], mark: starboard}
+    - {type: town, at: [190, -120], radius: 80, count: 25}
+view: {focus: survey, sun: 30, sun_from: 230, clouds: 0.35}
+vehicles:
+  - name: survey
+    model: survey_boat
+    start: [40, 20, 0]
+    heading: 180
+    mission: {type: follow, points: [[40, 20, 0], [-60, 15, 0], [-150, 15, 0]], speed: 2.0}
+  - name: otter
+    model: otter
+    start: [30, 90, 0]
+    heading: 180
+    mission: {type: survey, corner: [-20, 60], length: 60, width: 40, spacing: 20, depth: 0}

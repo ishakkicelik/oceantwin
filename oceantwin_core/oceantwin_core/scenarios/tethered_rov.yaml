@@ -1,0 +1,32 @@
+name: tethered_rov
+description: >
+  A BlueROV2 Heavy looks at a pipeline and hangs on a cable of 60 m from a survey boat. The current pulls at the cable, and the cable
+  pulls at the ROV and at the boat.
+duration: 180
+seed: 4
+ocean:
+  seabed_depth: 22
+  waves: {hs: 0.3, tp: 3.5, direction_from: 200}
+  wind: {speed: 4, direction_from: 210}
+  current: {speed: 0.35, direction_to: 60}
+  visibility: 22
+world:
+  relief: 0.6
+  structures:
+    - {type: pipeline, points: [[-60, 12], [80, 12]], diameter: 0.8}
+vehicles:
+  - name: boat
+    model: survey_boat
+    start: [0, 0, 0]
+    heading: 210
+    mission: {type: hold}
+  - name: rov
+    model: bluerov2_heavy
+    start: [0, 6, 14]
+    heading: 0
+    navigation: sensors
+    twin: true
+    lamps: true
+    tether: {to: boat, at: [-1.9, 0.0, -0.2], from: [-0.16, 0.0, -0.14], length: 60}
+    mission: {type: follow, points: [[2, 9.5, 17.5], [30, 9.5, 17.5], [30, 14.5, 17.5], [8, 14.5, 17.5]], speed: 0.5}
+view: {focus: rov, sun: 55, sun_from: 160, clouds: 0.3}

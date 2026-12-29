@@ -1,0 +1,57 @@
+title: OceanTwin
+subtitle: "A digital twin of the sea and its vehicles: models, data and use"
+author: İsmail Hakkı Çelik
+year: 2026
+keywords: marine simulator, digital twin, waves, wind, current, tide, ship motion, underwater vehicle, ROS 2, Gazebo
+imprint: |
+  **OceanTwin. A digital twin of the sea and its vehicles: models, data and use**
+
+  İsmail Hakkı Çelik, 2026
+
+  DOI: [10.5281/zenodo.25706568](https://doi.org/10.5281/zenodo.25706568)
+
+  © 2026 İsmail Hakkı Çelik. The text and the figures have the license [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and change them if you name the author. The program has the MIT license.
+
+  The book describes version 0.1.0 of the program as it was in December 2026. The program is free and open: [github.com/ishakkicelik/oceantwin](https://github.com/ishakkicelik/oceantwin), DOI [10.5281/zenodo.25706613](https://doi.org/10.5281/zenodo.25706613).
+
+  The maps in this book are drawn from elevation models of NOAA NCEI. They are not charts. Do not use them for navigation.
+front: [contents, preface, acknowledgments, symbols]
+no_sections: [preface, acknowledgments, symbols]
+parts:
+  - title: The idea
+    art: part1
+    art_note: "Depth lines of the Golden Gate, every 10 m. Data: NOAA NCEI."
+    text: "What the program is made of, which axes and units it uses, and how to start it."
+    chapters: [overview, axes, firstrun]
+  - title: The sea
+    art: part2
+    art_note: "Crests of a wave field with a significant height of 2 m, computed with the program."
+    text: "Wind, waves, current and tide, and what the coast, the walls and the seabed do to them."
+    chapters: [wind, waves, coast, breaking, current, tide, water]
+  - title: The vehicles
+    art: part3
+    art_note: "Waves behind a ship of 83 m at 7.6 m/s, computed with the program."
+    text: "The equations of motion, the actuators, the loads of the waves, the shallow water and the ice, the data of every vehicle, and floating platforms with their moorings."
+    chapters: [motion, actuators, seakeeping, shallow, ice, vehicles, offshore]
+  - title: Sensors, control and twin
+    art: part4
+    art_note: "Rays of a multibeam sonar above the seabed of Lahaina, Maui, computed with the program."
+    text: "How a vehicle measures, how it finds its way, how several of them work together, and how the twin finds a fault."
+    chapters: [sensors, cameras, navigation, control, swarms, twin]
+  - title: Maps and depth data
+    art: part5
+    art_note: "Depth lines of Monterey Canyon, every 25 m. Data: NOAA NCEI."
+    text: "Where the maps come from, what was measured and what is assumed, and how to use a place of your own."
+    chapters: [mapdata, places, ownplace]
+  - title: Make it your own
+    art: part6
+    art_note: "Depth lines of the coast at Lahaina, Maui, every 5 m. Data: NOAA NCEI."
+    text: "Change the sea, draw a scene, add a vehicle, a sensor or a controller, and connect ROS 2 and Gazebo."
+    chapters: [scene, ownvehicle, owncode, ros]
+  - title: How it was checked
+    art: part7
+    art_note: "Waves of 6 s that bend around an island, computed with the program."
+    text: "What was compared with what, and what the program cannot do."
+    chapters: [checks, limits]
+references_note: "The list has the sources that the program names in its files. Where the program took a formula or a number through a second source, the entry says so."
+functions_note: "The files and functions that this book explains, with the pages. Files without another remark are in the folder <code>oceantwin_core/oceantwin_core</code>."

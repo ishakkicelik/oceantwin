@@ -1,0 +1,69 @@
+# NIVALIS, icebreaking research vessel of 125 m. Our own preliminary design, no such ship exists.
+# The form values come from the drawing of the hull with the command "oceantwin hull". Weights, propellers and rudders are those of the design.
+# It is a concept: strength of the hull, power in ice and stability have not been approved by a classification society.
+name: nivalis
+type: rudder_ship
+size: [120.0, 23.8, 21.0]            # length and beam at the waterline
+entrance_length: 38.4                # m from the stem to the full width of the waterline, drawing
+draft: 8.5
+depth: 12.5                          # main deck
+block_coefficient: 0.6348            # displacement 15 795 t
+waterplane_coefficient: 0.8571
+center_of_gravity: [-1.65, 0.0, 0.871]  # weights of the design at departure, with the free surfaces in the tanks
+center_of_flotation: -0.80
+center_of_buoyancy_height: 4.956
+transverse_inertia_factor: 0.7179    # inertia of the waterplane over B^3 L / 12
+longitudinal_inertia_factor: 0.6938  # and over L^3 B / 12
+righting_form: [0.0, 0.0032, 0.0247, 0.0792, 0.1572, 0.1338, 0.0041, -0.2058, -0.473, -0.7795, -1.1125, -1.4621, -1.8207, -2.1825, -2.5422, -2.8929,
+                -3.2286, -3.544, -3.8343, -4.0947, -4.3213, -4.5102, -4.6575, -4.759, -4.8098, -4.8041, -4.7339, -4.5884, -4.3588, -4.0389, -3.6169,
+                -3.0802, -2.4913, -1.8854, -1.2632, -0.6309, 0.0]  # m, every 5 deg, see stability.py
+gyration_radii: [8.75, 28.75, 28.75]  # assumed in the design
+time_constants: [100.0, 100.0, 40.0]  # sway and yaw at low speed, assumed
+damping_ratios: [0.2, 0.075, 0.3]    # heave, roll and pitch. Roll as assumed in the design, the others assumed
+damping_at_speed: clarke
+max_speed: 9.69                      # m/s with 16 MW, from the resistance below and an efficiency of 0.65 (assumed in the design)
+resistance:
+  midship_coefficient: 0.8912
+  center_of_buoyancy: -1.38          # percent of the length before the middle
+  transom_area: 33.7
+  wetted_surface: 3478.3
+  appendages: [240.0, 1.5]           # area in m^2 and factor, allowance of the design
+thrusters:                           # 2 x 8 MW, propellers of 4.2 m. Bollard pull 0.98 (16000 x 4.2)^(2/3) kN for both
+  - {name: starboard, type: propeller, position: [-54.3, 6.5], max_thrust: 810.0e+3, max_rpm: 150, depth: 5.7, radius: 2.1}
+  - {name: port, type: propeller, position: [-54.3, -6.5], max_thrust: 810.0e+3, max_rpm: 150, depth: 5.7, radius: 2.1}
+astern: 0.7                          # assumed
+thruster_time_constant: 4.0          # assumed
+rudders:
+  position: [[-56.8, 6.5], [-56.8, -6.5]]
+  depth: 6.0
+  area: 12.2
+  height: 3.65
+  max_angle_deg: 35.0
+  rate_deg: 2.32                     # 65 deg in 28 s, the least that SOLAS asks for
+  propeller_diameter: 4.2
+ice:                                 # see ice.py
+  stem_angle: 22.0                   # deg between the stem and the water
+  entrance_angle: 23.3               # deg between the waterline and the center line, at a quarter of the beam
+  bow_length: 38.4
+  parallel_length: 48.5
+  bow_waterplane: 684.0              # m^2, the waterline area of the bow
+  # half of the waterline: x, half width, angle between the hull and the water in deg
+  outline: [[-60.0, 2.09, 90.0], [-59.49, 6.56, 90.0], [-55.43, 6.88, 90.0], [-51.96, 7.36, 90.0], [-47.6, 8.15, 90.0], [-42.43, 9.24, 90.0],
+            [-36.53, 10.47, 90.0], [-30.0, 11.54, 90.0], [-22.96, 11.9, 90.0], [15.53, 11.9, 90.0], [22.96, 11.81, 88.1], [30.0, 11.52, 83.6],
+            [36.53, 10.91, 75.4], [42.43, 9.79, 63.3], [47.6, 8.18, 53.8], [51.96, 6.52, 48.9], [55.43, 5.0, 41.4], [57.96, 3.46, 30.9],
+            [59.49, 1.79, 22.2], [60.0, 0.0, 22.2]]
+windage: {shape: research_vessel, frontal_area: 550.0, lateral_area: 1500.0, height: 7.0, offset: 5.0}
+icing_surfaces:                      # where spray freezes, see icing.py: height above the water, area, x and length. Measured on our 3-D model
+  above: [[6.9, 2015, -1.4, 130], [18.8, 745, 14.4, 35]]
+  side: [[5.9, 1254, 8, 107], [18.5, 195, 12.8, 30]]
+control:
+  yaw_bandwidth: 0.08
+  speed_bandwidth: 0.04
+  position_bandwidth: 0.03
+  max_yaw_rate: 0.02
+  turn_time: 6.0
+  yaw_damping: 2.0
+  lookahead: 350.0
+  acceptance_radius: 90.0
+  cruise_speed: 6.0
+  hold_radius: 120.0

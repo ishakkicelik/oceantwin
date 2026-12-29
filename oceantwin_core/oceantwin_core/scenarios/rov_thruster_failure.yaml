@@ -1,0 +1,21 @@
+name: rov_thruster_failure
+description: One horizontal thruster stops after 60 s. The digital twin finds it and the controller uses the other seven.
+duration: 210
+seed: 2
+ocean:
+  seabed_depth: 9
+  current: {speed: 0.2, direction_to: 60, sigma: 0.02}
+  waves: {hs: 0.5, tp: 6, direction_from: 250}
+  wind: {speed: 5, direction_from: 250, gust: 1}
+vehicles:
+  - name: rov
+    model: bluerov2_heavy
+    start: [0, 0, 6]
+    navigation: sensors
+    sensors: {usbl: {noise: 0.1, rate: 1.0}}
+    twin: true
+    reconfigure: true
+    actuator_faults: [{actuator: 1, loss: 1.0, start: 60}]
+    mission:
+      type: follow
+      points: [[5, 0, 6], [5, 4, 6], [0, 4, 7], [0, 0, 6], [5, 0, 6], [5, 4, 6], [0, 4, 7]]

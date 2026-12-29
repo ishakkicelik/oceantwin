@@ -1,0 +1,34 @@
+# OC4-DeepCwind, a floating wind turbine: a semi-submersible of 20 m draft with the NREL 5-MW turbine and three chains, in 200 m of water.
+# Platform, lines and coefficients: A. Robertson, J. Jonkman, M. Masciola et al., Definition of the Semisubmersible Floating System for
+# Phase II of OC4, NREL/TP-5000-60601, 2014. Turbine: NREL/TP-500-38060, 2009. Forward here is the x axis of the report.
+name: oc4_semi
+type: platform
+gravity: 9.80665
+depth: 200.0                         # m of water for which the lines are made
+members:                             # from and to: forward, starboard, down in m
+  - {from: [0, 0, -10], to: [0, 0, 20], diameter: 6.5, added_mass: 0.63, drag: 0.56, color: yellow}
+  - {from: [-28.87, 0, -12], to: [-28.87, 0, 14], diameter: 12, added_mass: 0.63, drag: 0.61, repeat: 3, color: yellow}
+  - {from: [-28.87, 0, 14], to: [-28.87, 0, 20], diameter: 24, added_mass: 0.63, drag: 0.68, plate: {volume: 4880, drag: 4.8}, repeat: 3, color: steel_yellow}
+  # Braces between the columns, 10 m above and 17 m below the water, and from the main column
+  - {from: [9.20, -22, -10], to: [-23.67, -3, -10], diameter: 1.6, added_mass: 0.63, drag: 0.63, repeat: 3, color: yellow}
+  - {from: [4, -19, 17], to: [-18.47, -6, 17], diameter: 1.6, added_mass: 0.63, drag: 0.63, repeat: 3, color: yellow}
+  - {from: [-3.25, 0, -10], to: [-22.87, 0, -10], diameter: 1.6, added_mass: 0.63, drag: 0.63, repeat: 3, color: yellow}
+  - {from: [-3.25, 0, 17], to: [-16.87, 0, 17], diameter: 1.6, added_mass: 0.63, drag: 0.63, repeat: 3, color: yellow}
+  - {from: [-3.25, 0, 16.2], to: [-22.87, 0, -9.13], diameter: 1.6, added_mass: 0.63, drag: 0.63, repeat: 3, color: yellow}
+  # Only for the picture: covers of the columns, rails, a boat landing and boxes on deck
+  - {from: [-28.87, 0, -12.0], to: [-28.87, 0, -12.3], diameter: 12.6, load: false, repeat: 3, color: steel_yellow}
+  - {from: [0, 0, -10.0], to: [0, 0, -10.4], diameter: 10.4, load: false, color: steel_yellow}
+  - {from: [-31.4, 0, -13.5], to: [-28.4, 0, -13.5], width: 2.4, height: 2.4, load: false, repeat: 3, color: steel_white}
+  - {from: [-35.3, -0.9, -12], to: [-35.3, -0.9, 3], diameter: 0.4, load: false, repeat: 3, color: steel_white}
+  - {from: [-35.3, 0.9, -12], to: [-35.3, 0.9, 3], diameter: 0.4, load: false, repeat: 3, color: steel_white}
+masses:                              # the tower, the nacelle and the rotor come with the turbine
+  - {mass: 13473000.0, at: [0, 0, 13.46], inertia: [6.827e+9, 6.827e+9, 1.226e+10]}
+turbine: {model: nrel_5mw}
+mooring:
+  lines: 3
+  first: 180
+  fairlead: {radius: 40.868, depth: 14}
+  anchor: {radius: 837.6}
+  pieces: [{type: chain, length: 835.5}]
+  types:
+    chain: {diameter: 0.0766, mass: 113.35, weight: 1065.30, stiffness: 753.6e+6, drag: 1.1, added_mass: 1.0, damping: -0.02, look: chain, nominal: 0.0766}

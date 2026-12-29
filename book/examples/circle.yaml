@@ -1,0 +1,9 @@
+name: circle
+duration: 200
+seed: 1
+ocean:
+  seabed_depth: 15
+  waves: {hs: 0.3, tp: 3, direction_from: 250}
+  current: {speed: 0.2, direction_to: 90}
+vehicles:
+  - {name: boat, model: otter, start: [0, 0, 0]}

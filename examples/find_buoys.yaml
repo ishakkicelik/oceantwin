@@ -1,0 +1,29 @@
+# Image processing with the camera of a boat:
+#   ros2 launch oceantwin_gazebo gazebo.launch.py scenario:=find_buoys.yaml
+#   python3 find_buoys.py
+name: find_buoys
+description: A small boat follows a marked channel and looks for the buoys with its camera.
+duration: 180
+seed: 3
+ocean:
+  seabed_depth: 15
+  waves: {hs: 0.25, tp: 3.0, direction_from: 200}
+  wind: {speed: 5, direction_from: 200}
+  surface_effects: true
+world:
+  structures:
+    - {type: buoy, at: [30, 14], mark: starboard}
+    - {type: buoy, at: [30, -14], mark: port}
+    - {type: buoy, at: [75, 18], mark: starboard}
+    - {type: buoy, at: [75, -10], mark: port}
+    - {type: buoy, at: [120, 26], mark: starboard}
+    - {type: buoy, at: [120, -2], mark: port}
+view: {focus: boat, sun: 38, sun_from: 140, clouds: 0.3}
+vehicles:
+  - name: boat
+    model: otter
+    start: [-20, 0, 0]
+    heading: 0
+    sensors:
+      camera: {width: 1280, height: 720, fov: 75, rate: 10}
+    mission: {type: follow, points: [[-20, 0, 0], [30, 0, 0], [75, 4, 0], [120, 12, 0], [170, 24, 0]]}

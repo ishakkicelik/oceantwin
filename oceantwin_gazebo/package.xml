@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>oceantwin_gazebo</name>
+  <version>0.1.0</version>
+  <description>Gazebo Harmonic worlds of OceanTwin with the same sea, vehicles and structures as in the simulator.</description>
+  <maintainer email="ishakkicelik@users.noreply.github.com">Ismail Hakki Celik</maintainer>
+  <license>MIT</license>
+  <url type="repository">https://github.com/ishakkicelik/oceantwin</url>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>gz_sim_vendor</depend>
+  <depend>gz_rendering_vendor</depend>
+  <depend>gz_ogre_next_vendor</depend>
+  <depend>gz_common_vendor</depend>
+  <depend>gz_transport_vendor</depend>
+  <depend>gz_msgs_vendor</depend>
+  <depend>gz_plugin_vendor</depend>
+  <exec_depend>oceantwin_core</exec_depend>
+  <exec_depend>oceantwin_ros</exec_depend>
+  <exec_depend>python3-pil</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>ros_gz_image</exec_depend>
+  <exec_depend>ros_gz_interfaces</exec_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

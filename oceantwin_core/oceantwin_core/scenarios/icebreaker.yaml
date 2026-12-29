@@ -1,0 +1,26 @@
+name: icebreaker
+description: The icebreaker NIVALIS opens a channel in ice of 0.7 m. An unmanned boat of 9 m follows and pushes its way through the pieces.
+duration: 480
+dt: 0.04
+seed: 3
+ocean:
+  seabed_depth: 180
+  waves: {fetch: 10000, direction_from: 200}   # open water of 10 km before the ice, so the waves are short and leave the ice whole
+  wind: {speed: 8, direction_from: 230, gust: 1}
+  visibility: 25
+  ice:
+    areas: [[[0, -900], [2600, -900], [2600, 900], [150, 900]]]   # corners: north, east
+    thickness: 0.7
+    snow: 0.1
+vehicles:
+  - name: nivalis
+    model: nivalis
+    start: [-250, 0, 0]
+    initial_speed: 6
+    mission: {type: follow, speed: 8, points: [[900, 0, 0], [2500, 500, 0]]}
+  - name: boat
+    model: survey_usv
+    gyro: false               # the waves stay outside the ice, and without the gyro the time step can be larger
+    start: [-380, 0, 0]
+    mission: {type: follow, speed: 3.5, points: [[900, 0, 0], [1500, 187.5, 0]]}
+view: {focus: nivalis, sun: 24, sun_from: 160, clouds: 0.4}

@@ -1,0 +1,55 @@
+# Northern Clipper, a supply vessel of 76.2 m, for positioning and slow maneuvers below 3 m/s.
+# Surge, sway and yaw: northernClipper.m of the Marine Systems Simulator, August 2026 (T. I. Fossen, MIT License). The numbers come from
+# trials with the real ship: T. I. Fossen, S. I. Sagatun and A. J. Sorensen, Control Engineering Practice 4(3), 1996, 369-376.
+# Thrusters: the example of SIMnorthernClipper.m, not the thrusters of the real ship.
+# That model has only surge, sway and yaw. Beam, draft, form, heave, roll, pitch and wind area are assumed for a supply vessel of this
+# length and mass, they do not describe the real ship. The entries are marked with "assumed".
+name: northern_clipper
+type: ship
+model: supply_vessel                 # shape for the display, another ship
+size: [76.2, 18.0, 9.0]              # beam and height assumed
+entrance_length: 26.3                # assumed, as on the supply vessel of 83 m
+draft: 6.276117                       # assumed, with the block coefficient it gives the 6000 t of the MATLAB file
+gravity: 9.81
+rho: 1025.0
+block_coefficient: 0.68              # assumed
+waterplane_coefficient: 0.8          # assumed
+center_of_gravity: [0.0, 0.0, -0.5]  # assumed
+center_of_flotation: -0.5            # assumed
+gyration_radii: [6.3, 19.05, 19.05]  # assumed, 0.35 of the beam and 0.25 of the length
+added_mass:                          # surge, sway and yaw from the trials, the rest from the fractions in hydrodynamics.ship_added_mass
+  - [0.7644e+6, 0, 0, 0, 0, 0]
+  - [0, 5.3412e+6, 0, 0, 0, -34.01568e+6]
+  - [0, 0, 6.0e+6, 0, 0, 0]
+  - [0, 0, 0, 47.63e+6, 0, 0]
+  - [0, 0, 0, 0, 1741.9e+6, 0]
+  - [0, -34.01568e+6, 0, 0, 0, 2274.96e+6]
+horizontal_damping:                  # from the trials: surge, sway and yaw
+  - [77.0711e+3, 0, 0]
+  - [0, 254.679e+3, -2034.16e+3]
+  - [0, -672.585e+3, 385.007e+6]
+damping_ratios: [0.2, 0.15, 0.3]     # heave, roll and pitch, assumed as in osv.m
+crossover_speed: 1.0e+9              # the drag stays linear, as in the MATLAB file
+max_speed: 3.0                       # the model is not valid above
+thrusters:
+  - {name: bow_1, type: tunnel, position: [30.0, 0.0], max_thrust: 200.0e+3, max_rpm: 250}
+  - {name: bow_2, type: tunnel, position: [22.0, 0.0], max_thrust: 200.0e+3, max_rpm: 250}
+  - {name: stern_1, type: tunnel, position: [-22.0, 0.0], max_thrust: 200.0e+3, max_rpm: 250}
+  - {name: stern_2, type: tunnel, position: [-30.0, 0.0], max_thrust: 200.0e+3, max_rpm: 250}
+  - {name: main_starboard, type: propeller, position: [-38.1, 8.0], max_thrust: 798.72e+3, max_rpm: 160}
+  - {name: main_port, type: propeller, position: [-38.1, -8.0], max_thrust: 798.72e+3, max_rpm: 160}
+thruster_time_constant: 1.0
+noise: {class: other}  # class for the noise under water, see noise.py. Supply vessels are not a class of their own there
+windage: {shape: supply_vessel, frontal_area: 381.0, lateral_area: 817.0, height: 7.3, offset: 9.1}  # assumed, the supply vessel of 83 m, scaled with the length
+icing_surfaces:                      # where spray freezes, see icing.py: height above the water, area, x and length. Assumed, the supply vessel of 83 m, scaled with the length
+  above: [[5.1, 1075, -5.8, 76], [20.8, 275, 15.8, 17]]
+  side: [[5.7, 706, 8.4, 71], [18.5, 102, 15.4, 16]]
+wave_drift: supply                   # assumed, table of MSS for a ship of 82.8 m
+control:
+  yaw_bandwidth: 0.1                 # rad/s
+  speed_bandwidth: 0.05
+  position_bandwidth: 0.1            # SIMnorthernClipper.m
+  max_yaw_rate: 0.01
+  lookahead: 150.0
+  acceptance_radius: 40.0
+  cruise_speed: 1.5

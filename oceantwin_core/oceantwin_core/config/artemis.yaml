@@ -1,0 +1,59 @@
+# ARTEMIS 56, displacement motor yacht of 56 m with three decks. Our own preliminary design, no such ship exists.
+# The form values come from the drawing of the hull (tools/blender/artemis.py) with the command "oceantwin hull". Places of the shafts and of
+# the rudders and the weights are those of the design. Engines and propellers are assumed. Stability and strength have not been approved.
+name: artemis
+type: rudder_ship
+size: [52.5, 10.08, 6.95]            # length and beam at the waterline, height of the hull
+entrance_length: 21.9                # m from the stem to the full width of the waterline, drawing
+draft: 2.95                          # the hull floats here with the weight at departure, 777 t
+depth: 5.7                           # main deck
+block_coefficient: 0.4854           # weight at departure 776.7 t
+waterplane_coefficient: 0.7964
+center_of_gravity: [-0.90, 0.0, -1.473]  # height from the weights at departure, with the free surfaces in the tanks: 4.42 m above the keel
+center_of_flotation: -3.96
+center_of_buoyancy_height: 1.848
+transverse_inertia_factor: 0.6598    # inertia of the waterplane over B^3 L / 12
+longitudinal_inertia_factor: 0.5808  # and over L^3 B / 12
+righting_form: [0.0, -0.0012, -0.0102, -0.0323, -0.066, -0.1085, -0.156, -0.2273, -0.3474, -0.5024, -0.6806, -0.8734, -1.074, -1.2773, -1.4794, -1.678,
+                -1.8701, -2.0532, -2.224, -2.379, -2.5156, -2.6313, -2.7239, -2.7919, -2.8334, -2.846, -2.827, -2.7728, -2.6792, -2.5404, -2.3481,
+                -2.0902, -1.7486, -1.3114, -0.8656, -0.4304, 0.0]  # m, every 5 deg, see stability.py. Hull up to the main deck, without the houses
+gyration_radii: [3.6, 13.1, 13.1]    # assumed
+time_constants: [65.0, 65.0, 26.0]   # sway and yaw at low speed, assumed
+damping_ratios: [0.2, 0.075, 0.3]    # heave, roll and pitch, assumed. The fins of the design against roll are not in the model
+damping_at_speed: clarke
+max_speed: 8.5                       # m/s with 2 MW, from the resistance below and an assumed efficiency of 0.54
+resistance:
+  midship_coefficient: 0.8194
+  center_of_buoyancy: -1.71          # percent of the length before the middle
+  transom_area: 3.7
+  wetted_surface: 560.0
+  bulb: [1.37, 1.45]                 # area at the stem and height of its center
+  appendages: [76.5, 2.06]           # area in m^2 and factor: rudders, shafts, fins and bilge keels with the factors of Holtrop
+thrusters:                           # 2 x 1000 kW, propellers of 1.6 m, assumed. Bollard pull 0.98 (2000 x 1.6)^(2/3) kN for both
+  - {name: starboard, type: propeller, position: [-21.05, 2.42], max_thrust: 106.0e+3, max_rpm: 350, depth: 1.65, radius: 0.8}
+  - {name: port, type: propeller, position: [-21.05, -2.42], max_thrust: 106.0e+3, max_rpm: 350, depth: 1.65, radius: 0.8}
+astern: 0.7                          # assumed
+thruster_time_constant: 2.0          # assumed
+rudders:
+  position: [[-23.5, 2.42], [-23.5, -2.42]]
+  depth: 1.4
+  area: 3.81
+  height: 1.86
+  max_angle_deg: 35.0
+  rate_deg: 2.32                     # 65 deg in 28 s, the least that SOLAS asks for
+  propeller_diameter: 1.6
+windage: {shape: research_vessel, frontal_area: 85.0, lateral_area: 380.0, height: 5.0, offset: -1.0}
+icing_surfaces:                      # where spray freezes, see icing.py: height above the water, area, x and length. Measured on our 3-D model
+  above: [[7.1, 477, -4.2, 49]]
+  side: [[4.4, 413, -0.4, 45]]
+control:
+  yaw_bandwidth: 0.15
+  speed_bandwidth: 0.08
+  position_bandwidth: 0.05
+  max_yaw_rate: 0.05
+  turn_time: 4.0
+  yaw_damping: 2.0
+  lookahead: 150.0
+  acceptance_radius: 40.0
+  cruise_speed: 6.0
+  hold_radius: 50.0

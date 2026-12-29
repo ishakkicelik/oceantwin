@@ -1,0 +1,20 @@
+name: spray_ice
+description: A ship of 56 m sails against a storm in cold air. The spray of the last six hours is frozen on it.
+duration: 300
+dt: 0.04
+seed: 5
+ocean:
+  seabed_depth: 200
+  waves: {hs: 3.6, tp: 8.6, direction_from: 20}
+  wind: {speed: 14, direction_from: 20, gust: 1.5}
+  temperature: 2          # of the sea
+  air_temperature: -8
+  visibility: 12
+vehicles:
+  - name: artemis
+    model: artemis
+    icing: {hours: 6}     # in this weather before the start. It goes on growing
+    start: [0, 0, 0]
+    initial_speed: 4
+    mission: {type: follow, speed: 4.5, points: [[1200, 500, 0]]}
+view: {focus: artemis, sun: 14, sun_from: 230, clouds: 0.7}

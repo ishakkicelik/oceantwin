@@ -1,0 +1,11 @@
+name: floating_wind
+duration: 600
+dt: 0.05
+seed: 1
+ocean:
+  seabed_depth: 200
+  waves: {hs: 2, tp: 8, direction_from: 230}
+  wind: {speed: 10, direction_from: 230}
+vehicles:
+  - name: turbine
+    model: oc4_semi

@@ -1,0 +1,43 @@
+# REMUS 100 torpedo-shaped AUV with one propeller, a tail rudder and stern planes.
+# Model and parameters: remus100.m of the Marine Systems Simulator, December 2026 (T. I. Fossen, MIT License).
+name: remus100
+type: auv
+size: [1.6, 0.19, 0.19]
+gravity: 9.821784864666036         # at 63.4 deg north, from gravity.m
+rho: 1025.0
+hull_scale: 1.0096                 # scales the spheroid to a mass of 31.9 kg
+center_of_gravity: [0.0, 0.0, 0.02]
+center_of_buoyancy: [0.0, 0.0, 0.0]
+roll_added_inertia: 0.3
+drag_coefficient: 0.42             # Allen et al. (2000)
+time_constants: [20.0, 20.0, 1.0]  # surge, sway and yaw in s, low speed
+damping_ratios: [0.3, 0.8]         # roll and pitch
+propeller:
+  diameter: 0.14
+  thrust_deduction: 0.1
+  wake: 0.056
+  kt: [0.4566, 0.1798]             # at zero and at the largest advance ratio
+  kq: [0.0700, 0.0312]
+  max_advance_ratio: 0.6632
+  max_rpm: 1525.0
+  roll_moment_factor: 0.1
+  time_constant: 1.0               # assumed
+fins:
+  area: 0.0133
+  rudder_lift: 0.5
+  stern_lift: 0.7
+  max_angle_deg: 20.0
+  time_constant: 0.1               # assumed
+control:
+  yaw_gain: 0.25                   # 1/m, steady turn rate per rudder angle and speed, from the model
+  yaw_time_constant: 0.8           # m, time constant times speed, from the model
+  max_yaw_rate: 0.055              # rad/s, about 10 deg of rudder at 1.5 m/s
+  yaw_bandwidth: 0.5
+  pitch_bandwidth: 0.8
+  pitch_damping: 0.8
+  max_pitch_deg: 25.0
+  depth_lookahead: 10.0
+  lookahead: 12.0
+  acceptance_radius: 5.0
+  cruise_speed: 1.5
+  loiter_radius: 40.0              # the model cannot turn tighter than about 20 m

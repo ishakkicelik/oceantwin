@@ -1,0 +1,58 @@
+{
+ "code": "7ec23da2608686a6",
+ "passed": true,
+ "checks": {
+  "boat": [
+   [
+    "true distance to the point 60 m north, 0 m east",
+    0.4116911468564778,
+    4.0,
+    "m"
+   ],
+   [
+    "true distance to the point 60 m north, 50 m east",
+    0.7590760030458072,
+    4.0,
+    "m"
+   ],
+   [
+    "true distance to the point 0 m north, 50 m east",
+    1.9061656041383181,
+    4.0,
+    "m"
+   ]
+  ],
+  "rov": [
+   [
+    "speed down in the last 5 s of 8 s, difference to the 0.49 m/s that ArduSub wants",
+    0.010411906976744212,
+    0.05,
+    "m/s"
+   ],
+   [
+    "change of depth, no stick for 8 s",
+    0.12760000000000016,
+    0.15,
+    "m"
+   ],
+   [
+    "change of heading, no stick for 8 s",
+    2.595326924604092,
+    10.0,
+    "deg"
+   ],
+   [
+    "change of depth, no stick for 10 s",
+    0.01731000000000016,
+    0.15,
+    "m"
+   ],
+   [
+    "change of heading, no stick for 10 s",
+    7.278225575767338,
+    10.0,
+    "deg"
+   ]
+  ]
+ }
+}

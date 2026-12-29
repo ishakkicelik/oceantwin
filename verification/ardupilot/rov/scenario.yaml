@@ -1,0 +1,12 @@
+name: ardupilot_rov
+description: ArduSub steers a BlueROV2 Heavy in a current. See the part "Test ArduPilot" of the README.
+duration: 600
+seed: 1
+ocean:
+  seabed_depth: 20
+  current: {speed: 0.15, direction_to: 60}
+vehicles:
+  - name: rov
+    model: bluerov2_heavy
+    start: [0, 0, 0.5]
+    controller: {code: "oceantwin_core.ardupilot:ArduPilot", port: 9012}

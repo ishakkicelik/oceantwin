@@ -1,0 +1,41 @@
+name: wreck_search
+description: A REMUS 100 passes a wreck and a pipeline with its side-scan sonar and measures the water on the way.
+duration: 260
+seed: 4
+ocean:
+  seabed_depth: 24
+  current: {speed: 0.25, direction_to: 70, profile: power, sigma: 0.02}
+  waves: {hs: 0.6, tp: 5, direction_from: 300}
+  wind: {speed: 6, direction_from: 300, gust: 1}
+  visibility: 8
+  water:                              # summer layers: warm at the top, a sharp step at 10 m
+    depth: [0, 8, 12, 24]
+    temperature: [25, 24.5, 18, 16.5]
+    salinity: [39.0, 39.0, 39.2, 39.2]
+world:
+  relief: 0.8
+  structures:
+    - {type: wreck, at: [60, -24], heading: 14, heel: 24}
+    - {type: pipeline, points: [[-150, 34], [40, 26], [170, 44], [320, 30]], diameter: 0.9}
+vehicles:
+  - name: auv
+    model: remus100
+    start: [-90, 0, 15]
+    heading: 0
+    navigation: sensors
+    sensors:
+      ctd: true
+      adcp: {max_range: 12}
+      transmissometer: true
+      hydrophone: true
+      magnetometer: {place: [36.8, 28.2], bodies: [{at: [60, -24, 23], moment: [4000, 0, 9000]}]}   # A m2, the steel of the wreck, a free value
+      lbl: {transponders: [[-60, -60, 23], [150, -70, 23], [60, 80, 23]]}
+      battery: {energy: 1000}         # Wh, a free value
+      sidescan: {max_range: 60}
+      imaging_sonar: {max_range: 40, rate: 1}
+    mission: {type: follow, points: [[-90, 0, 15], [330, 0, 15]]}
+  - name: tanker
+    model: container_ship
+    start: [900, 700, 0]
+    heading: 200
+    mission: {type: heading, heading: 200}

@@ -1,0 +1,28 @@
+# OC3-Hywind, a floating wind turbine: a spar of 120 m draft with the NREL 5-MW turbine and three mooring lines, in 320 m of water.
+# Platform, lines and additional damping: J. Jonkman, Definition of the Floating System for Phase IV of OC3, NREL/TP-500-47535, 2010.
+# Turbine and tower: the same report and NREL/TP-500-38060, 2009, see turbines/nrel_5mw.yaml. Forward here is the x axis of the report.
+name: oc3_hywind
+type: platform
+gravity: 9.80665
+viscosity: 1.4e-6
+depth: 320.0                         # m of water for which the lines are made
+members:                             # from and to: forward, starboard, down in m
+  - {from: [0, 0, -10], to: [0, 0, 4], diameter: 6.5, added_mass: 0.969954, drag: 0.6, color: yellow}
+  - {from: [0, 0, 4], to: [0, 0, 12], diameter: [6.5, 9.4], added_mass: 0.969954, drag: 0.6, color: yellow}
+  - {from: [0, 0, 12], to: [0, 0, 120], diameter: 9.4, added_mass: 0.969954, drag: 0.6, color: steel_yellow}
+  - {from: [0, 0, -10.0], to: [0, 0, -10.4], diameter: 10.4, load: false, color: steel_yellow}     # only for the picture
+  - {from: [-3.6, 0, -10], to: [-3.6, 0, 3], diameter: 0.4, load: false, color: steel_white}
+  - {from: [-3.6, 1.2, -10], to: [-3.6, 1.2, 3], diameter: 0.4, load: false, color: steel_white}
+masses:                              # the tower, the nacelle and the rotor come with the turbine
+  - {mass: 7466330.0, at: [0, 0, 89.9155], inertia: [4.22923e+9, 4.22923e+9, 1.6423e+8]}
+damping: {linear: [1.0e+5, 1.0e+5, 1.3e+5, 0, 0, 1.3e+7]}     # N/(m/s) and N m/(rad/s), from tests in a tank
+turbine: {model: nrel_5mw}
+mooring:
+  lines: 3
+  first: 0
+  fairlead: {radius: 5.2, depth: 70}
+  anchor: {radius: 853.87}
+  pieces: [{type: main, length: 902.2}]
+  types:
+    main: {diameter: 0.09, mass: 77.7066, weight: 698.094, stiffness: 384.243e+6, damping: -0.8}     # damping as in the OC3 file for MoorDyn
+  yaw_stiffness: 9.834e+7            # N m/rad, of the short crowfoot at the fairleads

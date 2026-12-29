@@ -1,0 +1,32 @@
+name: deep_work
+description: >
+  A work-class ROV of 1.9 t looks at two legs of a platform at a depth of 40 m. A supply vessel holds its place above, and the cable of
+  the ROV hangs from it.
+duration: 240
+dt: 0.02
+seed: 6
+ocean:
+  seabed_depth: 60
+  waves: {hs: 1.6, tp: 7.5, direction_from: 310}
+  wind: {speed: 8, direction_from: 310}
+  current: {speed: 0.3, direction_to: 120}
+  visibility: 25
+world:
+  relief: 0.8
+  structures:
+    - {type: platform, at: [0, 0], size: 26}
+vehicles:
+  - name: ship
+    model: supply_vessel
+    start: [-20, -62, 0]
+    heading: 320
+    mission: {type: hold}
+  - name: rov
+    model: rexrov2
+    start: [-20, -32, 35]
+    heading: 60
+    navigation: sensors
+    lamps: true
+    tether: {to: ship, at: [-10.0, 9.0, 2.0], from: [-0.1, 0.0, -1.0], length: 90, diameter: 0.025, mass: 0.5, strength: 20000}
+    mission: {type: follow, points: [[-17, -18.5, 38, 90], [-17, -18.5, 44, 90], [15, -18.5, 44, 90], [15, -18.5, 36, 90]], speed: 0.6}
+view: {focus: rov, sun: 50, sun_from: 200, clouds: 0.3}

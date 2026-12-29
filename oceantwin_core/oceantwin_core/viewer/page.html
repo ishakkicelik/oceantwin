@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OceanTwin</title><link rel="icon" type="image/svg+xml" href="logo.svg">
+<style>
+@font-face{font-family:OceanTwin;src:url("oceantwin.woff") format("woff")}
+:root{color-scheme:dark;--ink:#ece7da;--dim:#97958b;--plate:#16181a;--line:#33373a;--amber:#f0a52a;--red:#e2513a}
+*{box-sizing:border-box}[hidden]{display:none!important}html,body{margin:0;height:100%;overflow:hidden;background:#0d1012;color:var(--ink);font:14px/1.4 OceanTwin,sans-serif;letter-spacing:.01em}
+#gl{position:fixed;inset:0;width:100vw;height:100vh;display:block;touch-action:none;cursor:grab}#gl:active{cursor:grabbing}
+.plate{position:fixed;background:var(--plate);border:1px solid var(--line);border-radius:3px}
+#info{left:14px;top:14px;width:250px;padding:12px 14px 13px;max-height:calc(100vh - 300px);overflow:auto;scrollbar-width:thin}h1{font-size:19px;font-weight:400;margin:0;line-height:1.2;text-wrap:balance}h1::first-letter{text-transform:uppercase}
+#brand{display:flex;align-items:center;gap:8px;margin:0 0 9px;font-size:13px;color:var(--dim)}#brand img{width:20px;height:20px}
+dl{margin:9px 0 0}dl div{display:flex;justify-content:space-between;gap:10px;font-size:13px;line-height:1.55}dt{color:var(--dim)}dd{margin:0;text-align:right}
+#vehicles{margin:10px -14px 0;border-top:1px solid var(--line)}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+#vehicles button{display:grid;grid-template-columns:10px 1fr auto;align-items:center;gap:9px;width:100%;text-align:left;padding:7px 14px;border-bottom:1px solid var(--line)}#vehicles i{height:14px;width:4px;background:var(--c)}#vehicles b{font-weight:400}#vehicles span{color:var(--dim);font-size:12px}#vehicles button:hover{background:#1e2124}#vehicles [aria-pressed=true]{background:#272b2e}
+#reading{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:11px}#reading span{font-size:25px;line-height:1.1}#reading small{font-size:12px;color:var(--dim);margin-left:4px}#reading p{margin:0;font-size:12px;color:var(--dim)}
+#doing{margin:9px 0 0;font-size:13.5px}#twin{margin-top:13px;padding-top:11px;border-top:1px solid var(--line)}h2{font-size:14px;font-weight:400;margin:0}#twin p{display:flex;justify-content:space-between;margin:3px 0 7px;color:var(--dim);font-size:12.5px}#twin p span{color:var(--ink)}#bars div{display:grid;grid-template-columns:76px 1fr 68px;align-items:center;gap:8px;font-size:12px;color:var(--dim);line-height:1.55}#bars i{height:4px;background:#2c3033}#bars u{display:block;height:100%;background:#7d8a86;transition:width .3s}#bars em{font-style:normal;text-align:right}#bars .bad{color:var(--red)}#bars .bad u{background:var(--red)}
+#tape{left:50%;top:14px;width:min(420px,calc(100vw - 620px));height:46px;transform:translateX(-50%)}#scale{right:14px;top:50%;transform:translateY(-50%);width:88px;height:min(330px,44vh)}
+#views{right:14px;top:14px;display:flex}#views button,#player button{padding:9px 13px}#views button+button,#player button+button{border-left:1px solid var(--line)}#views button:hover,#player button:hover{background:#24282b}#views [aria-pressed=true]{color:var(--plate);background:var(--ink)}
+#light{right:14px;top:62px;padding:8px 12px;width:226px;font-size:12.5px;color:var(--dim)}#light label{display:grid;grid-template-columns:78px 1fr;align-items:center;gap:8px;line-height:1.7}input[type=range]{width:100%;margin:0;appearance:none;background:none;height:18px;cursor:pointer}input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--dim)}input[type=range]::-moz-range-track{height:2px;background:var(--dim)}input[type=range]::-webkit-slider-thumb{appearance:none;width:5px;height:15px;margin-top:-6.5px;background:var(--ink)}input[type=range]::-moz-range-thumb{width:5px;height:15px;border:0;border-radius:0;background:var(--ink)}
+#chart{left:14px;bottom:14px;width:250px;height:250px;background:#f4f6f3;border:6px solid var(--plate);outline:1px solid var(--line)}
+#player{left:278px;right:14px;bottom:14px;height:44px;display:flex;align-items:stretch}#play{width:46px}#rate{width:50px}#track{position:relative;flex:1;border-left:1px solid var(--line);border-right:1px solid var(--line)}#line{position:absolute;inset:4px 4px 2px;width:calc(100% - 8px);height:38px}#time{position:absolute;inset:0;width:100%;height:100%;opacity:0}#clock{align-self:center;min-width:58px;text-align:center;font-size:16px}#marks{color:var(--dim)}#marks[aria-pressed=true]{color:var(--ink)}
+#labels div{position:fixed;left:0;top:0;pointer-events:none;background:var(--plate);border-bottom:2px solid var(--c);padding:1px 7px 0;font-size:12.5px;white-space:nowrap}#message{position:fixed;inset:auto 16px 80px;margin:auto;max-width:520px;padding:12px 16px;background:#5a1d16;border-radius:3px;z-index:9}
+.bare .plate,.bare #labels{display:none!important}
+@media(max-width:900px){#tape{display:none}}
+@media(max-width:760px){#info{right:14px;width:auto;max-height:38vh;padding:10px 12px}#sea,#light,#chart,#scale,#bars div:not(.bad){display:none}#views{top:auto;bottom:66px;left:14px;right:14px}#views button{flex:1}#player{left:14px}}
+</style></head><body>
+<canvas id="gl" aria-label="Three-dimensional view of the sea and the vehicles"></canvas><div id="labels"></div>
+<section id="info" class="plate"><div id="brand"><img src="logo.svg" alt="">OceanTwin</div><h1 id="title"></h1><dl id="sea"></dl><div id="vehicles"></div>
+<div id="reading"><div><span id="speed"></span><small>m/s</small><p>Speed</p></div><div><span id="error"></span><small>m</small><p>Path error</p></div><div id="frozen" hidden><span id="icy"></span><small>kN</small><p>Ice resistance</p></div><div id="sprayed" hidden><span id="iced"></span><small>t</small><p>Ice from spray</p></div></div>
+<p id="doing" hidden></p>
+<div id="twin" hidden><h2>Digital twin</h2><p>Estimated current <span id="current"></span></p><div id="bars"></div></div></section>
+<canvas id="tape" class="plate" aria-label="Heading"></canvas><canvas id="scale" class="plate" aria-label="Depth"></canvas>
+<nav id="views" class="plate"><button data-view="follow">Follow</button><button data-view="onboard">On board</button><button data-view="area">Whole area</button></nav>
+<section id="light" class="plate"><label>Sun height<input id="sun" type="range" min="2" max="75" value="34"></label><label>Clouds<input id="clouds" type="range" min="0" max="100" value="45"></label></section>
+<canvas id="chart" class="plate" aria-label="Chart with the routes and the vehicles"></canvas>
+<div id="player" class="plate"><button id="play" aria-label="Pause"></button><button id="rate" aria-label="Playback speed"></button><div id="track"><canvas id="line"></canvas><input id="time" type="range" min="0" max="1" step="0.05" value="0" aria-label="Time"></div><span id="clock"></span><button id="marks" aria-pressed="true">Routes</button></div>
+<div id="message" role="alert" hidden></div>
+<!--DATA--><script src="gl.js"></script><script src="sky.js"></script><script src="sea.js"></script><script src="land.js"></script><script src="models.js"></script><script src="ice.js"></script><script src="offshore.js"></script><script src="viewer.js"></script><script src="chart.js"></script><script src="instruments.js"></script></body></html>

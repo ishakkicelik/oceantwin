@@ -1,0 +1,13 @@
+name: water_on_deck
+description: A supply vessel in waves of 6 m that come from behind. Green water runs over the work deck.
+duration: 90
+seed: 2
+ocean:
+  seabed_depth: 400
+  visibility: 14
+  waves: {hs: 6.0, tp: 10.0, direction_from: 150, spreading: 8}
+  wind: {speed: 17, direction_from: 150}
+  surface_effects: true
+view: {focus: ship, sun: 34, sun_from: 250, clouds: 0.35}
+vehicles:
+  - {name: ship, model: supply_vessel, start: [0, 0, 0], heading: 0, mission: {type: follow, points: [[0, 0, 0], [3000, 0, 0]]}}

@@ -1,0 +1,24 @@
+name: dock
+description: The survey boat leaves a dock. The warehouse keeps the wind away, and the quays throw the waves to and fro.
+duration: 150
+seed: 3
+ocean:
+  seabed_depth: 12
+  current: {wind_driven: true}
+  wind: {speed: 9, direction_from: 90, gust: natural}
+  waves: {hs: 0.5, tp: 3.6, direction_from: 215, spreading: 60}
+  surface_effects: true
+world:
+  structures:
+    - {type: quay, from: [0, 40], to: [160, 40], width: 60, land: right}
+    - {type: quay, from: [0, -40], to: [160, -40], width: 25, land: left}
+    - {type: warehouse, at: [70, 68], base: 2.5, heading: 0}
+    - {type: buoy, at: [-60, 25], mark: starboard}
+    - {type: buoy, at: [-60, -25], mark: port}
+view: {focus: boat, sun: 32, sun_from: 200, clouds: 0.35}
+vehicles:
+  - name: boat
+    model: survey_boat
+    start: [70, 15, 0]
+    heading: 180
+    mission: {type: follow, points: [[70, 15, 0], [20, 5, 0], [-150, 0, 0]], speed: 2}

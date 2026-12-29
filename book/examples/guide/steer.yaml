@@ -1,0 +1,11 @@
+name: steer
+duration: 60
+seed: 1
+ocean:
+  seabed_depth: 20
+  wind: {speed: 6, direction_from: 270}
+  waves: {hs: 0.5, tp: 3.5, direction_from: 270}
+vehicles:
+  - name: boat
+    model: otter
+    controller: {code: heading_control.py:HeadingControl, heading: 45}

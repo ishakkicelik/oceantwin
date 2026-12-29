@@ -1,0 +1,12 @@
+# Columns of the recordings of a BlueROV2 Heavy at https://github.com/ViktorNfa/bluerov2_dynamics (MIT license), for
+#   oceantwin identify recording.csv --model bluerov2_heavy_benzon --columns columns_bluerov2.yaml --fit my_rov.yaml
+# The numbers and the directions of the thrusters were checked with the recordings themselves: the effect of each command on the
+# acceleration has the sign and the place that this list says.
+time: t
+position: [x, y, z]
+angles: [phi, theta, psi]
+velocity: [u, v, w, p, q, r]
+commands: [u1, u2, u3, u4, u5, u6, u7, u8]
+axes: ros                                # east, north, up and forward, left, up
+input: share                             # -1 to 1 of the pulse width from 1100 to 1900 us
+thruster: [2, 1, -4, -3, 6, -5, -8, 7]   # number in the model for u1 to u8, negative: a positive command pushes the other way

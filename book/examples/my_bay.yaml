@@ -1,0 +1,15 @@
+name: my_bay
+duration: 190
+seed: 1
+ocean:
+  seabed_depth: 14
+  waves: {hs: 0.4, tp: 4, direction_from: 270}
+  wind: {speed: 5, direction_from: 270}
+world:
+  terrain: {file: my_bay.asc, water_level: 0.3}
+vehicles:
+  - name: boat
+    model: survey_boat
+    start: [-60, -120, 0]
+    sensors: {multibeam: {}}
+    mission: {type: follow, points: [[-60, -120, 0], [120, -20, 0], [150, 120, 0]], speed: 2.0}

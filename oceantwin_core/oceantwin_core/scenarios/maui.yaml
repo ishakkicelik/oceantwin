@@ -1,0 +1,21 @@
+# The measured map, the usual sea of July and the tide of that hour come with the place. See oceantwin_core/places.py.
+name: maui
+description: A BlueROV2 and an Otter map the reef off Lahaina in the summer swell from the south.
+place: maui
+time: 2027-07-15 22:00
+duration: 240
+seed: 4
+view: {focus: rov, sun: 62, sun_from: 160, clouds: 0.25}
+vehicles:
+  - name: rov
+    model: bluerov2_heavy
+    start: [1800, 820, 9]
+    navigation: sensors
+    sensors: {multibeam: {}, camera_down: {position: [0.12, 0, 0.16], tilt: 90}}
+    mission: {type: survey, corner: [1800, 820], length: 24, width: 12, spacing: 4, depth: 9}
+  - name: boat
+    model: otter
+    start: [1700, 700, 0]
+    heading: 0
+    sensors: {multibeam: {}, camera: {tilt: 10}}
+    mission: {type: survey, corner: [1720, 700], length: 220, width: 120, spacing: 20, depth: 0}

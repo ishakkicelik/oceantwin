@@ -1,0 +1,68 @@
+# The NREL offshore 5-MW baseline turbine. All numbers are from J. Jonkman, S. Butterfield, W. Musial and G. Scott, Definition of a 5-MW
+# Reference Wind Turbine for Offshore System Development, NREL/TP-500-38060, 2009. The tower and the settings of the controller for a
+# floating platform are from J. Jonkman, Definition of the Floating System for Phase IV of OC3, NREL/TP-500-47535, 2010.
+name: nrel_5mw
+rated_power: 5.0e+6          # W, electrical
+rated_wind: 11.4             # m/s
+cut_in: 3.0
+cut_out: 25.0
+rotor:
+  blades: 3
+  radius: 63.0               # m
+  hub_radius: 1.5
+  cone: 2.5                  # degrees, away from the tower
+  tilt: 5.0                  # degrees, the shaft points up in front
+  overhang: 5.0191           # m along the shaft from the axis of the tower to the hub
+  shaft: 1.96256             # m from the top of the tower to the shaft
+  mass: 110000.0             # hub 56,780 kg and three blades of 17,740 kg
+  # About the shaft: three blades with 11,776,047 kg m^2 and 363,231 kg m about their roots, moved by the hub radius, times cos(cone)^2,
+  # and the hub with 115,926 kg m^2
+  inertia: 3.8761e+7         # kg m^2
+nacelle: {mass: 240000.0, behind: 1.9, above: 1.75, yaw_inertia: 2607890.0}   # m behind the axis of the tower and above its top
+tower:
+  base: 10.0                 # m above the water
+  top: 87.6
+  diameter: [6.5, 3.87]
+  # m above the water and kg/m. In sum 249,718 kg
+  mass: [[10.0, 4667.0], [17.76, 4345.28], [25.52, 4034.76], [33.28, 3735.44], [41.04, 3447.32], [48.8, 3170.4], [56.56, 2904.69],
+         [64.32, 2650.18], [72.08, 2406.88], [79.84, 2174.77], [87.6, 1953.87]]
+  drag: 0.7                  # assumed, not in the reports
+generator: {gearbox: 97.0, inertia: 534.116, efficiency: 0.944}
+controller:                  # speeds of the generator in rad/s, torques in N m, angles in rad
+  cut_in_speed: 70.16224
+  region_2_speed: 91.21091
+  rated_speed: 121.6805
+  reference_speed: 122.9096
+  region_2_constant: 2.332287
+  slip: 10.0                 # percent
+  rated_mechanical_power: 5296610.0
+  constant_torque: true      # above the rated wind. false: constant power, for a turbine on the ground
+  largest_torque: 47402.91
+  torque_rate: 15000.0
+  pitch_gain: 0.006275604    # for a floating platform. 0.01882681 on the ground
+  pitch_integral: 0.0008965149  # 0.008068634 on the ground
+  gain_half: 0.1099965       # rad, angle at which the gains are half as large
+  region_3_pitch: 0.01745329
+  largest_pitch: 1.570796
+  pitch_rate: 0.1396263
+  filter: 1.570796           # rad/s
+airfoils: nrel_5mw_airfoils.csv
+# Middle of every blade element from the shaft in m, twist in degrees, length and chord in m, airfoil
+blade:
+  - [2.8667, 13.308, 2.7333, 3.542, cylinder1]
+  - [5.6, 13.308, 2.7333, 3.854, cylinder1]
+  - [8.3333, 13.308, 2.7333, 4.167, cylinder2]
+  - [11.75, 13.308, 4.1, 4.557, DU40_A17]
+  - [15.85, 11.48, 4.1, 4.652, DU35_A17]
+  - [19.95, 10.162, 4.1, 4.458, DU35_A17]
+  - [24.05, 9.011, 4.1, 4.249, DU30_A17]
+  - [28.15, 7.795, 4.1, 4.007, DU25_A17]
+  - [32.25, 6.544, 4.1, 3.748, DU25_A17]
+  - [36.35, 5.361, 4.1, 3.502, DU21_A17]
+  - [40.45, 4.188, 4.1, 3.256, DU21_A17]
+  - [44.55, 3.125, 4.1, 3.01, NACA64_A17]
+  - [48.65, 2.319, 4.1, 2.764, NACA64_A17]
+  - [52.75, 1.526, 4.1, 2.518, NACA64_A17]
+  - [56.1667, 0.863, 2.7333, 2.313, NACA64_A17]
+  - [58.9, 0.37, 2.7333, 2.086, NACA64_A17]
+  - [61.6333, 0.106, 2.7333, 1.419, NACA64_A17]

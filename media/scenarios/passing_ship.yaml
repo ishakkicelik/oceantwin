@@ -1,0 +1,14 @@
+name: passing_ship
+description: A supply vessel passes a small survey boat in a rough sea. Its waves push the boat aside, a breaking wave hits it there from the side, and it turns over. Without the ship it stays upright.
+duration: 40
+seed: 15
+ocean:
+  seabed_depth: 60
+  visibility: 14
+  waves: {hs: 2.5, tp: 6.5, direction_from: 30, spreading: 8}
+  wind: {speed: 15, direction_from: 30, gust: natural}
+  surface_effects: true
+view: {focus: boat, sun: 30, sun_from: 250, clouds: 0.55}
+vehicles:
+  - {name: boat, model: survey_boat, start: [0, 0, 0], heading: 270, mission: {type: hold}}
+  - {name: ship, model: supply_vessel, track: {start: [-150, 17], course: 0, speed: 10}}
